@@ -376,6 +376,12 @@
       justify-content: space-between;
       gap: 8px;
     }
+    .tab:focus-visible,
+    select:focus-visible,
+    .meta-bar a:focus-visible {
+      outline: 2px solid var(--blue);
+      outline-offset: 2px;
+    }
     @media (max-width: 860px) {
       .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .runs-grid { grid-template-columns: 1fr; }
@@ -389,6 +395,9 @@
       .tab { flex: 1; text-align: center; }
       table.main-table th:first-child,
       table.main-table td:first-child { min-width: 145px; }
+      table.mini-table { font-size: 12px; }
+      table.mini-table th,
+      table.mini-table td { padding: 5px 4px; }
     }
   </style>
 </head>
@@ -425,7 +434,7 @@
 
     <div class="kpi-strip" id="kpiStrip"></div>
 
-    <div class="scroll-hint">Swipe table horizontally to compare all 8 metrics →</div>
+    <div class="scroll-hint">Swipe horizontally to compare all 7 speed metrics →</div>
     <div class="panel">
       <table class="main-table" id="scoreTable">
         <thead>
@@ -521,8 +530,8 @@
         </div>
         <div class="kpi-card">
           <div class="kpi-label">Main Picture & Size Range</div>
-          <div class="kpi-val">${lcps[0].toFixed(2)}–${lcps[lcps.length - 1].toFixed(2)} s</div>
-          <div class="kpi-sub">Downloads: ${weights[0].toFixed(2)}–${weights[weights.length - 1].toFixed(2)} MB</div>
+          <div class="kpi-val">${lcps.length ? `${lcps[0].toFixed(2)}–${lcps[lcps.length - 1].toFixed(2)} s` : 'N/A'}</div>
+          <div class="kpi-sub">${weights.length ? `Downloads: ${weights[0].toFixed(2)}–${weights[weights.length - 1].toFixed(2)} MB` : ''}</div>
         </div>
       `;
     }
