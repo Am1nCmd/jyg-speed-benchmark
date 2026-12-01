@@ -1,4 +1,4 @@
-name: Monthly PageSpeed - Lighthouse (5 brands)
+name: Monthly PageSpeed & Audit - Lighthouse (5 brands)
 
 on:
   workflow_dispatch:
@@ -64,7 +64,7 @@ jobs:
                 PRESET="--form-factor=mobile"
               fi
               npx lighthouse "${{ matrix.site.url }}" \
-                $PRESET --only-categories=performance \
+                $PRESET --only-categories=performance,accessibility,best-practices,seo \
                 --output=json --output-path="reports/${{ matrix.site.slug }}/${device}-run-${run}.json" \
                 --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" \
                 --quiet || echo "::warning::${{ matrix.site.slug }} $device run $run failed"
