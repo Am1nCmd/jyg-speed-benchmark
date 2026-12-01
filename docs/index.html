@@ -4,12 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>JYG Websites — Monthly Speed Benchmark</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B4EA2'/%3E%3Cpath d='M18 6L9 18h6l-1 8 9-12h-6l1-8z' fill='%23ffffff'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
   <style>
     :root {
       --blue: #0B4EA2;
+      --blue-soft: #E8F0FE;
       --dark: #111827;
       --text: #202124;
       --muted: #4B5563;
@@ -28,15 +30,17 @@
       --green-bg: #ECFDF5;
     }
     * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
     body {
       margin: 0;
       font-family: 'Lato', -apple-system, BlinkMacSystemFont, sans-serif;
       color: var(--text);
       background: var(--bg);
       line-height: 1.5;
+      font-variant-numeric: tabular-nums;
     }
     .wrap {
-      max-width: 1080px;
+      max-width: 1120px;
       margin: 0 auto;
       padding: 32px 20px 56px;
     }
@@ -58,6 +62,7 @@
       color: var(--muted);
       font-size: 15px;
       margin: 0 0 18px;
+      max-width: 820px;
     }
     .divider {
       height: 2px;
@@ -68,7 +73,7 @@
       border-left: 4px solid var(--mint-accent);
       background: var(--mint-bg);
       padding: 14px 18px;
-      border-radius: 4px;
+      border-radius: 6px;
       margin-bottom: 20px;
       font-size: 14px;
     }
@@ -81,19 +86,55 @@
       font-size: 15px;
       color: var(--dark);
     }
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin: 18px 0 18px;
+    }
+    .kpi-card {
+      background: var(--card);
+      border: 1px solid var(--row);
+      border-top: 3px solid var(--blue);
+      border-radius: 8px;
+      padding: 12px 14px;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+    }
+    .kpi-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .kpi-val {
+      font-size: 18px;
+      font-weight: 900;
+      color: var(--dark);
+      line-height: 1.25;
+    }
+    .kpi-sub {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
     .controls {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
       gap: 12px;
-      margin: 18px 0 16px;
+      margin: 18px 0 14px;
     }
     .tabs {
       display: inline-flex;
       background: #E2E8F0;
-      border-radius: 6px;
-      padding: 3px;
+      border-radius: 8px;
+      padding: 4px;
       gap: 4px;
     }
     .tab {
@@ -103,30 +144,52 @@
       font-family: inherit;
       font-weight: 700;
       font-size: 13px;
-      padding: 7px 14px;
-      border-radius: 5px;
+      padding: 8px 16px;
+      border-radius: 6px;
       cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
     }
+    .tab:hover:not(.active) { background: rgba(255, 255, 255, 0.55); }
     .tab.active {
       background: var(--blue);
       color: #FFFFFF;
+      box-shadow: 0 1px 2px rgba(11, 78, 162, 0.25);
+    }
+    .run-picker {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      max-width: 100%;
+    }
+    .run-picker label {
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 700;
     }
     select {
       font-family: inherit;
       font-size: 13px;
-      padding: 7px 10px;
+      font-weight: 700;
+      padding: 8px 12px;
       border: 1px solid var(--border);
       border-radius: 6px;
       background: #FFFFFF;
       color: var(--dark);
+      max-width: 100%;
     }
     .meta-bar {
       display: flex;
       flex-wrap: wrap;
-      gap: 14px;
+      align-items: center;
+      gap: 8px 16px;
       font-size: 13px;
       color: var(--muted);
-      margin-bottom: 18px;
+      background: #FFFFFF;
+      border: 1px solid var(--row);
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin-bottom: 14px;
     }
     .meta-bar a {
       color: var(--blue);
@@ -134,21 +197,30 @@
       font-weight: 700;
     }
     .meta-bar a:hover { text-decoration: underline; }
+    .scroll-hint {
+      display: none;
+      font-size: 12px;
+      color: var(--muted);
+      margin: 0 0 6px;
+      font-weight: 700;
+    }
     .panel {
       background: var(--card);
       border: 1px solid var(--row);
       border-radius: 8px;
       overflow-x: auto;
-      margin-bottom: 24px;
-      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+      -webkit-overflow-scrolling: touch;
+      margin-bottom: 26px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
     }
-    table {
+    table.main-table {
       width: 100%;
-      border-collapse: collapse;
+      border-collapse: separate;
+      border-spacing: 0;
       font-size: 13.5px;
-      min-width: 760px;
+      min-width: 820px;
     }
-    th {
+    table.main-table th {
       text-align: left;
       padding: 11px 12px;
       font-size: 11.5px;
@@ -158,55 +230,137 @@
       color: var(--blue);
       border-bottom: 2px solid var(--blue);
       background: #FFFFFF;
+      white-space: nowrap;
     }
-    td {
+    table.main-table th.num,
+    table.main-table td.num { text-align: right; }
+    table.main-table td {
       padding: 12px;
       border-bottom: 1px solid var(--row);
-      vertical-align: top;
+      vertical-align: middle;
+      background: #FFFFFF;
     }
-    tr:last-child td { border-bottom: 0; }
-    .brand-name { font-weight: 700; color: var(--dark); }
+    table.main-table tbody tr:hover td { background: #F8FAFC; }
+    table.main-table tr:last-child td { border-bottom: 0; }
+    table.main-table th:first-child,
+    table.main-table td:first-child {
+      position: sticky;
+      left: 0;
+      z-index: 2;
+      min-width: 185px;
+    }
+    table.main-table td:first-child {
+      box-shadow: 2px 0 6px -2px rgba(15, 23, 42, 0.08);
+    }
+    table.main-table th:first-child {
+      z-index: 3;
+      box-shadow: 2px 0 6px -2px rgba(15, 23, 42, 0.08);
+    }
+    .brand-name { font-weight: 700; color: var(--dark); font-size: 14px; }
     .brand-domain { font-size: 12px; color: var(--muted); }
+    .val-main { font-weight: 700; color: var(--dark); white-space: nowrap; }
     .pill {
       display: inline-block;
-      padding: 2px 8px;
+      padding: 2px 9px;
       border-radius: 999px;
       font-weight: 900;
       font-size: 12.5px;
+      white-space: nowrap;
     }
     .pill.red { color: var(--red); background: var(--red-bg); }
     .pill.amber { color: var(--amber); background: var(--amber-bg); }
     .pill.green { color: var(--green); background: var(--green-bg); }
-    .range { display: block; font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+    .score-bar {
+      width: 68px;
+      height: 4px;
+      background: #E5E7EB;
+      border-radius: 999px;
+      margin: 4px 0 3px auto;
+      overflow: hidden;
+    }
+    .score-fill { height: 100%; border-radius: 999px; }
+    .score-fill.red { background: var(--red); }
+    .score-fill.amber { background: var(--amber); }
+    .score-fill.green { background: var(--green); }
+    .range {
+      display: block;
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-top: 2px;
+      white-space: nowrap;
+    }
     .section-title {
       color: var(--dark);
       font-size: 18px;
-      margin: 26px 0 10px;
+      margin: 26px 0 12px;
     }
     .runs-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 14px;
     }
     .run-card {
       background: var(--card);
       border: 1px solid var(--border);
       border-top: 3px solid var(--blue);
-      border-radius: 6px;
-      padding: 14px;
+      border-radius: 8px;
+      padding: 14px 16px;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+      overflow-x: auto;
     }
-    .run-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--dark); }
-    .run-row {
+    .run-card:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+    }
+    .run-card-head {
       display: flex;
       justify-content: space-between;
-      font-size: 12.5px;
-      padding: 4px 0;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
       border-bottom: 1px solid var(--row);
     }
-    .run-row:last-child { border-bottom: 0; }
+    .run-card-head h4 {
+      margin: 0;
+      font-size: 15px;
+      color: var(--dark);
+    }
+    .run-card-head small {
+      color: var(--muted);
+      font-weight: 400;
+      font-size: 12px;
+      margin-left: 6px;
+    }
+    table.mini-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+    }
+    table.mini-table th {
+      text-align: right;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      padding: 4px 6px 6px;
+      border-bottom: 1px solid var(--row);
+      white-space: nowrap;
+    }
+    table.mini-table th:first-child,
+    table.mini-table td:first-child { text-align: left; }
+    table.mini-table td {
+      text-align: right;
+      padding: 6px 6px;
+      border-bottom: 1px solid #F1F5F9;
+      white-space: nowrap;
+      color: var(--text);
+    }
+    table.mini-table tbody tr:last-child td { border-bottom: 0; }
+    table.mini-table tbody tr:hover td { background: #F8FAFC; }
     .glossary {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 10px 18px;
       font-size: 13px;
     }
@@ -217,6 +371,24 @@
       color: var(--muted);
       border-top: 1px solid var(--row);
       padding-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    @media (max-width: 860px) {
+      .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .runs-grid { grid-template-columns: 1fr; }
+      .scroll-hint { display: block; }
+    }
+    @media (max-width: 520px) {
+      .wrap { padding: 20px 14px 42px; }
+      .kpi-strip { grid-template-columns: 1fr; }
+      .controls { align-items: stretch; }
+      .tabs { width: 100%; }
+      .tab { flex: 1; text-align: center; }
+      table.main-table th:first-child,
+      table.main-table td:first-child { min-width: 145px; }
     }
   </style>
 </head>
@@ -239,30 +411,33 @@
     </div>
 
     <div class="controls">
-      <div class="tabs" role="tablist">
-        <button class="tab active" data-device="mobile">Mobile (Phone)</button>
-        <button class="tab" data-device="desktop">Desktop</button>
+      <div class="tabs" role="tablist" aria-label="Device View">
+        <button class="tab active" type="button" data-device="mobile" aria-selected="true">Mobile (Phone)</button>
+        <button class="tab" type="button" data-device="desktop" aria-selected="false">Desktop</button>
       </div>
-      <div>
-        <label for="runSelect" style="font-size:13px;color:var(--muted);margin-right:6px;">Test Run:</label>
+      <div class="run-picker">
+        <label for="runSelect">Test Run:</label>
         <select id="runSelect"><option>Loading...</option></select>
       </div>
     </div>
 
     <div class="meta-bar" id="metaBar">Loading latest automated run...</div>
 
+    <div class="kpi-strip" id="kpiStrip"></div>
+
+    <div class="scroll-hint">Swipe table horizontally to compare all 8 metrics →</div>
     <div class="panel">
-      <table id="scoreTable">
+      <table class="main-table" id="scoreTable">
         <thead>
           <tr>
             <th>Website</th>
-            <th>Score /100</th>
-            <th>First Visual (FCP)</th>
-            <th>Main Picture (LCP)</th>
-            <th>Freeze Time (TBT)</th>
-            <th>Screen Jump (CLS)</th>
-            <th>Server Wait (TTFB)</th>
-            <th>Download Size</th>
+            <th class="num">Score /100</th>
+            <th class="num">First Visual (FCP)</th>
+            <th class="num">Main Picture (LCP)</th>
+            <th class="num">Freeze Time (TBT)</th>
+            <th class="num">Screen Jump (CLS)</th>
+            <th class="num">Server Wait (TTFB)</th>
+            <th class="num">Download Size</th>
           </tr>
         </thead>
         <tbody></tbody>
@@ -285,12 +460,14 @@
     </div>
 
     <div class="footer">
-      All metrics come directly from read-only Lighthouse 12 runs on public homepage URLs.
+      <span>All metrics come directly from read-only Lighthouse 12 runs on public homepage URLs.</span>
+      <span>Scheduled automatically on the 28th of every month (02:00 UTC / 10:00 SGT / 09:00 WIB).</span>
     </div>
   </div>
 
   <script>
     let currentData = null;
+    let currentFile = 'data/latest.json';
     let currentDevice = 'mobile';
 
     function pillClass(score) {
@@ -299,13 +476,55 @@
       return 'red';
     }
 
+    function fmtNum(v, dec) {
+      return dec === 0 ? Math.round(Number(v)).toString() : Number(v).toFixed(dec);
+    }
+
     function fmtMetric(st, unit, dec) {
       if (!st) return 'N/A';
-      const f = v => dec === 0 ? Math.round(v) : Number(v).toFixed(dec);
-      const med = f(st.median) + unit;
-      const lo = f(st.min), hi = f(st.max);
+      const med = fmtNum(st.median, dec) + unit;
+      const lo = fmtNum(st.min, dec), hi = fmtNum(st.max, dec);
       const spread = lo === hi ? `identical x${st.n}` : `${lo}–${hi}${unit}`;
-      return `<strong>${med}</strong><span class="range">[${spread}]</span>`;
+      return `<span class="val-main">${med}</span><span class="range">[${spread}]</span>`;
+    }
+
+    function renderKpis(sites) {
+      const strip = document.getElementById('kpiStrip');
+      const items = sites.map(s => ({
+        name: s.name,
+        sc: s[currentDevice]?.score?.median ?? 0,
+        lcp: s[currentDevice]?.lcp_s?.median ?? 0,
+        mb: s[currentDevice]?.mb?.median ?? 0,
+      }));
+      const byScoreDesc = [...items].sort((a, b) => b.sc - a.sc);
+      const fastest = byScoreDesc[0];
+      const slowest = byScoreDesc[byScoreDesc.length - 1];
+      const lcps = items.map(x => x.lcp).sort((a, b) => a - b);
+      const weights = items.map(x => x.mb).sort((a, b) => a - b);
+      const devLabel = currentDevice === 'mobile' ? 'Mobile (Phone)' : 'Desktop';
+
+      strip.innerHTML = `
+        <div class="kpi-card">
+          <div class="kpi-label">Active View</div>
+          <div class="kpi-val">${devLabel}</div>
+          <div class="kpi-sub">${currentData.total_ok_runs} / ${currentData.total_ok_runs + currentData.total_fail_runs} runs completed (n=5 each)</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Highest Score</div>
+          <div class="kpi-val">${fastest ? fastest.sc + '/100' : 'N/A'}</div>
+          <div class="kpi-sub">${fastest ? fastest.name : ''}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Lowest Score</div>
+          <div class="kpi-val">${slowest ? slowest.sc + '/100' : 'N/A'}</div>
+          <div class="kpi-sub">${slowest ? slowest.name : ''}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Main Picture & Size Range</div>
+          <div class="kpi-val">${lcps[0].toFixed(2)}–${lcps[lcps.length - 1].toFixed(2)} s</div>
+          <div class="kpi-sub">Downloads: ${weights[0].toFixed(2)}–${weights[weights.length - 1].toFixed(2)} MB</div>
+        </div>
+      `;
     }
 
     function render() {
@@ -319,50 +538,82 @@
         <span><strong>Tests Completed:</strong> ${currentData.total_ok_runs} / ${currentData.total_ok_runs + currentData.total_fail_runs}</span>
         <span><strong>Lighthouse:</strong> v${currentData.lighthouse_version}</span>
         ${runLink}
-        <a href="data/latest.json" target="_blank" rel="noopener">Download Summary JSON</a>
+        <a href="${currentFile}" target="_blank" rel="noopener">Download Summary JSON</a>
       `;
+
+      renderKpis(currentData.sites);
 
       const tbody = document.querySelector('#scoreTable tbody');
       tbody.innerHTML = currentData.sites.map(site => {
         const d = site[currentDevice] || {};
-        const sc = d.score ? d.score.median : 0;
-        const scLo = d.score ? d.score.min : 0, scHi = d.score ? d.score.max : 0;
+        const sc = d.score ? Math.round(d.score.median) : 0;
+        const scLo = d.score ? Math.round(d.score.min) : 0;
+        const scHi = d.score ? Math.round(d.score.max) : 0;
         const scRange = scLo === scHi ? `identical x${d.score ? d.score.n : 0}` : `${scLo}–${scHi}`;
+        const cls = pillClass(sc);
         return `
           <tr>
             <td>
               <div class="brand-name">${site.name}</div>
               <div class="brand-domain">${site.domain}</div>
             </td>
-            <td>
-              <span class="pill ${pillClass(sc)}">${sc}/100</span>
+            <td class="num">
+              <span class="pill ${cls}">${sc}/100</span>
+              <div class="score-bar"><div class="score-fill ${cls}" style="width:${Math.max(4, Math.min(100, sc))}%"></div></div>
               <span class="range">[${scRange}]</span>
             </td>
-            <td>${fmtMetric(d.fcp_s, ' s', 2)}</td>
-            <td>${fmtMetric(d.lcp_s, ' s', 2)}</td>
-            <td>${fmtMetric(d.tbt_ms, ' ms', 0)}</td>
-            <td>${fmtMetric(d.cls, '', 3)}</td>
-            <td>${fmtMetric(d.ttfb_ms, ' ms', 0)}</td>
-            <td>${fmtMetric(d.mb, ' MB', 2)}</td>
+            <td class="num">${fmtMetric(d.fcp_s, ' s', 2)}</td>
+            <td class="num">${fmtMetric(d.lcp_s, ' s', 2)}</td>
+            <td class="num">${fmtMetric(d.tbt_ms, ' ms', 0)}</td>
+            <td class="num">${fmtMetric(d.cls, '', 3)}</td>
+            <td class="num">${fmtMetric(d.ttfb_ms, ' ms', 0)}</td>
+            <td class="num">${fmtMetric(d.mb, ' MB', 2)}</td>
           </tr>
         `;
       }).join('');
 
       const grid = document.getElementById('runsGrid');
+      const devWord = currentDevice === 'mobile' ? 'Mobile' : 'Desktop';
       grid.innerHTML = currentData.sites.map(site => {
         const d = site[currentDevice] || {};
+        const sc = d.score ? Math.round(d.score.median) : 0;
         const runs = d.runs || [];
         const rows = runs.map((r, idx) => `
-          <div class="run-row">
-            <span>Run ${idx + 1}</span>
-            <span><strong>${r.score}/100</strong> · Hero ${r.lcp_s} s · Freeze ${r.tbt_ms} ms · ${r.mb} MB</span>
+          <tr>
+            <td>Run ${idx + 1}</td>
+            <td><span class="pill ${pillClass(r.score)}">${Math.round(r.score)}</span></td>
+            <td>${fmtNum(r.fcp_s, 2)} s</td>
+            <td>${fmtNum(r.lcp_s, 2)} s</td>
+            <td>${fmtNum(r.tbt_ms, 0)} ms</td>
+            <td>${fmtNum(r.mb, 2)} MB</td>
+          </tr>
+        `).join('') || '<tr><td colspan="6">No individual runs recorded yet</td></tr>';
+        return `
+          <div class="run-card">
+            <div class="run-card-head">
+              <h4>${site.name}<small>${devWord}</small></h4>
+              <span class="pill ${pillClass(sc)}">Median ${sc}/100</span>
+            </div>
+            <table class="mini-table">
+              <thead>
+                <tr>
+                  <th>Run</th>
+                  <th>Score</th>
+                  <th>FCP</th>
+                  <th>LCP</th>
+                  <th>TBT</th>
+                  <th>Size</th>
+                </tr>
+              </thead>
+              <tbody>${rows}</tbody>
+            </table>
           </div>
-        `).join('') || '<div class="run-row"><span>No individual runs recorded yet</span></div>';
-        return `<div class="run-card"><h4>${site.name} (${currentDevice})</h4>${rows}</div>`;
+        `;
       }).join('');
     }
 
     async function loadFile(url) {
+      currentFile = url;
       const res = await fetch(url + '?t=' + Date.now());
       currentData = await res.json();
       render();
@@ -371,8 +622,12 @@
     async function init() {
       document.querySelectorAll('.tab').forEach(btn => {
         btn.addEventListener('click', () => {
-          document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+          document.querySelectorAll('.tab').forEach(b => {
+            b.classList.remove('active');
+            b.setAttribute('aria-selected', 'false');
+          });
           btn.classList.add('active');
+          btn.setAttribute('aria-selected', 'true');
           currentDevice = btn.dataset.device;
           render();
         });
@@ -395,8 +650,8 @@
       } catch (e) {}
 
       try {
-        sel.innerHTML = '<option value="data/latest.json">Latest Benchmark Run</option>';
         await loadFile('data/latest.json');
+        sel.innerHTML = '<option value="data/latest.json">Latest Benchmark Run</option>';
       } catch (e) {
         document.getElementById('metaBar').textContent =
           'Waiting for first automated benchmark run to finish publishing...';
