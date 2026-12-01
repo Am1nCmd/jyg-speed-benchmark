@@ -1,0 +1,138 @@
+name: Monthly PageSpeed - Lighthouse (5 brands)
+
+on:
+  workflow_dispatch:
+    inputs:
+      runs_per_device:
+        description: "Lighthouse runs per device per site (1-5, default 5)"
+        required: false
+        default: "5"
+  schedule:
+    # Runs monthly on the 28th at 02:00 UTC (09:00 WIB / 10:00 SGT)
+    - cron: "0 2 28 * *"
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    name: ${{ matrix.site.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        site:
+          - slug: jeanyipgroup
+            name: Jean Yip Group
+            url: https://jeanyipgroup.com/
+          - slug: cherylw
+            name: Cheryl W
+            url: https://cherylw.com.sg/
+          - slug: jymedicalaesthetics
+            name: JY Medical Aesthetics
+            url: https://jymedicalaesthetics.com/
+          - slug: orientalhairsolutions
+            name: Oriental Hair Solutions
+            url: https://orientalhairsolutions.com/
+          - slug: 6elements
+            name: 6 Elements
+            url: https://www.6elementshairspa.com/
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Lighthouse 12
+        run: npm install --no-save --no-package-lock lighthouse@12
+
+      - name: Run Lighthouse (${{ matrix.site.slug }})
+        shell: bash
+        run: |
+          set -uo pipefail
+          RUNS="${{ inputs.runs_per_device || '5' }}"
+          [[ "$RUNS" =~ ^[0-9]+$ ]] || RUNS=5
+          (( RUNS < 1 )) && RUNS=1
+          (( RUNS > 5 )) && RUNS=5
+          mkdir -p "reports/${{ matrix.site.slug }}"
+          for device in mobile desktop; do
+            for run in $(seq 1 "$RUNS"); do
+              echo "::group::${{ matrix.site.slug }} / $device / run $run"
+              if [[ "$device" == "desktop" ]]; then
+                PRESET="--preset=desktop"
+              else
+                PRESET="--form-factor=mobile"
+              fi
+              npx lighthouse "${{ matrix.site.url }}" \
+                $PRESET --only-categories=performance \
+                --output=json --output-path="reports/${{ matrix.site.slug }}/${device}-run-${run}.json" \
+                --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" \
+                --quiet || echo "::warning::${{ matrix.site.slug }} $device run $run failed"
+              sleep 2
+              echo "::endgroup::"
+            done
+          done
+
+      - name: Upload site reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reports-${{ matrix.site.slug }}
+          path: reports/${{ matrix.site.slug }}/
+          retention-days: 14
+          if-no-files-found: warn
+
+  publish-summary:
+    name: Publish Step Summary & Web Dashboard
+    needs: audit
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: reports-*
+          path: reports
+          merge-multiple: false
+
+      - name: Normalize downloaded site folders
+        shell: bash
+        run: |
+          set -euo pipefail
+          for dir in reports/reports-*; do
+            [ -d "$dir" ] || continue
+            slug="${dir#reports/reports-}"
+            mv "$dir" "reports/$slug"
+          done
+          echo "Total JSON reports: $(find reports -name '*.json' | wc -l)"
+
+      - name: Build Step Summary & GitHub Pages data
+        env:
+          GH_RUN_ID: ${{ github.run_id }}
+          GH_REPO: ${{ github.repository }}
+          GH_EVENT: ${{ github.event_name }}
+        run: python3 scripts/summarize.py
+
+      - name: Upload combined 50-run artifact archive
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: monthly-lighthouse-${{ github.run_id }}
+          path: reports/
+          retention-days: 90
+          if-no-files-found: warn
+
+      - name: Commit & publish dashboard updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data docs/runs
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(benchmark): update speed dashboard for run ${{ github.run_id }} [skip ci]"
+            git pull --rebase origin main || true
+            git push origin main
+          fi
