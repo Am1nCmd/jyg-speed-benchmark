@@ -6,6 +6,7 @@ import json
 import os
 import pathlib
 import re
+import shutil
 import statistics
 import sys
 from urllib.parse import urlparse
@@ -15,6 +16,7 @@ REPORTS = ROOT / "reports"
 DOCS = ROOT / "docs"
 DATA_DIR = DOCS / "data"
 RUNS_DIR = DOCS / "runs"
+HTML_REPORTS_DIR = DOCS / "reports"
 
 SITES = [
     ("jeanyipgroup", "Jean Yip Group", "jeanyipgroup.com"),
@@ -430,21 +432,44 @@ def extract_findings(rep_json, limit=8):
 
 
 def pick_median_run(scored_runs):
-    """Choose the run JSON whose performance score equals (or is closest to) the median."""
+    """Choose the (json, path) entry whose performance score matches the median."""
     if not scored_runs:
-        return None
+        return None, None
     ordered = sorted(scored_runs, key=lambda pair: pair[0])
-    return ordered[len(ordered) // 2][1]
+    chosen = ordered[len(ordered) // 2]
+    return chosen[1], chosen[2]
 
 
-def collect_site(slug, name, domain):
-    """Collect Mobile and Desktop multi-run stats and diagnostics for a single website."""
+def copy_median_html(rep_fp, run_id, slug, dev):
+    """Copy Lighthouse's official PageSpeed-style HTML report for the median run into docs/reports/."""
+    if not rep_fp:
+        return None
+    name = rep_fp.name
+    candidates = []
+    if name.endswith(".report.json"):
+        candidates.append(rep_fp.with_name(name[:-len(".report.json")] + ".report.html"))
+    elif name.endswith(".json"):
+        candidates.append(rep_fp.with_suffix(".html"))
+        candidates.append(rep_fp.with_name(name[:-len(".json")] + ".report.html"))
+    src = next((c for c in candidates if c.exists()), None)
+    if not src:
+        return None
+    dest_dir = HTML_REPORTS_DIR / str(run_id)
+    dest_dir.mkdir(parents=True, exist_ok=True)
+    dest_name = f"{slug}-{dev}.html"
+    shutil.copy2(src, dest_dir / dest_name)
+    return f"reports/{run_id}/{dest_name}"
+
+
+def collect_site(slug, name, domain, run_id="local"):
+    """Collect Mobile and Desktop multi-run stats, median HTML links, and diagnostics for a site."""
     site_dir = REPORTS / slug
     devices = {}
     lh_version = None
     fetch_times = []
     for dev in ("mobile", "desktop"):
-        files = sorted(site_dir.glob(f"{dev}-run-*.json")) if site_dir.exists() else []
+        report_files = sorted(site_dir.glob(f"{dev}-run-*.report.json")) if site_dir.exists() else []
+        files = report_files or (sorted(site_dir.glob(f"{dev}-run-*.json")) if site_dir.exists() else [])
         raw = {
             "score": [],
             "fcp_s": [],
@@ -481,7 +506,7 @@ def collect_site(slug, name, domain):
                 continue
             ok_count += 1
             score_100 = sc * 100.0
-            valid_jsons.append((score_100, j))
+            valid_jsons.append((score_100, j, fp))
 
             for lh_cat, out_key in CATEGORIES:
                 c_sc = (cats.get(lh_cat) or {}).get("score")
@@ -505,8 +530,9 @@ def collect_site(slug, name, domain):
             raw["ttfb_ms"].append(ttfb_ms)
             raw["mb"].append(tb / 1048576.0 if tb is not None else None)
 
+            clean_run_stem = fp.stem.replace(".report", "")
             item = {
-                "run": fp.stem,
+                "run": clean_run_stem,
                 "score": round(score_100),
                 "fcp_s": round(fcp_ms / 1000.0, 2) if fcp_ms is not None else None,
                 "lcp_s": round(lcp_ms / 1000.0, 2) if lcp_ms is not None else None,
@@ -526,7 +552,8 @@ def collect_site(slug, name, domain):
                     item[short_key] = round(val * 100)
             run_items.append(item)
 
-        rep_run = pick_median_run(valid_jsons)
+        rep_run, rep_fp = pick_median_run(valid_jsons)
+        report_html_rel = copy_median_html(rep_fp, run_id, slug, dev)
         findings, finding_counts = extract_findings(rep_run)
         cat_stats = {
             k: calc_stat(vals, 1.0, 0)
@@ -537,6 +564,7 @@ def collect_site(slug, name, domain):
         devices[dev] = {
             "ok_runs": ok_count,
             "fail_runs": fail_count,
+            "report_html": report_html_rel,
             "runs": run_items,
             "score": calc_stat(raw["score"], 1.0, 0),
             "fcp_s": calc_stat(raw["fcp_s"], 1.0, 2),
@@ -574,6 +602,8 @@ def write_step_summary(payload, summary_path):
     )
     if payload.get("pages_url"):
         lines.append(f"- **Client Web Dashboard (no login needed):** {payload['pages_url']}")
+    if payload.get("release_url"):
+        lines.append(f"- **Permanent Cold Archive (.zip):** {payload['release_url']}")
     lines.append("")
     lines.append("## Summary Scorecard (Median of 5 Runs per Device)")
     lines.append("")
@@ -611,6 +641,16 @@ def write_step_summary(payload, summary_path):
         print("\n".join(lines))
 
 
+def prune_old_html_reports(keep_ids):
+    """Keep interactive HTML reports for the most recent runs on GitHub Pages."""
+    if not HTML_REPORTS_DIR.exists():
+        return
+    keep_set = {str(x) for x in keep_ids if x}
+    for sub in sorted(HTML_REPORTS_DIR.iterdir()):
+        if sub.is_dir() and sub.name not in keep_set:
+            shutil.rmtree(sub, ignore_errors=True)
+
+
 def main():
     run_id = os.environ.get("GH_RUN_ID", "local")
     repo = os.environ.get("GH_REPO", "Am1nCmd/jyg-speed-benchmark")
@@ -618,8 +658,9 @@ def main():
     repo_name = repo.split("/")[1] if "/" in repo else repo
     pages_url = f"https://{owner}.github.io/{repo_name}/"
     run_url = f"https://github.com/{repo}/actions/runs/{run_id}" if run_id != "local" else None
+    release_url = f"https://github.com/{repo}/releases/tag/run-{run_id}" if run_id != "local" else None
 
-    sites_data = [collect_site(slug, name, domain) for slug, name, domain in SITES]
+    sites_data = [collect_site(slug, name, domain, run_id) for slug, name, domain in SITES]
     total_ok = sum(s["mobile"]["ok_runs"] + s["desktop"]["ok_runs"] for s in sites_data)
     total_fail = sum(s["mobile"]["fail_runs"] + s["desktop"]["fail_runs"] for s in sites_data)
     versions = sorted({s["lighthouse_version"] for s in sites_data if s["lighthouse_version"]})
@@ -629,6 +670,7 @@ def main():
     payload = {
         "run_id": run_id,
         "run_url": run_url,
+        "release_url": release_url,
         "pages_url": pages_url,
         "measured_at_utc": now_utc,
         "period_label": month_label,
@@ -659,9 +701,11 @@ def main():
         "period_label": month_label,
         "total_ok_runs": total_ok,
         "run_url": run_url,
+        "release_url": release_url,
         "file": f"runs/{run_id}.json",
     })
     idx_path.write_text(json.dumps(history[:36], indent=2) + "\n", encoding="utf-8")
+    prune_old_html_reports([h.get("run_id") for h in history[:12]])
 
     write_step_summary(payload, os.environ.get("GITHUB_STEP_SUMMARY"))
     print(f"Wrote dashboard data: {total_ok} OK runs, {total_fail} failed runs.")

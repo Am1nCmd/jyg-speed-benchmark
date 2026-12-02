@@ -16,5 +16,5 @@ Public, read-only automated speed, SEO, accessibility, and best-practices monito
 ## How Testing Works
 
 - Each run tests all 5 public homepages **5 times on Mobile** and **5 times on Desktop** (**50 Lighthouse 12 tests total** per cycle) across **Performance, Accessibility, Best Practices, and SEO**.
-- Both the **median** and full **`[min to max]`** spread are recorded separately for Mobile (`n=5`) and Desktop (`n=5`) so a single fast or slow load does not skew results, alongside top diagnostic causes and resource clues from the median run.
+- Both the **median** and full **`[min to max]`** spread are recorded separately for Mobile (`n=5`) and Desktop (`n=5`), alongside top diagnostic causes, How-To fix steps, and **official Google Lighthouse HTML reports** for each median run hosted permanently on GitHub Pages (`docs/reports/`), plus full cold `.zip` archives under [GitHub Releases](https://github.com/Am1nCmd/jyg-speed-benchmark/releases).
 - All checks are **100% read-only** against public URLs. No WordPress logins, private data, or live site modifications are performed here.

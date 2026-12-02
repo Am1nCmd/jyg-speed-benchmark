@@ -63,15 +63,17 @@ jobs:
               else
                 PRESET="--form-factor=mobile"
               fi
-              OUT="reports/${{ matrix.site.slug }}/${device}-run-${run}.json"
+              BASE="reports/${{ matrix.site.slug }}/${device}-run-${run}"
+              OUT_JSON="${BASE}.report.json"
+              OUT_HTML="${BASE}.report.html"
               for attempt in 1 2; do
-                rm -f "$OUT"
+                rm -f "$OUT_JSON" "$OUT_HTML"
                 npx lighthouse "${{ matrix.site.url }}" \
                   $PRESET --only-categories=performance,accessibility,best-practices,seo \
-                  --output=json --output-path="$OUT" \
+                  --output=json --output=html --output-path="$BASE" \
                   --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" \
                   --quiet || echo "::warning::${{ matrix.site.slug }} $device run $run attempt $attempt CLI failed"
-                if [ -s "$OUT" ] && python3 -c "import json,sys; d=json.load(open('$OUT')); sys.exit(0 if (not d.get('runtimeError') and (d.get('categories',{}).get('performance') or {}).get('score') is not None) else 1)"; then
+                if [ -s "$OUT_JSON" ] && [ -s "$OUT_HTML" ] && python3 -c "import json,sys; d=json.load(open('$OUT_JSON')); sys.exit(0 if (not d.get('runtimeError') and (d.get('categories',{}).get('performance') or {}).get('score') is not None) else 1)"; then
                   break
                 fi
                 echo "::warning::${{ matrix.site.slug }} $device run $run attempt $attempt had runtimeError; retrying after pause..."
@@ -118,6 +120,7 @@ jobs:
             mv "$dir" "reports/$slug"
           done
           echo "Total JSON reports: $(find reports -name '*.json' | wc -l)"
+          echo "Total HTML reports: $(find reports -name '*.html' | wc -l)"
 
       - name: Build Step Summary & GitHub Pages data
         env:
@@ -135,13 +138,31 @@ jobs:
           retention-days: 90
           if-no-files-found: warn
 
+      - name: Publish permanent raw archive to GitHub Releases
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          ARCHIVE="jyg-lighthouse-${{ github.run_id }}.zip"
+          python3 -m zipfile -c "$ARCHIVE" reports/
+          TAG="run-${{ github.run_id }}"
+          if gh release view "$TAG" --repo "${{ github.repository }}" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$ARCHIVE" --clobber --repo "${{ github.repository }}"
+          else
+            gh release create "$TAG" "$ARCHIVE" \
+              --repo "${{ github.repository }}" \
+              --title "Lighthouse Benchmark #${{ github.run_id }}" \
+              --notes "Permanent archive of all 50 Lighthouse 12 JSON and official PageSpeed-style HTML reports (5 websites x 5 Mobile + 5 Desktop)."
+          fi
+
       - name: Commit & publish dashboard updates
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data docs/runs
+          git add docs/data docs/runs docs/reports
           if ! git diff --cached --quiet; then
-            git commit -m "chore(benchmark): update speed dashboard for run ${{ github.run_id }} [skip ci]"
+            git commit -m "chore(benchmark): update speed dashboard & HTML reports for run ${{ github.run_id }} [skip ci]"
             git pull --rebase origin main || true
             git push origin main
           fi
