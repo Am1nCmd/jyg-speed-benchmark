@@ -43,6 +43,14 @@
       line-height: 1.5;
       font-variant-numeric: tabular-nums;
     }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+      background: #E2E8F0;
+      padding: 1px 4px;
+      border-radius: 4px;
+      color: var(--dark);
+    }
     .wrap {
       max-width: 1120px;
       margin: 0 auto;
@@ -296,8 +304,8 @@
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
-      align-items: center;
-      gap: 10px;
+      align-items: flex-end;
+      gap: 12px;
       margin: 28px 0 12px;
     }
     .section-title {
@@ -310,12 +318,19 @@
       font-size: 13px;
       margin: 2px 0 0;
     }
+    .diag-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
     .filter-pills {
       display: inline-flex;
       flex-wrap: wrap;
       gap: 6px;
     }
-    .filter-pill {
+    .filter-pill,
+    .toggle-btn {
       border: 1px solid var(--border);
       background: #FFFFFF;
       color: var(--dark);
@@ -327,11 +342,18 @@
       cursor: pointer;
       transition: all 0.15s ease;
     }
-    .filter-pill:hover:not(.active) { border-color: var(--blue); color: var(--blue); }
+    .filter-pill:hover:not(.active),
+    .toggle-btn:hover { border-color: var(--blue); color: var(--blue); }
     .filter-pill.active {
       background: var(--blue);
       border-color: var(--blue);
       color: #FFFFFF;
+    }
+    .toggle-btn {
+      border-style: dashed;
+      color: var(--blue);
+      background: var(--ice-bg);
+      border-color: var(--blue);
     }
     .diag-grid {
       display: grid;
@@ -390,19 +412,29 @@
       flex-direction: column;
       gap: 8px;
     }
-    .issue-row {
-      padding: 8px 10px;
+    details.issue-item {
       border-radius: 6px;
       background: #F8FAFC;
       border: 1px solid #E2E8F0;
+      overflow: hidden;
     }
-    .issue-top {
+    details.issue-item[open] {
+      background: #FFFFFF;
+      border-color: var(--blue);
+      box-shadow: 0 1px 4px rgba(11, 78, 162, 0.08);
+    }
+    summary.issue-summary {
+      list-style: none;
+      padding: 9px 11px;
+      cursor: pointer;
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
-      align-items: baseline;
+      align-items: center;
       gap: 6px 10px;
     }
+    summary.issue-summary::-webkit-details-marker { display: none; }
+    summary.issue-summary:hover { background: #F1F5F9; }
     .issue-title-wrap {
       display: flex;
       align-items: center;
@@ -411,6 +443,13 @@
       font-weight: 700;
       font-size: 13px;
       color: var(--dark);
+      flex: 1 1 220px;
+    }
+    .issue-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-left: auto;
     }
     .issue-impact {
       font-size: 12px;
@@ -418,13 +457,52 @@
       color: var(--red);
       white-space: nowrap;
     }
-    .issue-examples {
-      margin-top: 4px;
+    .issue-chevron {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--blue);
+      white-space: nowrap;
+    }
+    details.issue-item[open] .issue-chevron { color: var(--dark); }
+    .issue-detail {
+      padding: 10px 12px 12px;
+      border-top: 1px solid #E2E8F0;
+      background: #FFFFFF;
+      font-size: 12.5px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .detail-block {
+      line-height: 1.5;
+      color: var(--text);
+    }
+    .detail-label {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-right: 4px;
+    }
+    .howto-box {
+      background: var(--mint-bg);
+      border-left: 3px solid var(--mint-accent);
+      padding: 8px 10px;
+      border-radius: 4px;
+      line-height: 1.5;
+      color: var(--dark);
+    }
+    .howto-box .detail-label { color: var(--teal); }
+    .example-list {
+      margin: 4px 0 0;
+      padding-left: 16px;
       font-size: 11.5px;
       color: var(--muted);
-      line-height: 1.45;
       overflow-wrap: anywhere;
     }
+    .example-list li { margin-bottom: 2px; }
     .issue-empty {
       font-size: 13px;
       color: var(--muted);
@@ -515,6 +593,8 @@
     }
     .tab:focus-visible,
     .filter-pill:focus-visible,
+    .toggle-btn:focus-visible,
+    summary.issue-summary:focus-visible,
     select:focus-visible,
     .meta-bar a:focus-visible {
       outline: 2px solid var(--blue);
@@ -548,14 +628,14 @@
     <h1>Automated Speed, SEO &amp; Quality Benchmark</h1>
     <p class="subtitle">
       Independent, read-only Lighthouse 12 checks across all five JYG public WordPress homepages.
-      Every cycle tests each site 5 times on Mobile and 5 times on Desktop (50 runs total), tracking Performance, Accessibility, Best Practices, SEO, and exact optimization causes.
+      Every cycle tests each site 5 times on Mobile and 5 times on Desktop (50 runs total), showing Performance, Accessibility, Best Practices, SEO, exact causes, and step-by-step How-To fixes.
     </p>
     <div class="divider"></div>
 
     <div class="callout">
       <h3>How testing works (No guesswork, no single lucky load)</h3>
       <div>
-        Instead of relying on a single page load, this benchmark runs <strong>5 Mobile + 5 Desktop Lighthouse 12 tests per homepage (50 runs total)</strong> in clean automated cloud browsers, reporting the median and full <code>[min–max]</code> spread alongside actionable causes. Live websites are never altered.
+        Instead of relying on a single page load, this benchmark runs <strong>5 Mobile + 5 Desktop Lighthouse 12 tests per homepage (50 runs total)</strong> in clean automated cloud browsers. Click any flagged issue below to see <strong>why it lowers your score</strong>, <strong>exact files/elements involved</strong>, and <strong>practical How-To fix steps</strong>. Live websites are never altered.
       </div>
     </div>
 
@@ -598,15 +678,18 @@
 
     <div class="section-head">
       <div>
-        <h2 class="section-title">Top Causes &amp; Action Items (Median Run Diagnostics)</h2>
-        <p class="section-sub">Key bottlenecks and failing checks identified from the middle-scoring run for each website.</p>
+        <h2 class="section-title">What Hurts Scores &amp; How to Fix It</h2>
+        <p class="section-sub">Click any row below to see the plain-English cause, affected files/elements, and How-To remediation steps.</p>
       </div>
-      <div class="filter-pills" role="group" aria-label="Filter diagnostics by category">
-        <button class="filter-pill active" type="button" data-cat="all">All Issues</button>
-        <button class="filter-pill" type="button" data-cat="performance">Speed</button>
-        <button class="filter-pill" type="button" data-cat="seo">SEO</button>
-        <button class="filter-pill" type="button" data-cat="accessibility">Accessibility</button>
-        <button class="filter-pill" type="button" data-cat="best_practices">Best Practices</button>
+      <div class="diag-toolbar">
+        <div class="filter-pills" role="group" aria-label="Filter diagnostics by category">
+          <button class="filter-pill active" type="button" data-cat="all">All Issues</button>
+          <button class="filter-pill" type="button" data-cat="performance">Speed</button>
+          <button class="filter-pill" type="button" data-cat="seo">SEO</button>
+          <button class="filter-pill" type="button" data-cat="accessibility">Accessibility</button>
+          <button class="filter-pill" type="button" data-cat="best_practices">Best Practices</button>
+        </div>
+        <button class="toggle-btn" type="button" id="expandAllBtn">Expand All Details</button>
       </div>
     </div>
     <div class="diag-grid" id="diagGrid"></div>
@@ -639,6 +722,7 @@
     let currentFile = 'data/latest.json';
     let currentDevice = 'mobile';
     let currentCategory = 'all';
+    let expandAll = false;
 
     const CAT_META = [
       { key: 'performance', label: 'Speed' },
@@ -654,6 +738,10 @@
         .replace(/>/g, '&gt;')
         .replace(/"/g, '&quot;')
         .replace(/'/g, '&#39;');
+    }
+
+    function fmtRichText(val) {
+      return escHtml(val).replace(/`([^`]+)`/g, '<code>$1</code>');
     }
 
     function pillClass(score) {
@@ -750,20 +838,19 @@
         let rows = [];
         if (currentCategory === 'all') {
           const ordered = [];
-          // Include top 3 Performance causes plus up to 2 from SEO, Accessibility, Best Practices
-          for (const f of (findings.performance || []).slice(0, 3)) {
+          for (const f of (findings.performance || []).slice(0, 4)) {
             ordered.push({ cat: 'performance', catLabel: 'Speed', item: f });
           }
           for (const key of ['seo', 'accessibility', 'best_practices']) {
             const label = CAT_META.find(c => c.key === key).label;
-            for (const f of (findings[key] || []).slice(0, 2)) {
+            for (const f of (findings[key] || []).slice(0, 3)) {
               ordered.push({ cat: key, catLabel: label, item: f });
             }
           }
           rows = ordered;
         } else {
           const label = CAT_META.find(c => c.key === currentCategory).label;
-          rows = (findings[currentCategory] || []).slice(0, 6).map(f => ({
+          rows = (findings[currentCategory] || []).slice(0, 8).map(f => ({
             cat: currentCategory,
             catLabel: label,
             item: f,
@@ -775,31 +862,47 @@
 
         let bodyHtml = '';
         if (rows.length > 0) {
-          bodyHtml = '<div class="issue-list">' + rows.map(({ cat, catLabel, item }) => {
-            const exs = (item.examples || []).map(e => escHtml(e)).join(' · ');
+          bodyHtml = '<div class="issue-list">' + rows.map(({ cat, catLabel, item }, rIdx) => {
             const impactText = item.summary ? escHtml(item.summary) : `Score ${item.score}/100`;
+            const exList = (item.examples || []).length
+              ? `<div class="detail-block"><span class="detail-label">Affected (${item.items_count || item.examples.length}):</span><ul class="example-list">${item.examples.map(e => `<li>${fmtRichText(e)}</li>`).join('')}</ul></div>`
+              : '';
+            const whyBlock = item.why
+              ? `<div class="detail-block"><span class="detail-label">Why this hurts:</span> ${fmtRichText(item.why)}</div>`
+              : '';
+            const howBlock = item.howto
+              ? `<div class="howto-box"><span class="detail-label">How to fix:</span> ${fmtRichText(item.howto)}</div>`
+              : '';
+            const openAttr = expandAll ? ' open' : '';
             return `
-              <div class="issue-row">
-                <div class="issue-top">
+              <details class="issue-item"${openAttr}>
+                <summary class="issue-summary">
                   <div class="issue-title-wrap">
                     <span class="cat-tag ${cat}">${catLabel}</span>
-                    <span>${escHtml(item.title)}</span>
+                    <span>${fmtRichText(item.title)}</span>
                   </div>
-                  <span class="issue-impact">${impactText}</span>
+                  <div class="issue-right">
+                    <span class="issue-impact">${impactText}</span>
+                    <span class="issue-chevron">Why &amp; How-to ▾</span>
+                  </div>
+                </summary>
+                <div class="issue-detail">
+                  ${whyBlock}
+                  ${howBlock}
+                  ${exList}
                 </div>
-                ${exs ? `<div class="issue-examples">${exs}</div>` : ''}
-              </div>
+              </details>
             `;
           }).join('') + '</div>';
           if (totalInCat && totalInCat > rows.length) {
             bodyHtml += `<div class="issue-empty">Showing top ${rows.length} of ${totalInCat} flagged checks in this category.</div>`;
           }
         } else if (!hasCat && Object.keys(findings).length === 0) {
-          bodyHtml = `<div class="issue-empty">Detailed diagnostics were not saved in this earlier run. Select the latest run once the new workflow finishes.</div>`;
+          bodyHtml = `<div class="issue-empty">Detailed diagnostics were not saved in this earlier run. Select the latest run above to view full causes and How-To steps.</div>`;
         } else if (!hasCat) {
-          bodyHtml = `<div class="issue-empty">This older run recorded Performance only. Select a newer run or switch filter to <strong>Speed</strong>.</div>`;
+          bodyHtml = `<div class="issue-empty">This older run recorded Performance only. Select the latest run to view SEO, Accessibility, and Best Practices causes.</div>`;
         } else {
-          bodyHtml = `<div class="issue-empty">All automated checks in this category scored 90+ or passed.</div>`;
+          bodyHtml = `<div class="issue-empty">All automated checks in this category scored 90+ or passed cleanly.</div>`;
         }
 
         return `
@@ -936,6 +1039,16 @@
           btn.classList.add('active');
           currentCategory = btn.dataset.cat;
           render();
+        });
+      });
+
+      const expBtn = document.getElementById('expandAllBtn');
+      expBtn.addEventListener('click', () => {
+        expandAll = !expandAll;
+        expBtn.textContent = expandAll ? 'Collapse All Details' : 'Expand All Details';
+        document.querySelectorAll('details.issue-item').forEach(el => {
+          if (expandAll) el.setAttribute('open', '');
+          else el.removeAttribute('open');
         });
       });
 

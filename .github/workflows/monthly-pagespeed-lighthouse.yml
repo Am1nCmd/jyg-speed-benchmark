@@ -63,12 +63,21 @@ jobs:
               else
                 PRESET="--form-factor=mobile"
               fi
-              npx lighthouse "${{ matrix.site.url }}" \
-                $PRESET --only-categories=performance,accessibility,best-practices,seo \
-                --output=json --output-path="reports/${{ matrix.site.slug }}/${device}-run-${run}.json" \
-                --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" \
-                --quiet || echo "::warning::${{ matrix.site.slug }} $device run $run failed"
-              sleep 2
+              OUT="reports/${{ matrix.site.slug }}/${device}-run-${run}.json"
+              for attempt in 1 2; do
+                rm -f "$OUT"
+                npx lighthouse "${{ matrix.site.url }}" \
+                  $PRESET --only-categories=performance,accessibility,best-practices,seo \
+                  --output=json --output-path="$OUT" \
+                  --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" \
+                  --quiet || echo "::warning::${{ matrix.site.slug }} $device run $run attempt $attempt CLI failed"
+                if [ -s "$OUT" ] && python3 -c "import json,sys; d=json.load(open('$OUT')); sys.exit(0 if (not d.get('runtimeError') and (d.get('categories',{}).get('performance') or {}).get('score') is not None) else 1)"; then
+                  break
+                fi
+                echo "::warning::${{ matrix.site.slug }} $device run $run attempt $attempt had runtimeError; retrying after pause..."
+                sleep 8
+              done
+              sleep 4
               echo "::endgroup::"
             done
           done
