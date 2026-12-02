@@ -1,5 +1,14 @@
 [
   {
+    "run_id": "46796131747",
+    "measured_at_utc": "2026-12-02 02:46 UTC",
+    "period_label": "December 2026",
+    "total_ok_runs": 50,
+    "run_url": "https://github.com/Am1nCmd/jyg-speed-benchmark/actions/runs/46796131747",
+    "release_url": "https://github.com/Am1nCmd/jyg-speed-benchmark/releases/tag/run-46796131747",
+    "file": "runs/46796131747.json"
+  },
+  {
     "run_id": "46789512187",
     "measured_at_utc": "2026-12-02 01:58 UTC",
     "period_label": "December 2026",

@@ -1,0 +1,5203 @@
+{
+  "run_id": "46796131747",
+  "run_url": "https://github.com/Am1nCmd/jyg-speed-benchmark/actions/runs/46796131747",
+  "release_url": "https://github.com/Am1nCmd/jyg-speed-benchmark/releases/tag/run-46796131747",
+  "pages_url": "https://am1ncmd.github.io/jyg-speed-benchmark/",
+  "measured_at_utc": "2026-12-02 02:46 UTC",
+  "period_label": "December 2026",
+  "trigger": "workflow_dispatch",
+  "lighthouse_version": "12.8.2",
+  "total_ok_runs": 50,
+  "total_fail_runs": 0,
+  "sites": [
+    {
+      "slug": "jeanyipgroup",
+      "name": "Jean Yip Group",
+      "domain": "jeanyipgroup.com",
+      "lighthouse_version": "12.8.2",
+      "fetch_range": [
+        "2026-12-02T02:35:12.380Z",
+        "2026-12-02T02:40:47.690Z"
+      ],
+      "mobile": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "report_html": "reports/46796131747/jeanyipgroup-mobile.html",
+        "runs": [
+          {
+            "run": "mobile-run-1",
+            "score": 25,
+            "fcp_s": 8.94,
+            "lcp_s": 9.96,
+            "cls": 0,
+            "tbt_ms": 4273,
+            "si_s": 15.06,
+            "ttfb_ms": 1892,
+            "mb": 5.02,
+            "acc": 85,
+            "bp": 57,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-2",
+            "score": 28,
+            "fcp_s": 6.18,
+            "lcp_s": 7.08,
+            "cls": 0,
+            "tbt_ms": 2322,
+            "si_s": 11.92,
+            "ttfb_ms": 1830,
+            "mb": 4.91,
+            "acc": 85,
+            "bp": 57,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-3",
+            "score": 29,
+            "fcp_s": 6.43,
+            "lcp_s": 7.79,
+            "cls": 0,
+            "tbt_ms": 1990,
+            "si_s": 13.06,
+            "ttfb_ms": 1870,
+            "mb": 4.77,
+            "acc": 85,
+            "bp": 57,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-4",
+            "score": 28,
+            "fcp_s": 7.05,
+            "lcp_s": 7.74,
+            "cls": 0,
+            "tbt_ms": 2322,
+            "si_s": 12.6,
+            "ttfb_ms": 2029,
+            "mb": 4.97,
+            "acc": 85,
+            "bp": 54,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-5",
+            "score": 28,
+            "fcp_s": 5.88,
+            "lcp_s": 7.28,
+            "cls": 0,
+            "tbt_ms": 2698,
+            "si_s": 12.21,
+            "ttfb_ms": 1866,
+            "mb": 5.03,
+            "acc": 85,
+            "bp": 57,
+            "seo": 92
+          }
+        ],
+        "score": {
+          "median": 28,
+          "min": 25,
+          "max": 29,
+          "n": 5,
+          "values": [
+            25,
+            28,
+            28,
+            28,
+            29
+          ]
+        },
+        "fcp_s": {
+          "median": 6.43,
+          "min": 5.88,
+          "max": 8.94,
+          "n": 5,
+          "values": [
+            5.88,
+            6.18,
+            6.43,
+            7.05,
+            8.94
+          ]
+        },
+        "lcp_s": {
+          "median": 7.74,
+          "min": 7.08,
+          "max": 9.96,
+          "n": 5,
+          "values": [
+            7.08,
+            7.28,
+            7.74,
+            7.79,
+            9.96
+          ]
+        },
+        "cls": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "n": 5,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "tbt_ms": {
+          "median": 2322,
+          "min": 1990,
+          "max": 4273,
+          "n": 5,
+          "values": [
+            1990,
+            2322,
+            2322,
+            2698,
+            4273
+          ]
+        },
+        "si_s": {
+          "median": 12.6,
+          "min": 11.92,
+          "max": 15.06,
+          "n": 5,
+          "values": [
+            11.92,
+            12.21,
+            12.6,
+            13.06,
+            15.06
+          ]
+        },
+        "ttfb_ms": {
+          "median": 1870,
+          "min": 1830,
+          "max": 2029,
+          "n": 5,
+          "values": [
+            1830,
+            1866,
+            1870,
+            1892,
+            2029
+          ]
+        },
+        "mb": {
+          "median": 4.97,
+          "min": 4.77,
+          "max": 5.03,
+          "n": 5,
+          "values": [
+            4.77,
+            4.91,
+            4.97,
+            5.02,
+            5.03
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 28,
+            "min": 25,
+            "max": 29,
+            "n": 5,
+            "values": [
+              25,
+              28,
+              28,
+              28,
+              29
+            ]
+          },
+          "accessibility": {
+            "median": 85,
+            "min": 85,
+            "max": 85,
+            "n": 5,
+            "values": [
+              85,
+              85,
+              85,
+              85,
+              85
+            ]
+          },
+          "best_practices": {
+            "median": 57,
+            "min": 54,
+            "max": 57,
+            "n": 5,
+            "values": [
+              54,
+              57,
+              57,
+              57,
+              57
+            ]
+          },
+          "seo": {
+            "median": 92,
+            "min": 92,
+            "max": 92,
+            "n": 5,
+            "values": [
+              92,
+              92,
+              92,
+              92,
+              92
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "render-blocking-resources",
+              "title": "Eliminate render-blocking resources",
+              "summary": "Est savings of 5,140 ms",
+              "score": 0,
+              "impact_ms": 5140,
+              "impact_kb": 0,
+              "items_count": 46,
+              "why": "Browsers must finish downloading these stylesheets and scripts before drawing the top of the page, leaving visitors looking at a blank screen.",
+              "howto": "Defer non-critical JavaScript (such as sliders, Maps, and lightbox popups), inline tiny above-the-fold CSS, and trim Google Fonts weights loaded in <head>.",
+              "examples": [
+                "jeanyipgroup.com/.../dynamic-mobmenu.css (~502 ms)",
+                "maps.googleapis.com/.../js (~3,386 ms)",
+                "fonts.googleapis.com/css (~925 ms)",
+                "cdn.jsdelivr.net/.../flatpickr.min.css (~959 ms)",
+                "jeanyipgroup.com/.../rs6.min.js (~2,941 ms)"
+              ]
+            },
+            {
+              "id": "server-response-time",
+              "title": "Reduce initial server response time",
+              "summary": "Root document took 2,030 ms",
+              "score": 0,
+              "impact_ms": 1929,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "The web server takes too long to send the first HTML byte, usually because public homepage HTML is rebuilt dynamically by WordPress on every cold visit.",
+              "howto": "Enable Cloudflare HTML page caching or full-page caching for logged-out visitors while bypassing wp-admin, login cookies, and booking/contact form submissions.",
+              "examples": [
+                "jeanyipgroup.com/"
+              ]
+            },
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 866 KiB",
+              "score": 0,
+              "impact_ms": 1190,
+              "impact_kb": 866,
+              "items_count": 15,
+              "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
+              "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
+              "examples": [
+                "static.hotjar.com/.../1300354-f42f6f2b.js (~116 KiB)",
+                "jeanyipgroup.com/.../rs6.min.js (~104 KiB)",
+                "jeanyipgroup.com/jygAnalyt...zn0P0oH0pnKWgUDFtYq7cQVTM (~83 KiB)",
+                "jeanyipgroup.com/jygAnalytics (~72 KiB)",
+                "jeanyipgroup.com/jygAnalyt...Wq_mYymPeqGWg1YKmDEgDLVMw (~70 KiB)"
+              ]
+            },
+            {
+              "id": "unused-css-rules",
+              "title": "Reduce unused CSS",
+              "summary": "Est savings of 129 KiB",
+              "score": 0,
+              "impact_ms": 660,
+              "impact_kb": 129,
+              "items_count": 6,
+              "why": "Large theme and plugin stylesheets force phones to download and process styling rules for widgets that do not appear on the homepage.",
+              "howto": "Enable unused-CSS trimming or per-page asset unloading in your performance plugin on staging and verify accordion/mobile-menu styling carefully.",
+              "examples": [
+                "jeanyipgroup.com/.../js_composer.min.css (~45 KiB)",
+                "jeanyipgroup.com/.../style.css (~28 KiB)",
+                "/* ///////////////////////...g *  */html {  scrol\u2026 } \u2026 (~17 KiB)",
+                "jeanyipgroup.com/.../plugin.css (~16 KiB)",
+                "jeanyipgroup.com/.../all.min.css (~12 KiB)"
+              ]
+            },
+            {
+              "id": "uses-rel-preconnect",
+              "title": "Preconnect to required origins",
+              "summary": "Est savings of 160 ms",
+              "score": 0,
+              "impact_ms": 159,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Connecting to external hosts mid-load costs extra DNS and TLS round-trips before assets can start downloading.",
+              "howto": "Keep third-party origins to a minimum and add `rel=\"preconnect\"` hints only for essential origins used immediately at load.",
+              "examples": [
+                "maps.googleapis.com/ (~159 ms)"
+              ]
+            },
+            {
+              "id": "unminified-css",
+              "title": "Minify CSS",
+              "summary": "Est savings of 13 KiB",
+              "score": 0,
+              "impact_ms": 100,
+              "impact_kb": 13,
+              "items_count": 2,
+              "why": "Uncompressed CSS files contain comments and whitespace that bloat stylesheet downloads.",
+              "howto": "Enable CSS minification in your caching/optimization plugin cleanly on staging.",
+              "examples": [
+                "jeanyipgroup.com/.../style.css (~10 KiB)",
+                "jeanyipgroup.com/.../plugin.css (~3 KiB)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 685 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 685,
+              "items_count": 24,
+              "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
+              "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
+              "examples": [
+                "jeanyipgroup.com/.../bg-3-testimo-1.jpg (~99 KiB)",
+                "jeanyipgroup.com/.../Classic-Pedicure.jpg (~77 KiB)",
+                "jeanyipgroup.com/.../Jean-Yip-Beauty.jpg (~72 KiB)",
+                "jeanyipgroup.com/.../e-lght.jpg (~66 KiB)",
+                "jeanyipgroup.com/.../r6.jpg (~60 KiB)"
+              ]
+            },
+            {
+              "id": "modern-image-formats",
+              "title": "Serve images in next-gen formats",
+              "summary": "Est savings of 366 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 366,
+              "items_count": 11,
+              "why": "Older PNG and JPG banner files are much heavier to transfer on mobile networks than WebP or AVIF equivalents.",
+              "howto": "Convert homepage hero banners, background photos, and thumbnails to compressed WebP/AVIF while keeping originals backed up.",
+              "examples": [
+                "jeanyipgroup.com/.../homebaner-hairspa.jpg (~94 KiB)",
+                "jeanyipgroup.com/.../bg-3-testimo-1.jpg (~57 KiB)",
+                "jeanyipgroup.com/.../Jean-Yip-Beauty.jpg (~45 KiB)",
+                "jeanyipgroup.com/.../Classic-Pedicure.jpg (~37 KiB)",
+                "jeanyipgroup.com/.../e-lght.jpg (~32 KiB)"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "frame-title",
+              "title": "`<frame>` or `<iframe>` elements do not have a title",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Embedded `<iframe>` maps or widgets without a `title` attribute cannot be identified by assistive tools.",
+              "howto": "Add a clear `title=\"Outlet location map\"` (or equivalent label) to every `<iframe>` embed on the homepage.",
+              "examples": [
+                "<iframe loading=\"lazy\" width=\"100%\" height=\"260px\" src=\"https://www...."
+              ]
+            },
+            {
+              "id": "link-name",
+              "title": "Links do not have a discernible name",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 9,
+              "why": "Icon-only links or carousel arrows with no text label appear blank to screen readers.",
+              "howto": "Add clear `aria-label` attributes or hidden descriptive text inside icon links, social buttons, and slider arrows.",
+              "examples": [
+                "<a target=\"_self\" href=\"//jeanyipgroup.com/hair\" style=\"touch-action...",
+                "<a class=\"simple-ajax-popup-align-top\" href=\"https://jeanyipgroup.co..."
+              ]
+            },
+            {
+              "id": "list",
+              "title": "Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "HTML `<ul>`/`<ol>` lists must contain only `<li>` items directly; carousel wrappers inserted directly inside `<ul>` break semantic lists.",
+              "howto": "Use `<div>` instead of `<ul>` for owl-carousel wrappers or ensure direct children are `<li>` items.",
+              "examples": [
+                "<ul class=\"owl-carousel client__slides owl-theme\" data-visible=\"6\" s..."
+              ]
+            },
+            {
+              "id": "listitem",
+              "title": "List items (`<li>`) are not contained within `<ul>`, `<ol>` or `<menu>` parent elements.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 7,
+              "why": "`<li>` elements appear outside a valid parent `<ul>` or `<ol>` list container.",
+              "howto": "Wrap orphaned `<li>` elements in a matching list tag or switch the carousel item markup to standard `<div>` cards.",
+              "examples": [
+                "<li>"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "deprecations",
+              "title": "Uses deprecated APIs",
+              "summary": "2 warnings found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Loaded scripts call browser APIs scheduled for removal, which risks future browser compatibility bugs.",
+              "howto": "Update older plugins/themes and identify whether warnings come from Cloudflare challenge/bot scripts or bundled theme JS.",
+              "examples": [
+                "FencedFrame (jeanyipgroup.com/.../main.js)",
+                "StorageType.persistent is deprecated (jeanyipgroup.com/.../main.js)"
+              ]
+            },
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "7 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 7,
+              "why": "External ad and analytics pixels rely on third-party cookies that modern browsers are phasing out or blocking.",
+              "howto": "Audit marketing tags (Google Ads, TikTok, Facebook, chat widgets) and migrate essential tracking to first-party or consented loading.",
+              "examples": [
+                "bzrcdn.openai.com/sdk/oaiq.min.js",
+                "analytics.tiktok.com/.../events.js",
+                "googleads.g.doubleclick.net/.../17086083265",
+                "bat.bing.com/action/0",
+                "www.facebook.com/tr"
+              ]
+            },
+            {
+              "id": "image-size-responsive",
+              "title": "Serves images with low resolution",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Displayed images are stretched larger than their natural file resolution, making logos or icons look blurry on Retina phones.",
+              "howto": "Upload crisp 2x/SVG logos and icons large enough to match their rendered dimensions across high-DPI screens.",
+              "examples": [
+                "jeanyipgroup.com/.../jeanyip-logo.png.webp"
+              ]
+            },
+            {
+              "id": "errors-in-console",
+              "title": "Browser errors were logged to the console",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Failed network requests (`HTTP 403/404`) or JavaScript runtime exceptions break tracking reliability and lower site quality.",
+              "howto": "Inspect the failing endpoints listed below (e.g. server-side analytics/GTM proxy endpoints returning HTTP 403) and fix routing or Cloudflare WAF exceptions.",
+              "examples": [
+                "Failed to load resource: the server responded with a status of 403 () (jeanyipgroup.com/.../c)"
+              ]
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Chrome DevTools flagged browser compatibility, cookie, or resource policy warnings during page load.",
+              "howto": "Review the flagged ad/cookie/CORS sources listed below and align cookie attributes (`SameSite=None; Secure`) or remove unused trackers.",
+              "examples": [
+                "Cookie: bzrcdn.openai.com/sdk/oaiq.min.js, analytics.tiktok.com/.../events.js"
+              ]
+            },
+            {
+              "id": "valid-source-maps",
+              "title": "Missing source maps for large first-party JavaScript",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "why": "Large first-party JavaScript bundles lack `.map` files, making production errors harder for maintainers to debug.",
+              "howto": "Optional code hygiene fix: configure build tools or caching plugins not to expose broken sourceMap comments without maps.",
+              "examples": []
+            }
+          ],
+          "seo": [
+            {
+              "id": "crawlable-anchors",
+              "title": "Links are not crawlable",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Empty or JavaScript-only `<a>` links without real destinations prevent search crawlers and assistive tools from following links reliably.",
+              "howto": "Use real `href` URLs on navigation links, or use semantic `<button>` elements for lightbox/modal close controls instead of anchor tags without `href`.",
+              "examples": [
+                "<a class=\"lb-cancel\">",
+                "<a class=\"lb-close\">"
+              ]
+            }
+          ]
+        },
+        "finding_counts": {
+          "performance": 22,
+          "accessibility": 4,
+          "best_practices": 6,
+          "seo": 1
+        }
+      },
+      "desktop": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "report_html": "reports/46796131747/jeanyipgroup-desktop.html",
+        "runs": [
+          {
+            "run": "desktop-run-1",
+            "score": 77,
+            "fcp_s": 1.45,
+            "lcp_s": 1.64,
+            "cls": 0.003,
+            "tbt_ms": 161,
+            "si_s": 4.15,
+            "ttfb_ms": 1887,
+            "mb": 5.09,
+            "acc": 77,
+            "bp": 59,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-2",
+            "score": 75,
+            "fcp_s": 1.62,
+            "lcp_s": 1.96,
+            "cls": 0.003,
+            "tbt_ms": 97,
+            "si_s": 5.39,
+            "ttfb_ms": 1934,
+            "mb": 5.03,
+            "acc": 77,
+            "bp": 59,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-3",
+            "score": 73,
+            "fcp_s": 1.49,
+            "lcp_s": 1.77,
+            "cls": 0.003,
+            "tbt_ms": 192,
+            "si_s": 4.18,
+            "ttfb_ms": 2069,
+            "mb": 5.12,
+            "acc": 77,
+            "bp": 56,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-4",
+            "score": 74,
+            "fcp_s": 1.6,
+            "lcp_s": 1.98,
+            "cls": 0.004,
+            "tbt_ms": 143,
+            "si_s": 4.28,
+            "ttfb_ms": 1873,
+            "mb": 5.01,
+            "acc": 77,
+            "bp": 59,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-5",
+            "score": 76,
+            "fcp_s": 1.31,
+            "lcp_s": 1.75,
+            "cls": 0.003,
+            "tbt_ms": 176,
+            "si_s": 4.32,
+            "ttfb_ms": 1778,
+            "mb": 5.56,
+            "acc": 77,
+            "bp": 59,
+            "seo": 92
+          }
+        ],
+        "score": {
+          "median": 75,
+          "min": 73,
+          "max": 77,
+          "n": 5,
+          "values": [
+            73,
+            74,
+            75,
+            76,
+            77
+          ]
+        },
+        "fcp_s": {
+          "median": 1.49,
+          "min": 1.31,
+          "max": 1.62,
+          "n": 5,
+          "values": [
+            1.31,
+            1.45,
+            1.49,
+            1.6,
+            1.62
+          ]
+        },
+        "lcp_s": {
+          "median": 1.77,
+          "min": 1.64,
+          "max": 1.98,
+          "n": 5,
+          "values": [
+            1.64,
+            1.75,
+            1.77,
+            1.96,
+            1.98
+          ]
+        },
+        "cls": {
+          "median": 0.003,
+          "min": 0.003,
+          "max": 0.004,
+          "n": 5,
+          "values": [
+            0.003,
+            0.003,
+            0.003,
+            0.003,
+            0.004
+          ]
+        },
+        "tbt_ms": {
+          "median": 161,
+          "min": 97,
+          "max": 192,
+          "n": 5,
+          "values": [
+            97,
+            143,
+            161,
+            176,
+            192
+          ]
+        },
+        "si_s": {
+          "median": 4.28,
+          "min": 4.15,
+          "max": 5.39,
+          "n": 5,
+          "values": [
+            4.15,
+            4.18,
+            4.28,
+            4.32,
+            5.39
+          ]
+        },
+        "ttfb_ms": {
+          "median": 1887,
+          "min": 1778,
+          "max": 2069,
+          "n": 5,
+          "values": [
+            1778,
+            1873,
+            1887,
+            1934,
+            2069
+          ]
+        },
+        "mb": {
+          "median": 5.09,
+          "min": 5.01,
+          "max": 5.56,
+          "n": 5,
+          "values": [
+            5.01,
+            5.03,
+            5.09,
+            5.12,
+            5.56
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 75,
+            "min": 73,
+            "max": 77,
+            "n": 5,
+            "values": [
+              73,
+              74,
+              75,
+              76,
+              77
+            ]
+          },
+          "accessibility": {
+            "median": 77,
+            "min": 77,
+            "max": 77,
+            "n": 5,
+            "values": [
+              77,
+              77,
+              77,
+              77,
+              77
+            ]
+          },
+          "best_practices": {
+            "median": 59,
+            "min": 56,
+            "max": 59,
+            "n": 5,
+            "values": [
+              56,
+              59,
+              59,
+              59,
+              59
+            ]
+          },
+          "seo": {
+            "median": 92,
+            "min": 92,
+            "max": 92,
+            "n": 5,
+            "values": [
+              92,
+              92,
+              92,
+              92,
+              92
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "server-response-time",
+              "title": "Reduce initial server response time",
+              "summary": "Root document took 1,930 ms",
+              "score": 0,
+              "impact_ms": 1834,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "The web server takes too long to send the first HTML byte, usually because public homepage HTML is rebuilt dynamically by WordPress on every cold visit.",
+              "howto": "Enable Cloudflare HTML page caching or full-page caching for logged-out visitors while bypassing wp-admin, login cookies, and booking/contact form submissions.",
+              "examples": [
+                "jeanyipgroup.com/"
+              ]
+            },
+            {
+              "id": "render-blocking-resources",
+              "title": "Eliminate render-blocking resources",
+              "summary": "Est savings of 1,220 ms",
+              "score": 0,
+              "impact_ms": 1224,
+              "impact_kb": 0,
+              "items_count": 45,
+              "why": "Browsers must finish downloading these stylesheets and scripts before drawing the top of the page, leaving visitors looking at a blank screen.",
+              "howto": "Defer non-critical JavaScript (such as sliders, Maps, and lightbox popups), inline tiny above-the-fold CSS, and trim Google Fonts weights loaded in <head>.",
+              "examples": [
+                "jeanyipgroup.com/.../dynamic-mobmenu.css (~180 ms)",
+                "maps.googleapis.com/.../js (~549 ms)",
+                "fonts.googleapis.com/css (~266 ms)",
+                "jeanyipgroup.com/.../rs6.min.js (~459 ms)",
+                "jeanyipgroup.com/.../rbtools.min.js (~403 ms)"
+              ]
+            },
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 883 KiB",
+              "score": 0,
+              "impact_ms": 220,
+              "impact_kb": 883,
+              "items_count": 15,
+              "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
+              "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
+              "examples": [
+                "static.hotjar.com/.../1300354-f42f6f2b.js (~128 KiB)",
+                "jeanyipgroup.com/.../rs6.min.js (~104 KiB)",
+                "jeanyipgroup.com/jygAnalyt...zn0P0oH0pnKWgUDFtYq7cQVTM (~83 KiB)",
+                "jeanyipgroup.com/jygAnalytics (~72 KiB)",
+                "jeanyipgroup.com/jygAnalyt...Wq_mYymPeqGWg1YKmDEgDLVMw (~71 KiB)"
+              ]
+            },
+            {
+              "id": "unused-css-rules",
+              "title": "Reduce unused CSS",
+              "summary": "Est savings of 128 KiB",
+              "score": 0,
+              "impact_ms": 80,
+              "impact_kb": 128,
+              "items_count": 6,
+              "why": "Large theme and plugin stylesheets force phones to download and process styling rules for widgets that do not appear on the homepage.",
+              "howto": "Enable unused-CSS trimming or per-page asset unloading in your performance plugin on staging and verify accordion/mobile-menu styling carefully.",
+              "examples": [
+                "jeanyipgroup.com/.../js_composer.min.css (~45 KiB)",
+                "jeanyipgroup.com/.../style.css (~27 KiB)",
+                "/* ///////////////////////...g *  */html {  scrol\u2026 } \u2026 (~17 KiB)",
+                "jeanyipgroup.com/.../plugin.css (~16 KiB)",
+                "jeanyipgroup.com/.../all.min.css (~12 KiB)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 565 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 565,
+              "items_count": 13,
+              "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
+              "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
+              "examples": [
+                "jeanyipgroup.com/.../bg-3-testimo-1.jpg (~99 KiB)",
+                "jeanyipgroup.com/.../Classic-Pedicure.jpg (~77 KiB)",
+                "jeanyipgroup.com/.../Jean-Yip-Beauty.jpg (~72 KiB)",
+                "jeanyipgroup.com/.../e-lght.jpg (~66 KiB)",
+                "jeanyipgroup.com/.../r6.jpg (~60 KiB)"
+              ]
+            },
+            {
+              "id": "uses-responsive-images",
+              "title": "Properly size images",
+              "summary": "Est savings of 443 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 443,
+              "items_count": 22,
+              "why": "Desktop-sized images are being sent to small mobile screens and shrunk down in CSS, wasting bandwidth and decoding time.",
+              "howto": "Serve properly scaled responsive image sizes (`srcset` matching display width) rather than full-resolution originals inside thumbnails and banners.",
+              "examples": [
+                "jeanyipgroup.com/.../cover.webp (~47 KiB)",
+                "jeanyipgroup.com/.../Classic-Pedicure.jpg (~46 KiB)",
+                "jeanyipgroup.com/.../Jean-Yip-Beauty.jpg (~43 KiB)",
+                "jeanyipgroup.com/.../e-lght.jpg (~39 KiB)",
+                "jeanyipgroup.com/.../cover-1.webp (~38 KiB)"
+              ]
+            },
+            {
+              "id": "modern-image-formats",
+              "title": "Serve images in next-gen formats",
+              "summary": "Est savings of 366 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 366,
+              "items_count": 11,
+              "why": "Older PNG and JPG banner files are much heavier to transfer on mobile networks than WebP or AVIF equivalents.",
+              "howto": "Convert homepage hero banners, background photos, and thumbnails to compressed WebP/AVIF while keeping originals backed up.",
+              "examples": [
+                "jeanyipgroup.com/.../homebaner-hairspa.jpg (~94 KiB)",
+                "jeanyipgroup.com/.../bg-3-testimo-1.jpg (~57 KiB)",
+                "jeanyipgroup.com/.../Jean-Yip-Beauty.jpg (~45 KiB)",
+                "jeanyipgroup.com/.../Classic-Pedicure.jpg (~37 KiB)",
+                "jeanyipgroup.com/.../e-lght.jpg (~32 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 46 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 46,
+              "items_count": 13,
+              "why": "Polyfills written for very old browsers add extra JavaScript overhead for modern phones and laptops.",
+              "howto": "Update older plugins/themes and avoid shipping unnecessary legacy polyfill bundles where supported.",
+              "examples": [
+                "connect.facebook.net/en_US/fbevents.js (~10 KiB)",
+                "static.cloudflareinsights....7e07294d87301792088814092 (~10 KiB)",
+                "analytics.tiktok.com/.../main.MTUyMzg1YjAxMQ.js (~9 KiB)",
+                "jeanyipgroup.com/.../total1.js (~8 KiB)",
+                "cdn.jsdelivr.net/npm/flatpickr (~7 KiB)"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "frame-title",
+              "title": "`<frame>` or `<iframe>` elements do not have a title",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Embedded `<iframe>` maps or widgets without a `title` attribute cannot be identified by assistive tools.",
+              "howto": "Add a clear `title=\"Outlet location map\"` (or equivalent label) to every `<iframe>` embed on the homepage.",
+              "examples": [
+                "<iframe loading=\"lazy\" width=\"100%\" height=\"260px\" src=\"https://www...."
+              ]
+            },
+            {
+              "id": "link-name",
+              "title": "Links do not have a discernible name",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 8,
+              "why": "Icon-only links or carousel arrows with no text label appear blank to screen readers.",
+              "howto": "Add clear `aria-label` attributes or hidden descriptive text inside icon links, social buttons, and slider arrows.",
+              "examples": [
+                "<a class=\"simple-ajax-popup-align-top\" href=\"https://jeanyipgroup.co..."
+              ]
+            },
+            {
+              "id": "list",
+              "title": "Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "HTML `<ul>`/`<ol>` lists must contain only `<li>` items directly; carousel wrappers inserted directly inside `<ul>` break semantic lists.",
+              "howto": "Use `<div>` instead of `<ul>` for owl-carousel wrappers or ensure direct children are `<li>` items.",
+              "examples": [
+                "<ul class=\"owl-carousel client__slides owl-theme\" data-visible=\"6\" s..."
+              ]
+            },
+            {
+              "id": "listitem",
+              "title": "List items (`<li>`) are not contained within `<ul>`, `<ol>` or `<menu>` parent elements.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 7,
+              "why": "`<li>` elements appear outside a valid parent `<ul>` or `<ol>` list container.",
+              "howto": "Wrap orphaned `<li>` elements in a matching list tag or switch the carousel item markup to standard `<div>` cards.",
+              "examples": [
+                "<li>"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "deprecations",
+              "title": "Uses deprecated APIs",
+              "summary": "2 warnings found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Loaded scripts call browser APIs scheduled for removal, which risks future browser compatibility bugs.",
+              "howto": "Update older plugins/themes and identify whether warnings come from Cloudflare challenge/bot scripts or bundled theme JS.",
+              "examples": [
+                "FencedFrame (jeanyipgroup.com/.../main.js)",
+                "StorageType.persistent is deprecated (jeanyipgroup.com/.../main.js)"
+              ]
+            },
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "7 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 7,
+              "why": "External ad and analytics pixels rely on third-party cookies that modern browsers are phasing out or blocking.",
+              "howto": "Audit marketing tags (Google Ads, TikTok, Facebook, chat widgets) and migrate essential tracking to first-party or consented loading.",
+              "examples": [
+                "bzrcdn.openai.com/sdk/oaiq.min.js",
+                "analytics.tiktok.com/.../events.js",
+                "googleads.g.doubleclick.net/.../17086083265",
+                "www.facebook.com/tr",
+                "bat.bing.com/action/0"
+              ]
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Chrome DevTools flagged browser compatibility, cookie, or resource policy warnings during page load.",
+              "howto": "Review the flagged ad/cookie/CORS sources listed below and align cookie attributes (`SameSite=None; Secure`) or remove unused trackers.",
+              "examples": [
+                "Cookie: bzrcdn.openai.com/sdk/oaiq.min.js, analytics.tiktok.com/.../events.js"
+              ]
+            },
+            {
+              "id": "valid-source-maps",
+              "title": "Missing source maps for large first-party JavaScript",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "why": "Large first-party JavaScript bundles lack `.map` files, making production errors harder for maintainers to debug.",
+              "howto": "Optional code hygiene fix: configure build tools or caching plugins not to expose broken sourceMap comments without maps.",
+              "examples": []
+            }
+          ],
+          "seo": [
+            {
+              "id": "crawlable-anchors",
+              "title": "Links are not crawlable",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Empty or JavaScript-only `<a>` links without real destinations prevent search crawlers and assistive tools from following links reliably.",
+              "howto": "Use real `href` URLs on navigation links, or use semantic `<button>` elements for lightbox/modal close controls instead of anchor tags without `href`.",
+              "examples": [
+                "<a class=\"lb-cancel\">",
+                "<a class=\"lb-close\">"
+              ]
+            }
+          ]
+        },
+        "finding_counts": {
+          "performance": 21,
+          "accessibility": 4,
+          "best_practices": 4,
+          "seo": 1
+        }
+      }
+    },
+    {
+      "slug": "cherylw",
+      "name": "Cheryl W",
+      "domain": "cherylw.com.sg",
+      "lighthouse_version": "12.8.2",
+      "fetch_range": [
+        "2026-12-02T02:35:16.841Z",
+        "2026-12-02T02:38:10.409Z"
+      ],
+      "mobile": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "report_html": "reports/46796131747/cherylw-mobile.html",
+        "runs": [
+          {
+            "run": "mobile-run-1",
+            "score": 42,
+            "fcp_s": 2.56,
+            "lcp_s": 10.43,
+            "cls": 0,
+            "tbt_ms": 2173,
+            "si_s": 3.36,
+            "ttfb_ms": 51,
+            "mb": 1.5,
+            "acc": 92,
+            "bp": 61,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-2",
+            "score": 50,
+            "fcp_s": 2.35,
+            "lcp_s": 10.15,
+            "cls": 0.002,
+            "tbt_ms": 1044,
+            "si_s": 2.35,
+            "ttfb_ms": 40,
+            "mb": 1.52,
+            "acc": 92,
+            "bp": 57,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-3",
+            "score": 51,
+            "fcp_s": 1.29,
+            "lcp_s": 12.26,
+            "cls": 0.002,
+            "tbt_ms": 1204,
+            "si_s": 1.53,
+            "ttfb_ms": 48,
+            "mb": 1.51,
+            "acc": 92,
+            "bp": 57,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-4",
+            "score": 51,
+            "fcp_s": 2.06,
+            "lcp_s": 10.06,
+            "cls": 0.002,
+            "tbt_ms": 1052,
+            "si_s": 2.06,
+            "ttfb_ms": 41,
+            "mb": 1.51,
+            "acc": 92,
+            "bp": 57,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-5",
+            "score": 50,
+            "fcp_s": 1.27,
+            "lcp_s": 9.78,
+            "cls": 0.002,
+            "tbt_ms": 1298,
+            "si_s": 1.54,
+            "ttfb_ms": 36,
+            "mb": 1.55,
+            "acc": 92,
+            "bp": 57,
+            "seo": 100
+          }
+        ],
+        "score": {
+          "median": 50,
+          "min": 42,
+          "max": 51,
+          "n": 5,
+          "values": [
+            42,
+            50,
+            50,
+            51,
+            51
+          ]
+        },
+        "fcp_s": {
+          "median": 2.06,
+          "min": 1.27,
+          "max": 2.56,
+          "n": 5,
+          "values": [
+            1.27,
+            1.29,
+            2.06,
+            2.35,
+            2.56
+          ]
+        },
+        "lcp_s": {
+          "median": 10.15,
+          "min": 9.78,
+          "max": 12.26,
+          "n": 5,
+          "values": [
+            9.78,
+            10.06,
+            10.15,
+            10.43,
+            12.26
+          ]
+        },
+        "cls": {
+          "median": 0.002,
+          "min": 0.0,
+          "max": 0.002,
+          "n": 5,
+          "values": [
+            0.0,
+            0.002,
+            0.002,
+            0.002,
+            0.002
+          ]
+        },
+        "tbt_ms": {
+          "median": 1204,
+          "min": 1044,
+          "max": 2173,
+          "n": 5,
+          "values": [
+            1044,
+            1052,
+            1204,
+            1298,
+            2173
+          ]
+        },
+        "si_s": {
+          "median": 2.06,
+          "min": 1.53,
+          "max": 3.36,
+          "n": 5,
+          "values": [
+            1.53,
+            1.54,
+            2.06,
+            2.35,
+            3.36
+          ]
+        },
+        "ttfb_ms": {
+          "median": 41,
+          "min": 36,
+          "max": 51,
+          "n": 5,
+          "values": [
+            36,
+            40,
+            41,
+            48,
+            51
+          ]
+        },
+        "mb": {
+          "median": 1.51,
+          "min": 1.5,
+          "max": 1.55,
+          "n": 5,
+          "values": [
+            1.5,
+            1.51,
+            1.51,
+            1.52,
+            1.55
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 50,
+            "min": 42,
+            "max": 51,
+            "n": 5,
+            "values": [
+              42,
+              50,
+              50,
+              51,
+              51
+            ]
+          },
+          "accessibility": {
+            "median": 92,
+            "min": 92,
+            "max": 92,
+            "n": 5,
+            "values": [
+              92,
+              92,
+              92,
+              92,
+              92
+            ]
+          },
+          "best_practices": {
+            "median": 57,
+            "min": 57,
+            "max": 61,
+            "n": 5,
+            "values": [
+              57,
+              57,
+              57,
+              57,
+              61
+            ]
+          },
+          "seo": {
+            "median": 100,
+            "min": 100,
+            "max": 100,
+            "n": 5,
+            "values": [
+              100,
+              100,
+              100,
+              100,
+              100
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 462 KiB",
+              "score": 0,
+              "impact_ms": 1550,
+              "impact_kb": 462,
+              "items_count": 6,
+              "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
+              "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
+              "examples": [
+                "static.hotjar.com/.../1300354-f42f6f2b.js (~129 KiB)",
+                "cherylw.com.sg/cwAnalytics (~92 KiB)",
+                "cherylw.com.sg/cwAnalytics...gCLDonIn0a9_rA69Ii_sZVL2Z (~85 KiB)",
+                "cherylw.com.sg/cwAnalytics...G2wpLvb43hSvYQifxGB9gLvZk (~69 KiB)",
+                "connect.facebook.net/.../1675211483161528 (~52 KiB)"
+              ]
+            },
+            {
+              "id": "uses-rel-preconnect",
+              "title": "Preconnect to required origins",
+              "summary": "Est savings of 320 ms",
+              "score": 0,
+              "impact_ms": 318,
+              "impact_kb": 0,
+              "items_count": 8,
+              "why": "Connecting to external hosts mid-load costs extra DNS and TLS round-trips before assets can start downloading.",
+              "howto": "Keep third-party origins to a minimum and add `rel=\"preconnect\"` hints only for essential origins used immediately at load.",
+              "examples": [
+                "googleads.g.doubleclick.net/ (~318 ms)",
+                "connect.facebook.net/ (~310 ms)",
+                "www.googletagmanager.com/ (~307 ms)",
+                "stats.g.doubleclick.net/ (~306 ms)",
+                "www.google-analytics.com/ (~306 ms)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 22 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 22,
+              "items_count": 8,
+              "why": "Polyfills written for very old browsers add extra JavaScript overhead for modern phones and laptops.",
+              "howto": "Update older plugins/themes and avoid shipping unnecessary legacy polyfill bundles where supported.",
+              "examples": [
+                "connect.facebook.net/en_US/fbevents.js (~10 KiB)",
+                "static.cloudflareinsights....7e07294d87301792088814092 (~10 KiB)",
+                "static.hotjar.com/c/hotjar-6474910.js",
+                "connect.facebook.net/.../1675211483161528",
+                "static.hotjar.com/.../1300354-f42f6f2b.js"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 11 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 11,
+              "items_count": 1,
+              "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
+              "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
+              "examples": [
+                "cherylw.com.sg/.../MyGoal_desktop_60.webp (~11 KiB)"
+              ]
+            },
+            {
+              "id": "dom-size",
+              "title": "Avoid an excessive DOM size",
+              "summary": "1,270 elements",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "why": "Too many nested page builder containers increase memory usage and slow layout recalculation on phones.",
+              "howto": "Simplify nested Elementor/WPBakery wrapper sections, trim hidden mobile duplicates, and limit homepage card loops.",
+              "examples": [
+                "Total DOM Elements: 1270",
+                "Maximum DOM Depth: 19",
+                "Maximum Child Elements: 54"
+              ]
+            },
+            {
+              "id": "bootup-time",
+              "title": "Reduce JavaScript execution time",
+              "summary": "2.4 s",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 9,
+              "why": "Slow JavaScript execution stalls page interactivity and causes high Total Blocking Time on mid-range smartphones.",
+              "howto": "Inspect the slowest scripts listed below: avoid combining everything into one giant JS file, delay heatmaps/widgets, and trim heavy animations.",
+              "examples": [
+                "cherylw.com.sg/ (913 ms CPU)",
+                "Unattributable (674 ms CPU)",
+                "cherylw.com.sg/cwAnalytics...G2wpLvb43hSvYQifxGB9gLvZk (512 ms CPU)",
+                "cherylw.com.sg/.../main.js (353 ms CPU)",
+                "connect.facebook.net/.../1675211483161528 (309 ms CPU)"
+              ]
+            },
+            {
+              "id": "mainthread-work-breakdown",
+              "title": "Minimize main-thread work",
+              "summary": "3.8 s",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 7,
+              "why": "The phone processor spends several seconds parsing scripts and styling instead of responding smoothly to scrolling and taps.",
+              "howto": "Break up oversized script bundles, defer analytics/ads tags until after first interaction, and avoid heavy animations above the fold.",
+              "examples": [
+                "Script Evaluation: 2,046 ms",
+                "Other: 751 ms",
+                "Style & Layout: 401 ms",
+                "Script Parsing & Compilation: 361 ms",
+                "Parse HTML & CSS: 113 ms"
+              ]
+            },
+            {
+              "id": "third-party-summary",
+              "title": "Reduce the impact of third-party code",
+              "summary": "Third-party code blocked the main thread for 400 ms",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 8,
+              "why": "External ad pixels, heatmaps, or embed players execute on the main thread and lock user taps during load.",
+              "howto": "Defer third-party marketing pixels (TikTok, Facebook, Hotjar) via consent/scroll triggers and use click-to-load facades for maps or video embeds.",
+              "examples": [
+                "Facebook (387 ms blocking)",
+                "Hotjar (13 ms blocking)",
+                "Cloudflare (20 ms main thread)",
+                "Google/Doubleclick Ads (7 ms main thread)",
+                "Google Analytics"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "aria-command-name",
+              "title": "`button`, `link`, and `menuitem` elements do not have accessible names.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Interactive slider controls lacking accessible names leave keyboard and screen-reader users unsure what clicking does.",
+              "howto": "Add descriptive `aria-label` text (e.g. 'Previous slide', 'Next slide') on custom carousel button divs or convert them to proper `<button>` controls.",
+              "examples": [
+                "<div class=\"elementor-swiper-button elementor-swiper-button-prev\" ro...",
+                "<div class=\"elementor-swiper-button elementor-swiper-button-next\" ro..."
+              ]
+            },
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 20,
+              "why": "Low contrast between text and background colors makes headings and buttons hard to read outdoors or for low-vision visitors.",
+              "howto": "Darken text or add subtle dark overlays behind white text over hero photos until contrast reaches at least 4.5:1 (3:1 for large headings).",
+              "examples": [
+                "<span class=\"elementor-button-text\">",
+                "<font class=\"color-gold\">",
+                "<h5 class=\"elementor-heading-title elementor-size-default\">",
+                "<h3 class=\"elementor-heading-title elementor-size-default\">",
+                "<h3 class=\"e-n-accordion-item-title-text\">"
+              ]
+            },
+            {
+              "id": "heading-order",
+              "title": "Heading elements are not in a sequentially-descending order",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 4,
+              "why": "Skipping heading levels (such as jumping from H2 straight to H5) confuses screen-reader navigation and blurs page structure.",
+              "howto": "Keep headings sequential (`H1 -> H2 -> H3`) inside Elementor/WPBakery widgets by changing typography style separately from the HTML heading tag.",
+              "examples": [
+                "<h5 class=\"elementor-heading-title elementor-size-default\">"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "deprecations",
+              "title": "Uses deprecated APIs",
+              "summary": "2 warnings found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Loaded scripts call browser APIs scheduled for removal, which risks future browser compatibility bugs.",
+              "howto": "Update older plugins/themes and identify whether warnings come from Cloudflare challenge/bot scripts or bundled theme JS.",
+              "examples": [
+                "FencedFrame (cherylw.com.sg/.../main.js)",
+                "StorageType.persistent is deprecated (cherylw.com.sg/.../main.js)"
+              ]
+            },
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "2 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "External ad and analytics pixels rely on third-party cookies that modern browsers are phasing out or blocking.",
+              "howto": "Audit marketing tags (Google Ads, TikTok, Facebook, chat widgets) and migrate essential tracking to first-party or consented loading.",
+              "examples": [
+                "googleads.g.doubleclick.net/.../11093806642",
+                "www.facebook.com/tr"
+              ]
+            },
+            {
+              "id": "errors-in-console",
+              "title": "Browser errors were logged to the console",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 7,
+              "why": "Failed network requests (`HTTP 403/404`) or JavaScript runtime exceptions break tracking reliability and lower site quality.",
+              "howto": "Inspect the failing endpoints listed below (e.g. server-side analytics/GTM proxy endpoints returning HTTP 403) and fix routing or Cloudflare WAF exceptions.",
+              "examples": [
+                "Failed to load resource: the server responded with a status of 403 () (cherylw.com.sg/cwAnalytics/a)",
+                "Failed to load resource: the server responded with a status of 403 () (cherylw.com.sg/.../c)"
+              ]
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Chrome DevTools flagged browser compatibility, cookie, or resource policy warnings during page load.",
+              "howto": "Review the flagged ad/cookie/CORS sources listed below and align cookie attributes (`SameSite=None; Secure`) or remove unused trackers.",
+              "examples": [
+                "Cookie: googleads.g.doubleclick.net/.../11093806642, stats.g.doubleclick.net/g/collect"
+              ]
+            },
+            {
+              "id": "valid-source-maps",
+              "title": "Missing source maps for large first-party JavaScript",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Large first-party JavaScript bundles lack `.map` files, making production errors harder for maintainers to debug.",
+              "howto": "Optional code hygiene fix: configure build tools or caching plugins not to expose broken sourceMap comments without maps.",
+              "examples": []
+            }
+          ],
+          "seo": []
+        },
+        "finding_counts": {
+          "performance": 10,
+          "accessibility": 3,
+          "best_practices": 5,
+          "seo": 0
+        }
+      },
+      "desktop": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "report_html": "reports/46796131747/cherylw-desktop.html",
+        "runs": [
+          {
+            "run": "desktop-run-1",
+            "score": 98,
+            "fcp_s": 0.32,
+            "lcp_s": 1.01,
+            "cls": 0.006,
+            "tbt_ms": 102,
+            "si_s": 0.59,
+            "ttfb_ms": 23,
+            "mb": 1.51,
+            "acc": 92,
+            "bp": 56,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-2",
+            "score": 97,
+            "fcp_s": 0.56,
+            "lcp_s": 1.07,
+            "cls": 0.006,
+            "tbt_ms": 111,
+            "si_s": 0.66,
+            "ttfb_ms": 52,
+            "mb": 1.51,
+            "acc": 92,
+            "bp": 56,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-3",
+            "score": 96,
+            "fcp_s": 0.46,
+            "lcp_s": 1.06,
+            "cls": 0.003,
+            "tbt_ms": 127,
+            "si_s": 0.67,
+            "ttfb_ms": 53,
+            "mb": 1.5,
+            "acc": 92,
+            "bp": 56,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-4",
+            "score": 94,
+            "fcp_s": 0.72,
+            "lcp_s": 1.05,
+            "cls": 0.006,
+            "tbt_ms": 162,
+            "si_s": 0.72,
+            "ttfb_ms": 47,
+            "mb": 1.51,
+            "acc": 92,
+            "bp": 56,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-5",
+            "score": 95,
+            "fcp_s": 0.32,
+            "lcp_s": 1.03,
+            "cls": 0.006,
+            "tbt_ms": 151,
+            "si_s": 0.53,
+            "ttfb_ms": 30,
+            "mb": 1.5,
+            "acc": 92,
+            "bp": 56,
+            "seo": 100
+          }
+        ],
+        "score": {
+          "median": 96,
+          "min": 94,
+          "max": 98,
+          "n": 5,
+          "values": [
+            94,
+            95,
+            96,
+            97,
+            98
+          ]
+        },
+        "fcp_s": {
+          "median": 0.46,
+          "min": 0.32,
+          "max": 0.72,
+          "n": 5,
+          "values": [
+            0.32,
+            0.32,
+            0.46,
+            0.56,
+            0.72
+          ]
+        },
+        "lcp_s": {
+          "median": 1.05,
+          "min": 1.01,
+          "max": 1.07,
+          "n": 5,
+          "values": [
+            1.01,
+            1.03,
+            1.05,
+            1.06,
+            1.07
+          ]
+        },
+        "cls": {
+          "median": 0.006,
+          "min": 0.003,
+          "max": 0.006,
+          "n": 5,
+          "values": [
+            0.003,
+            0.006,
+            0.006,
+            0.006,
+            0.006
+          ]
+        },
+        "tbt_ms": {
+          "median": 127,
+          "min": 102,
+          "max": 162,
+          "n": 5,
+          "values": [
+            102,
+            111,
+            127,
+            151,
+            162
+          ]
+        },
+        "si_s": {
+          "median": 0.66,
+          "min": 0.53,
+          "max": 0.72,
+          "n": 5,
+          "values": [
+            0.53,
+            0.59,
+            0.66,
+            0.67,
+            0.72
+          ]
+        },
+        "ttfb_ms": {
+          "median": 47,
+          "min": 23,
+          "max": 53,
+          "n": 5,
+          "values": [
+            23,
+            30,
+            47,
+            52,
+            53
+          ]
+        },
+        "mb": {
+          "median": 1.51,
+          "min": 1.5,
+          "max": 1.51,
+          "n": 5,
+          "values": [
+            1.5,
+            1.5,
+            1.51,
+            1.51,
+            1.51
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 96,
+            "min": 94,
+            "max": 98,
+            "n": 5,
+            "values": [
+              94,
+              95,
+              96,
+              97,
+              98
+            ]
+          },
+          "accessibility": {
+            "median": 92,
+            "min": 92,
+            "max": 92,
+            "n": 5,
+            "values": [
+              92,
+              92,
+              92,
+              92,
+              92
+            ]
+          },
+          "best_practices": {
+            "median": 56,
+            "min": 56,
+            "max": 56,
+            "n": 5,
+            "values": [
+              56,
+              56,
+              56,
+              56,
+              56
+            ]
+          },
+          "seo": {
+            "median": 100,
+            "min": 100,
+            "max": 100,
+            "n": 5,
+            "values": [
+              100,
+              100,
+              100,
+              100,
+              100
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 463 KiB",
+              "score": 0,
+              "impact_ms": 80,
+              "impact_kb": 463,
+              "items_count": 6,
+              "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
+              "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
+              "examples": [
+                "static.hotjar.com/.../1300354-f42f6f2b.js (~129 KiB)",
+                "cherylw.com.sg/cwAnalytics (~92 KiB)",
+                "cherylw.com.sg/cwAnalytics...gCLDonIn0a9_rA69Ii_sZVL2Z (~84 KiB)",
+                "cherylw.com.sg/cwAnalytics...G2wpLvb43hSvYQifxGB9gLvZk (~70 KiB)",
+                "connect.facebook.net/.../1675211483161528 (~52 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 22 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 22,
+              "items_count": 8,
+              "why": "Polyfills written for very old browsers add extra JavaScript overhead for modern phones and laptops.",
+              "howto": "Update older plugins/themes and avoid shipping unnecessary legacy polyfill bundles where supported.",
+              "examples": [
+                "connect.facebook.net/en_US/fbevents.js (~10 KiB)",
+                "static.cloudflareinsights....7e07294d87301792088814092 (~10 KiB)",
+                "static.hotjar.com/c/hotjar-6474910.js",
+                "connect.facebook.net/.../1675211483161528",
+                "static.hotjar.com/.../1300354-f42f6f2b.js"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 10 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 10,
+              "items_count": 1,
+              "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
+              "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
+              "examples": [
+                "cherylw.com.sg/.../CW-logo-sq-gold.png.webp (~10 KiB)"
+              ]
+            },
+            {
+              "id": "bf-cache",
+              "title": "Page prevented back/forward cache restoration",
+              "summary": "2 failure reasons",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Pages ineligible for Back/Forward Cache must reload completely when a visitor presses Back on their browser.",
+              "howto": "Avoid `unload` listeners, clean up `no-store` cache directives on public pages, and keep connections tidy before navigation.",
+              "examples": []
+            },
+            {
+              "id": "uses-long-cache-ttl",
+              "title": "Serve static assets with an efficient cache policy",
+              "summary": "7 resources found",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 7,
+              "why": "Short or zero browser cache headers force repeat visitors to re-download the same assets on every page view.",
+              "howto": "Configure long static-asset cache lifetimes (at least 30-365 days via Cloudflare or server headers) for versioned JS, CSS, fonts, and images.",
+              "examples": [
+                "cherylw.com.sg/.../Poppins-Regular.ttf (~155 KiB)",
+                "cherylw.com.sg/.../lora-440ea47c.woff2 (~40 KiB)",
+                "cherylw.com.sg/.../lora-1ace0d36.woff2 (~38 KiB)",
+                "static.hotjar.com/c/hotjar-6474910.js (~7 KiB)",
+                "connect.facebook.net/.../1675211483161528 (~139 KiB)"
+              ]
+            },
+            {
+              "id": "dom-size",
+              "title": "Avoid an excessive DOM size",
+              "summary": "1,270 elements",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "why": "Too many nested page builder containers increase memory usage and slow layout recalculation on phones.",
+              "howto": "Simplify nested Elementor/WPBakery wrapper sections, trim hidden mobile duplicates, and limit homepage card loops.",
+              "examples": [
+                "Total DOM Elements: 1270",
+                "Maximum DOM Depth: 19",
+                "Maximum Child Elements: 54"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "aria-command-name",
+              "title": "`button`, `link`, and `menuitem` elements do not have accessible names.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Interactive slider controls lacking accessible names leave keyboard and screen-reader users unsure what clicking does.",
+              "howto": "Add descriptive `aria-label` text (e.g. 'Previous slide', 'Next slide') on custom carousel button divs or convert them to proper `<button>` controls.",
+              "examples": [
+                "<div class=\"elementor-swiper-button elementor-swiper-button-prev\" ro...",
+                "<div class=\"elementor-swiper-button elementor-swiper-button-next\" ro..."
+              ]
+            },
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 22,
+              "why": "Low contrast between text and background colors makes headings and buttons hard to read outdoors or for low-vision visitors.",
+              "howto": "Darken text or add subtle dark overlays behind white text over hero photos until contrast reaches at least 4.5:1 (3:1 for large headings).",
+              "examples": [
+                "<span class=\"elementor-button-text\">",
+                "<font class=\"color-gold\">",
+                "<h5 class=\"elementor-heading-title elementor-size-default\">",
+                "<h3 class=\"elementor-heading-title elementor-size-default\">",
+                "<h3 class=\"e-n-accordion-item-title-text\">"
+              ]
+            },
+            {
+              "id": "heading-order",
+              "title": "Heading elements are not in a sequentially-descending order",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "why": "Skipping heading levels (such as jumping from H2 straight to H5) confuses screen-reader navigation and blurs page structure.",
+              "howto": "Keep headings sequential (`H1 -> H2 -> H3`) inside Elementor/WPBakery widgets by changing typography style separately from the HTML heading tag.",
+              "examples": [
+                "<h5 class=\"elementor-heading-title elementor-size-default\">"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "deprecations",
+              "title": "Uses deprecated APIs",
+              "summary": "2 warnings found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Loaded scripts call browser APIs scheduled for removal, which risks future browser compatibility bugs.",
+              "howto": "Update older plugins/themes and identify whether warnings come from Cloudflare challenge/bot scripts or bundled theme JS.",
+              "examples": [
+                "FencedFrame (cherylw.com.sg/.../main.js)",
+                "StorageType.persistent is deprecated (cherylw.com.sg/.../main.js)"
+              ]
+            },
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "2 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "External ad and analytics pixels rely on third-party cookies that modern browsers are phasing out or blocking.",
+              "howto": "Audit marketing tags (Google Ads, TikTok, Facebook, chat widgets) and migrate essential tracking to first-party or consented loading.",
+              "examples": [
+                "googleads.g.doubleclick.net/.../11093806642",
+                "www.facebook.com/tr"
+              ]
+            },
+            {
+              "id": "errors-in-console",
+              "title": "Browser errors were logged to the console",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Failed network requests (`HTTP 403/404`) or JavaScript runtime exceptions break tracking reliability and lower site quality.",
+              "howto": "Inspect the failing endpoints listed below (e.g. server-side analytics/GTM proxy endpoints returning HTTP 403) and fix routing or Cloudflare WAF exceptions.",
+              "examples": [
+                "Failed to load resource: the server responded with a status of 403 () (cherylw.com.sg/.../c)"
+              ]
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Chrome DevTools flagged browser compatibility, cookie, or resource policy warnings during page load.",
+              "howto": "Review the flagged ad/cookie/CORS sources listed below and align cookie attributes (`SameSite=None; Secure`) or remove unused trackers.",
+              "examples": [
+                "Cookie: googleads.g.doubleclick.net/.../11093806642, www.facebook.com/tr"
+              ]
+            },
+            {
+              "id": "valid-source-maps",
+              "title": "Missing source maps for large first-party JavaScript",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Large first-party JavaScript bundles lack `.map` files, making production errors harder for maintainers to debug.",
+              "howto": "Optional code hygiene fix: configure build tools or caching plugins not to expose broken sourceMap comments without maps.",
+              "examples": []
+            }
+          ],
+          "seo": []
+        },
+        "finding_counts": {
+          "performance": 6,
+          "accessibility": 3,
+          "best_practices": 5,
+          "seo": 0
+        }
+      }
+    },
+    {
+      "slug": "jymedicalaesthetics",
+      "name": "JY Medical Aesthetics",
+      "domain": "jymedicalaesthetics.com",
+      "lighthouse_version": "12.8.2",
+      "fetch_range": [
+        "2026-12-02T02:35:12.126Z",
+        "2026-12-02T02:39:28.777Z"
+      ],
+      "mobile": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "report_html": "reports/46796131747/jymedicalaesthetics-mobile.html",
+        "runs": [
+          {
+            "run": "mobile-run-1",
+            "score": 44,
+            "fcp_s": 7.97,
+            "lcp_s": 13.49,
+            "cls": 0,
+            "tbt_ms": 436,
+            "si_s": 13.71,
+            "ttfb_ms": 2761,
+            "mb": 4.53,
+            "acc": 91,
+            "bp": 79,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-2",
+            "score": 70,
+            "fcp_s": 2.78,
+            "lcp_s": 4.48,
+            "cls": 0,
+            "tbt_ms": 348,
+            "si_s": 3.95,
+            "ttfb_ms": 1129,
+            "mb": 2.99,
+            "acc": 91,
+            "bp": 75,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-3",
+            "score": 64,
+            "fcp_s": 4.1,
+            "lcp_s": 4.88,
+            "cls": 0,
+            "tbt_ms": 288,
+            "si_s": 5.62,
+            "ttfb_ms": 1107,
+            "mb": 3.12,
+            "acc": 91,
+            "bp": 79,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-4",
+            "score": 59,
+            "fcp_s": 4.17,
+            "lcp_s": 5.24,
+            "cls": 0,
+            "tbt_ms": 282,
+            "si_s": 8.9,
+            "ttfb_ms": 3454,
+            "mb": 3.4,
+            "acc": 91,
+            "bp": 79,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-5",
+            "score": 55,
+            "fcp_s": 4.17,
+            "lcp_s": 5.62,
+            "cls": 0,
+            "tbt_ms": 301,
+            "si_s": 12.5,
+            "ttfb_ms": 5983,
+            "mb": 3.12,
+            "acc": 91,
+            "bp": 79,
+            "seo": 92
+          }
+        ],
+        "score": {
+          "median": 59,
+          "min": 44,
+          "max": 70,
+          "n": 5,
+          "values": [
+            44,
+            55,
+            59,
+            64,
+            70
+          ]
+        },
+        "fcp_s": {
+          "median": 4.17,
+          "min": 2.78,
+          "max": 7.97,
+          "n": 5,
+          "values": [
+            2.78,
+            4.1,
+            4.17,
+            4.17,
+            7.97
+          ]
+        },
+        "lcp_s": {
+          "median": 5.24,
+          "min": 4.48,
+          "max": 13.49,
+          "n": 5,
+          "values": [
+            4.48,
+            4.88,
+            5.24,
+            5.62,
+            13.49
+          ]
+        },
+        "cls": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "n": 5,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "tbt_ms": {
+          "median": 301,
+          "min": 282,
+          "max": 436,
+          "n": 5,
+          "values": [
+            282,
+            288,
+            301,
+            348,
+            436
+          ]
+        },
+        "si_s": {
+          "median": 8.9,
+          "min": 3.95,
+          "max": 13.71,
+          "n": 5,
+          "values": [
+            3.95,
+            5.62,
+            8.9,
+            12.5,
+            13.71
+          ]
+        },
+        "ttfb_ms": {
+          "median": 2761,
+          "min": 1107,
+          "max": 5983,
+          "n": 5,
+          "values": [
+            1107,
+            1129,
+            2761,
+            3454,
+            5983
+          ]
+        },
+        "mb": {
+          "median": 3.12,
+          "min": 2.99,
+          "max": 4.53,
+          "n": 5,
+          "values": [
+            2.99,
+            3.12,
+            3.12,
+            3.4,
+            4.53
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 59,
+            "min": 44,
+            "max": 70,
+            "n": 5,
+            "values": [
+              44,
+              55,
+              59,
+              64,
+              70
+            ]
+          },
+          "accessibility": {
+            "median": 91,
+            "min": 91,
+            "max": 91,
+            "n": 5,
+            "values": [
+              91,
+              91,
+              91,
+              91,
+              91
+            ]
+          },
+          "best_practices": {
+            "median": 79,
+            "min": 75,
+            "max": 79,
+            "n": 5,
+            "values": [
+              75,
+              79,
+              79,
+              79,
+              79
+            ]
+          },
+          "seo": {
+            "median": 92,
+            "min": 92,
+            "max": 92,
+            "n": 5,
+            "values": [
+              92,
+              92,
+              92,
+              92,
+              92
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "server-response-time",
+              "title": "Reduce initial server response time",
+              "summary": "Root document took 3,450 ms",
+              "score": 0,
+              "impact_ms": 3354,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "The web server takes too long to send the first HTML byte, usually because public homepage HTML is rebuilt dynamically by WordPress on every cold visit.",
+              "howto": "Enable Cloudflare HTML page caching or full-page caching for logged-out visitors while bypassing wp-admin, login cookies, and booking/contact form submissions.",
+              "examples": [
+                "jymedicalaesthetics.com/"
+              ]
+            },
+            {
+              "id": "render-blocking-resources",
+              "title": "Eliminate render-blocking resources",
+              "summary": "Est savings of 2,860 ms",
+              "score": 0,
+              "impact_ms": 2859,
+              "impact_kb": 0,
+              "items_count": 35,
+              "why": "Browsers must finish downloading these stylesheets and scripts before drawing the top of the page, leaving visitors looking at a blank screen.",
+              "howto": "Defer non-critical JavaScript (such as sliders, Maps, and lightbox popups), inline tiny above-the-fold CSS, and trim Google Fonts weights loaded in <head>.",
+              "examples": [
+                "fonts.googleapis.com/css (~173 ms)",
+                "fonts.googleapis.com/css (~835 ms)",
+                "jymedicalaesthetics.com/.../base-desktop.css (~482 ms)",
+                "jymedicalaesthetics.com/.../widget-google_maps.min.css (~482 ms)",
+                "jymedicalaesthetics.com/.../jquery.min.js (~949 ms)"
+              ]
+            },
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 303 KiB",
+              "score": 0,
+              "impact_ms": 620,
+              "impact_kb": 303,
+              "items_count": 5,
+              "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
+              "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
+              "examples": [
+                "jymedicalaesthetics.com/AC...h4UQ-gd_9GkBgw7ZU3PGox2fA (~99 KiB)",
+                "jymedicalaesthetics.com/ACEAnalytics (~94 KiB)",
+                "jymedicalaesthetics.com/.../elements-handlers.min.js (~66 KiB)",
+                "jymedicalaesthetics.com/.../swiper.min.js (~22 KiB)",
+                "jymedicalaesthetics.com/.../frontend.min.js (~22 KiB)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 160 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 160,
+              "items_count": 1,
+              "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
+              "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
+              "examples": [
+                "jymedicalaesthetics.com/.../From-banner-scaled.webp (~160 KiB)"
+              ]
+            },
+            {
+              "id": "modern-image-formats",
+              "title": "Serve images in next-gen formats",
+              "summary": "Est savings of 86 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 86,
+              "items_count": 9,
+              "why": "Older PNG and JPG banner files are much heavier to transfer on mobile networks than WebP or AVIF equivalents.",
+              "howto": "Convert homepage hero banners, background photos, and thumbnails to compressed WebP/AVIF while keeping originals backed up.",
+              "examples": [
+                "jymedicalaesthetics.com/.../service-6-348px.jpg (~11 KiB)",
+                "jymedicalaesthetics.com/.../service-9-348px.jpg (~11 KiB)",
+                "jymedicalaesthetics.com/.../service-3-348px.jpg (~10 KiB)",
+                "jymedicalaesthetics.com/.../service-7-348px.jpg (~10 KiB)",
+                "jymedicalaesthetics.com/.../service-8-348px.jpg (~10 KiB)"
+              ]
+            },
+            {
+              "id": "uses-responsive-images",
+              "title": "Properly size images",
+              "summary": "Est savings of 31 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 31,
+              "items_count": 2,
+              "why": "Desktop-sized images are being sent to small mobile screens and shrunk down in CSS, wasting bandwidth and decoding time.",
+              "howto": "Serve properly scaled responsive image sizes (`srcset` matching display width) rather than full-resolution originals inside thumbnails and banners.",
+              "examples": [
+                "jymedicalaesthetics.com/.....-for-melasma-768x768.webp (~19 KiB)",
+                "jymedicalaesthetics.com/.....HIFU-session-768x768.webp (~12 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 11 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 11,
+              "items_count": 4,
+              "why": "Polyfills written for very old browsers add extra JavaScript overhead for modern phones and laptops.",
+              "howto": "Update older plugins/themes and avoid shipping unnecessary legacy polyfill bundles where supported.",
+              "examples": [
+                "static.cloudflareinsights....7e07294d87301792088814092 (~10 KiB)",
+                "challenges.cloudflare.com/.../api.js",
+                "jymedicalaesthetics.com/ACEAnalytics",
+                "jymedicalaesthetics.com/AC...h4UQ-gd_9GkBgw7ZU3PGox2fA"
+              ]
+            },
+            {
+              "id": "unminified-javascript",
+              "title": "Minify JavaScript",
+              "summary": "Est savings of 2 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 2,
+              "items_count": 1,
+              "why": "Unminified JS wastes mobile download bytes and slows script parsing.",
+              "howto": "Ensure theme/plugin scripts load minified builds (`.min.js`) or enable JS minification cleanly.",
+              "examples": [
+                "jymedicalaesthetics.com/.../elementor-forms.js (~2 KiB)"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "aria-required-children",
+              "title": "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "A container marked `role=\"list\"` contains helper wrapper elements that violate ARIA list structure.",
+              "howto": "Clean up custom Swiper/Elementor loop markup or override the container role if Swiper inserts notification/wrapper divs inside `role=\"list\"`.",
+              "examples": [
+                "<div class=\"swiper elementor-loop-container elementor-grid swiper-in..."
+              ]
+            },
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 28,
+              "why": "Low contrast between text and background colors makes headings and buttons hard to read outdoors or for low-vision visitors.",
+              "howto": "Darken text or add subtle dark overlays behind white text over hero photos until contrast reaches at least 4.5:1 (3:1 for large headings).",
+              "examples": [
+                "<span class=\"elementor-button-text\">",
+                "<h3 class=\"elementor-heading-title elementor-size-default\">",
+                "<span style=\"color:#A38C6B\">",
+                "<h3 data-interaction-id=\"22f9fe4\" class=\"e-22f9fe4-688c0a6 e-heading...",
+                "<sub>"
+              ]
+            },
+            {
+              "id": "heading-order",
+              "title": "Heading elements are not in a sequentially-descending order",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 5,
+              "why": "Skipping heading levels (such as jumping from H2 straight to H5) confuses screen-reader navigation and blurs page structure.",
+              "howto": "Keep headings sequential (`H1 -> H2 -> H3`) inside Elementor/WPBakery widgets by changing typography style separately from the HTML heading tag.",
+              "examples": [
+                "<h5 class=\"elementor-heading-title elementor-size-default\">",
+                "<h4 data-interaction-id=\"7393963\" class=\"e-7393963-3fae8dd e-heading..."
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "deprecations",
+              "title": "Uses deprecated APIs",
+              "summary": "2 warnings found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Loaded scripts call browser APIs scheduled for removal, which risks future browser compatibility bugs.",
+              "howto": "Update older plugins/themes and identify whether warnings come from Cloudflare challenge/bot scripts or bundled theme JS.",
+              "examples": [
+                "FencedFrame (jymedicalaesthetics.com/.../main.js)",
+                "StorageType.persistent is deprecated (jymedicalaesthetics.com/.../main.js)"
+              ]
+            },
+            {
+              "id": "image-size-responsive",
+              "title": "Serves images with low resolution",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Displayed images are stretched larger than their natural file resolution, making logos or icons look blurry on Retina phones.",
+              "howto": "Upload crisp 2x/SVG logos and icons large enough to match their rendered dimensions across high-DPI screens.",
+              "examples": [
+                "jymedicalaesthetics.com/.../icon-4.jpg"
+              ]
+            },
+            {
+              "id": "valid-source-maps",
+              "title": "Missing source maps for large first-party JavaScript",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Large first-party JavaScript bundles lack `.map` files, making production errors harder for maintainers to debug.",
+              "howto": "Optional code hygiene fix: configure build tools or caching plugins not to expose broken sourceMap comments without maps.",
+              "examples": []
+            }
+          ],
+          "seo": [
+            {
+              "id": "link-text",
+              "title": "Links do not have descriptive text",
+              "summary": "4 links found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 4,
+              "why": "Generic anchor text like 'Read More' or 'Click Here' gives Google zero context about the destination page topic.",
+              "howto": "Replace generic button labels with descriptive text (e.g., 'Read Pico Laser guide') or add screen-reader context inside your post cards.",
+              "examples": [
+                "\"Read More\" -> jymedicalaesthetics.com/ho...rs-for-pigmentation-types",
+                "\"Read More\" -> jymedicalaesthetics.com/ho...-results-for-pigmentation",
+                "\"Read More\" -> jymedicalaesthetics.com/gu...geing-with-hifu-treatment",
+                "\"Read More\" -> jymedicalaesthetics.com/is...able-for-every-face-shape"
+              ]
+            }
+          ]
+        },
+        "finding_counts": {
+          "performance": 15,
+          "accessibility": 3,
+          "best_practices": 3,
+          "seo": 1
+        }
+      },
+      "desktop": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "report_html": "reports/46796131747/jymedicalaesthetics-desktop.html",
+        "runs": [
+          {
+            "run": "desktop-run-1",
+            "score": 86,
+            "fcp_s": 1.18,
+            "lcp_s": 1.55,
+            "cls": 0.001,
+            "tbt_ms": 7,
+            "si_s": 2.76,
+            "ttfb_ms": 1647,
+            "mb": 4.62,
+            "acc": 91,
+            "bp": 81,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-2",
+            "score": 85,
+            "fcp_s": 1.1,
+            "lcp_s": 1.58,
+            "cls": 0.001,
+            "tbt_ms": 10,
+            "si_s": 2.84,
+            "ttfb_ms": 2798,
+            "mb": 4.79,
+            "acc": 91,
+            "bp": 78,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-3",
+            "score": 87,
+            "fcp_s": 0.96,
+            "lcp_s": 1.82,
+            "cls": 0.01,
+            "tbt_ms": 3,
+            "si_s": 2.01,
+            "ttfb_ms": 1645,
+            "mb": 4.79,
+            "acc": 91,
+            "bp": 81,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-4",
+            "score": 89,
+            "fcp_s": 0.9,
+            "lcp_s": 1.6,
+            "cls": 0.01,
+            "tbt_ms": 0,
+            "si_s": 2.17,
+            "ttfb_ms": 1597,
+            "mb": 4.61,
+            "acc": 91,
+            "bp": 78,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-5",
+            "score": 87,
+            "fcp_s": 0.93,
+            "lcp_s": 1.93,
+            "cls": 0.01,
+            "tbt_ms": 6,
+            "si_s": 1.88,
+            "ttfb_ms": 1510,
+            "mb": 4.62,
+            "acc": 91,
+            "bp": 81,
+            "seo": 92
+          }
+        ],
+        "score": {
+          "median": 87,
+          "min": 85,
+          "max": 89,
+          "n": 5,
+          "values": [
+            85,
+            86,
+            87,
+            87,
+            89
+          ]
+        },
+        "fcp_s": {
+          "median": 0.96,
+          "min": 0.9,
+          "max": 1.18,
+          "n": 5,
+          "values": [
+            0.9,
+            0.93,
+            0.96,
+            1.1,
+            1.18
+          ]
+        },
+        "lcp_s": {
+          "median": 1.6,
+          "min": 1.55,
+          "max": 1.93,
+          "n": 5,
+          "values": [
+            1.55,
+            1.58,
+            1.6,
+            1.82,
+            1.93
+          ]
+        },
+        "cls": {
+          "median": 0.01,
+          "min": 0.001,
+          "max": 0.01,
+          "n": 5,
+          "values": [
+            0.001,
+            0.001,
+            0.01,
+            0.01,
+            0.01
+          ]
+        },
+        "tbt_ms": {
+          "median": 6,
+          "min": 0,
+          "max": 10,
+          "n": 5,
+          "values": [
+            0,
+            3,
+            6,
+            7,
+            10
+          ]
+        },
+        "si_s": {
+          "median": 2.17,
+          "min": 1.88,
+          "max": 2.84,
+          "n": 5,
+          "values": [
+            1.88,
+            2.01,
+            2.17,
+            2.76,
+            2.84
+          ]
+        },
+        "ttfb_ms": {
+          "median": 1645,
+          "min": 1510,
+          "max": 2798,
+          "n": 5,
+          "values": [
+            1510,
+            1597,
+            1645,
+            1647,
+            2798
+          ]
+        },
+        "mb": {
+          "median": 4.62,
+          "min": 4.61,
+          "max": 4.79,
+          "n": 5,
+          "values": [
+            4.61,
+            4.62,
+            4.62,
+            4.79,
+            4.79
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 87,
+            "min": 85,
+            "max": 89,
+            "n": 5,
+            "values": [
+              85,
+              86,
+              87,
+              87,
+              89
+            ]
+          },
+          "accessibility": {
+            "median": 91,
+            "min": 91,
+            "max": 91,
+            "n": 5,
+            "values": [
+              91,
+              91,
+              91,
+              91,
+              91
+            ]
+          },
+          "best_practices": {
+            "median": 81,
+            "min": 78,
+            "max": 81,
+            "n": 5,
+            "values": [
+              78,
+              78,
+              81,
+              81,
+              81
+            ]
+          },
+          "seo": {
+            "median": 92,
+            "min": 92,
+            "max": 92,
+            "n": 5,
+            "values": [
+              92,
+              92,
+              92,
+              92,
+              92
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "server-response-time",
+              "title": "Reduce initial server response time",
+              "summary": "Root document took 1,640 ms",
+              "score": 0,
+              "impact_ms": 1545,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "The web server takes too long to send the first HTML byte, usually because public homepage HTML is rebuilt dynamically by WordPress on every cold visit.",
+              "howto": "Enable Cloudflare HTML page caching or full-page caching for logged-out visitors while bypassing wp-admin, login cookies, and booking/contact form submissions.",
+              "examples": [
+                "jymedicalaesthetics.com/"
+              ]
+            },
+            {
+              "id": "render-blocking-resources",
+              "title": "Eliminate render-blocking resources",
+              "summary": "Est savings of 310 ms",
+              "score": 0,
+              "impact_ms": 306,
+              "impact_kb": 0,
+              "items_count": 28,
+              "why": "Browsers must finish downloading these stylesheets and scripts before drawing the top of the page, leaving visitors looking at a blank screen.",
+              "howto": "Defer non-critical JavaScript (such as sliders, Maps, and lightbox popups), inline tiny above-the-fold CSS, and trim Google Fonts weights loaded in <head>.",
+              "examples": [
+                "fonts.googleapis.com/css (~64 ms)",
+                "fonts.googleapis.com/css (~281 ms)",
+                "jymedicalaesthetics.com/.....9746-frontend-desktop.css (~69 ms)",
+                "jymedicalaesthetics.com/.../post-12445.css (~69 ms)",
+                "jymedicalaesthetics.com/.../widget-form.min.css (~69 ms)"
+              ]
+            },
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 302 KiB",
+              "score": 0,
+              "impact_ms": 150,
+              "impact_kb": 302,
+              "items_count": 5,
+              "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
+              "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
+              "examples": [
+                "jymedicalaesthetics.com/AC...h4UQ-gd_9GkBgw7ZU3PGox2fA (~99 KiB)",
+                "jymedicalaesthetics.com/ACEAnalytics (~94 KiB)",
+                "jymedicalaesthetics.com/.../elements-handlers.min.js (~65 KiB)",
+                "jymedicalaesthetics.com/.../frontend.min.js (~22 KiB)",
+                "jymedicalaesthetics.com/.../swiper.min.js (~21 KiB)"
+              ]
+            },
+            {
+              "id": "uses-responsive-images",
+              "title": "Properly size images",
+              "summary": "Est savings of 1,153 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 1153,
+              "items_count": 5,
+              "why": "Desktop-sized images are being sent to small mobile screens and shrunk down in CSS, wasting bandwidth and decoding time.",
+              "howto": "Serve properly scaled responsive image sizes (`srcset` matching display width) rather than full-resolution originals inside thumbnails and banners.",
+              "examples": [
+                "jymedicalaesthetics.com/.....reatment-for-melasma.webp (~361 KiB)",
+                "jymedicalaesthetics.com/.....tment-in-Singapore-1.webp (~324 KiB)",
+                "jymedicalaesthetics.com/.....session-in-Singapore.webp (~280 KiB)",
+                "jymedicalaesthetics.com/.....going-a-HIFU-session.webp (~156 KiB)",
+                "jymedicalaesthetics.com/.../doctor-390px.png (~32 KiB)"
+              ]
+            },
+            {
+              "id": "modern-image-formats",
+              "title": "Serve images in next-gen formats",
+              "summary": "Est savings of 399 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 399,
+              "items_count": 12,
+              "why": "Older PNG and JPG banner files are much heavier to transfer on mobile networks than WebP or AVIF equivalents.",
+              "howto": "Convert homepage hero banners, background photos, and thumbnails to compressed WebP/AVIF while keeping originals backed up.",
+              "examples": [
+                "jymedicalaesthetics.com/.../doctor-390px.png (~242 KiB)",
+                "jymedicalaesthetics.com/.....nden-treatment-1920px.jpg (~56 KiB)",
+                "jymedicalaesthetics.com/.../rachel-390px.jpg (~15 KiB)",
+                "jymedicalaesthetics.com/.../service-6-348px.jpg (~11 KiB)",
+                "jymedicalaesthetics.com/.../service-9-348px.jpg (~11 KiB)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 160 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 160,
+              "items_count": 1,
+              "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
+              "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
+              "examples": [
+                "jymedicalaesthetics.com/.../From-banner-scaled.webp (~160 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 11 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 11,
+              "items_count": 4,
+              "why": "Polyfills written for very old browsers add extra JavaScript overhead for modern phones and laptops.",
+              "howto": "Update older plugins/themes and avoid shipping unnecessary legacy polyfill bundles where supported.",
+              "examples": [
+                "static.cloudflareinsights....7e07294d87301792088814092 (~10 KiB)",
+                "challenges.cloudflare.com/.../api.js",
+                "jymedicalaesthetics.com/ACEAnalytics",
+                "jymedicalaesthetics.com/AC...h4UQ-gd_9GkBgw7ZU3PGox2fA"
+              ]
+            },
+            {
+              "id": "unminified-javascript",
+              "title": "Minify JavaScript",
+              "summary": "Est savings of 2 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 2,
+              "items_count": 1,
+              "why": "Unminified JS wastes mobile download bytes and slows script parsing.",
+              "howto": "Ensure theme/plugin scripts load minified builds (`.min.js`) or enable JS minification cleanly.",
+              "examples": [
+                "jymedicalaesthetics.com/.../elementor-forms.js (~2 KiB)"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "aria-required-children",
+              "title": "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "A container marked `role=\"list\"` contains helper wrapper elements that violate ARIA list structure.",
+              "howto": "Clean up custom Swiper/Elementor loop markup or override the container role if Swiper inserts notification/wrapper divs inside `role=\"list\"`.",
+              "examples": [
+                "<div class=\"swiper elementor-loop-container elementor-grid swiper-in..."
+              ]
+            },
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 23,
+              "why": "Low contrast between text and background colors makes headings and buttons hard to read outdoors or for low-vision visitors.",
+              "howto": "Darken text or add subtle dark overlays behind white text over hero photos until contrast reaches at least 4.5:1 (3:1 for large headings).",
+              "examples": [
+                "<a href=\"/#about\" aria-current=\"\" class=\"elementor-item elementor-it...",
+                "<a href=\"#\" class=\"elementor-item elementor-item-anchor has-submenu\"...",
+                "<a href=\"https://jymedicalaesthetics.com/blog\" class=\"elementor-item...",
+                "<span class=\"elementor-button-text\">",
+                "<h3 class=\"elementor-heading-title elementor-size-default\">"
+              ]
+            },
+            {
+              "id": "heading-order",
+              "title": "Heading elements are not in a sequentially-descending order",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 5,
+              "why": "Skipping heading levels (such as jumping from H2 straight to H5) confuses screen-reader navigation and blurs page structure.",
+              "howto": "Keep headings sequential (`H1 -> H2 -> H3`) inside Elementor/WPBakery widgets by changing typography style separately from the HTML heading tag.",
+              "examples": [
+                "<h5 class=\"elementor-heading-title elementor-size-default\">",
+                "<h4 data-interaction-id=\"7393963\" class=\"e-7393963-3fae8dd e-heading..."
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "deprecations",
+              "title": "Uses deprecated APIs",
+              "summary": "2 warnings found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Loaded scripts call browser APIs scheduled for removal, which risks future browser compatibility bugs.",
+              "howto": "Update older plugins/themes and identify whether warnings come from Cloudflare challenge/bot scripts or bundled theme JS.",
+              "examples": [
+                "FencedFrame (jymedicalaesthetics.com/.../main.js)",
+                "StorageType.persistent is deprecated (jymedicalaesthetics.com/.../main.js)"
+              ]
+            },
+            {
+              "id": "valid-source-maps",
+              "title": "Missing source maps for large first-party JavaScript",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Large first-party JavaScript bundles lack `.map` files, making production errors harder for maintainers to debug.",
+              "howto": "Optional code hygiene fix: configure build tools or caching plugins not to expose broken sourceMap comments without maps.",
+              "examples": []
+            }
+          ],
+          "seo": [
+            {
+              "id": "link-text",
+              "title": "Links do not have descriptive text",
+              "summary": "4 links found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 4,
+              "why": "Generic anchor text like 'Read More' or 'Click Here' gives Google zero context about the destination page topic.",
+              "howto": "Replace generic button labels with descriptive text (e.g., 'Read Pico Laser guide') or add screen-reader context inside your post cards.",
+              "examples": [
+                "\"Read More\" -> jymedicalaesthetics.com/ho...rs-for-pigmentation-types",
+                "\"Read More\" -> jymedicalaesthetics.com/ho...-results-for-pigmentation",
+                "\"Read More\" -> jymedicalaesthetics.com/gu...geing-with-hifu-treatment",
+                "\"Read More\" -> jymedicalaesthetics.com/is...able-for-every-face-shape"
+              ]
+            }
+          ]
+        },
+        "finding_counts": {
+          "performance": 13,
+          "accessibility": 3,
+          "best_practices": 2,
+          "seo": 1
+        }
+      }
+    },
+    {
+      "slug": "orientalhairsolutions",
+      "name": "Oriental Hair Solutions",
+      "domain": "orientalhairsolutions.com",
+      "lighthouse_version": "12.8.2",
+      "fetch_range": [
+        "2026-12-02T02:35:33.804Z",
+        "2026-12-02T02:44:45.667Z"
+      ],
+      "mobile": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "report_html": "reports/46796131747/orientalhairsolutions-mobile.html",
+        "runs": [
+          {
+            "run": "mobile-run-1",
+            "score": 42,
+            "fcp_s": 2.75,
+            "lcp_s": 5.18,
+            "cls": 0.0,
+            "tbt_ms": 2066,
+            "si_s": 6.63,
+            "ttfb_ms": 104,
+            "mb": 4.8,
+            "acc": 87,
+            "bp": 57,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-2",
+            "score": 52,
+            "fcp_s": 2.74,
+            "lcp_s": 4.53,
+            "cls": 0,
+            "tbt_ms": 1127,
+            "si_s": 5.85,
+            "ttfb_ms": 151,
+            "mb": 4.43,
+            "acc": 87,
+            "bp": 57,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-3",
+            "score": 50,
+            "fcp_s": 2.7,
+            "lcp_s": 4.51,
+            "cls": 0.0,
+            "tbt_ms": 1181,
+            "si_s": 6.69,
+            "ttfb_ms": 83,
+            "mb": 4.79,
+            "acc": 87,
+            "bp": 57,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-4",
+            "score": 47,
+            "fcp_s": 2.74,
+            "lcp_s": 4.72,
+            "cls": 0,
+            "tbt_ms": 1389,
+            "si_s": 6.65,
+            "ttfb_ms": 204,
+            "mb": 4.86,
+            "acc": 87,
+            "bp": 57,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-5",
+            "score": 50,
+            "fcp_s": 2.72,
+            "lcp_s": 4.56,
+            "cls": 0.0,
+            "tbt_ms": 1172,
+            "si_s": 6.41,
+            "ttfb_ms": 72,
+            "mb": 4.8,
+            "acc": 87,
+            "bp": 57,
+            "seo": 100
+          }
+        ],
+        "score": {
+          "median": 50,
+          "min": 42,
+          "max": 52,
+          "n": 5,
+          "values": [
+            42,
+            47,
+            50,
+            50,
+            52
+          ]
+        },
+        "fcp_s": {
+          "median": 2.74,
+          "min": 2.7,
+          "max": 2.75,
+          "n": 5,
+          "values": [
+            2.7,
+            2.72,
+            2.74,
+            2.74,
+            2.75
+          ]
+        },
+        "lcp_s": {
+          "median": 4.56,
+          "min": 4.51,
+          "max": 5.18,
+          "n": 5,
+          "values": [
+            4.51,
+            4.53,
+            4.56,
+            4.72,
+            5.18
+          ]
+        },
+        "cls": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "n": 5,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "tbt_ms": {
+          "median": 1181,
+          "min": 1127,
+          "max": 2066,
+          "n": 5,
+          "values": [
+            1127,
+            1172,
+            1181,
+            1389,
+            2066
+          ]
+        },
+        "si_s": {
+          "median": 6.63,
+          "min": 5.85,
+          "max": 6.69,
+          "n": 5,
+          "values": [
+            5.85,
+            6.41,
+            6.63,
+            6.65,
+            6.69
+          ]
+        },
+        "ttfb_ms": {
+          "median": 104,
+          "min": 72,
+          "max": 204,
+          "n": 5,
+          "values": [
+            72,
+            83,
+            104,
+            151,
+            204
+          ]
+        },
+        "mb": {
+          "median": 4.8,
+          "min": 4.43,
+          "max": 4.86,
+          "n": 5,
+          "values": [
+            4.43,
+            4.79,
+            4.8,
+            4.8,
+            4.86
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 50,
+            "min": 42,
+            "max": 52,
+            "n": 5,
+            "values": [
+              42,
+              47,
+              50,
+              50,
+              52
+            ]
+          },
+          "accessibility": {
+            "median": 87,
+            "min": 87,
+            "max": 87,
+            "n": 5,
+            "values": [
+              87,
+              87,
+              87,
+              87,
+              87
+            ]
+          },
+          "best_practices": {
+            "median": 57,
+            "min": 57,
+            "max": 57,
+            "n": 5,
+            "values": [
+              57,
+              57,
+              57,
+              57,
+              57
+            ]
+          },
+          "seo": {
+            "median": 100,
+            "min": 100,
+            "max": 100,
+            "n": 5,
+            "values": [
+              100,
+              100,
+              100,
+              100,
+              100
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "render-blocking-resources",
+              "title": "Eliminate render-blocking resources",
+              "summary": "Est savings of 290 ms",
+              "score": 0,
+              "impact_ms": 290,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Browsers must finish downloading these stylesheets and scripts before drawing the top of the page, leaving visitors looking at a blank screen.",
+              "howto": "Defer non-critical JavaScript (such as sliders, Maps, and lightbox popups), inline tiny above-the-fold CSS, and trim Google Fonts weights loaded in <head>.",
+              "examples": [
+                "b4725079.assetcdn.net/.../...773ad5f3e8b5abdf50b2db.js (~301 ms)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 194 KiB",
+              "score": 0,
+              "impact_ms": 150,
+              "impact_kb": 194,
+              "items_count": 14,
+              "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
+              "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
+              "examples": [
+                "b4725079.assetcdn.net/.../...al-Hair-Solutions_75.webp (~42 KiB)",
+                "orientalhairsolutions.com/.../flags.webp (~28 KiB)",
+                "b4725079.assetcdn.net/.../..._Scalp_Diagnosis-1001.jpg (~20 KiB)",
+                "b4725079.assetcdn.net/.../...requency_Therapy-1001.jpg (~18 KiB)",
+                "b4725079.assetcdn.net/.../...E8%B4%9E%E5%AD%90_75.webp (~11 KiB)"
+              ]
+            },
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 638 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 638,
+              "items_count": 10,
+              "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
+              "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
+              "examples": [
+                "static.hotjar.com/.../1300354-f42f6f2b.js (~128 KiB)",
+                "orientalhairsolutions.com/...E4JVqCiN4YKFMoBGW61keXd07 (~78 KiB)",
+                "orientalhairsolutions.com/ohsAnalytics (~77 KiB)",
+                "orientalhairsolutions.com/...c0VDhjZPNG6UjO6V5BDleY3Ts (~64 KiB)",
+                "b4725079.assetcdn.net/.../scripts.min.js (~59 KiB)"
+              ]
+            },
+            {
+              "id": "unused-css-rules",
+              "title": "Reduce unused CSS",
+              "summary": "Est savings of 55 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 55,
+              "items_count": 2,
+              "why": "Large theme and plugin stylesheets force phones to download and process styling rules for widgets that do not appear on the homepage.",
+              "howto": "Enable unused-CSS trimming or per-page asset unloading in your performance plugin on staging and verify accordion/mobile-menu styling carefully.",
+              "examples": [
+                "@charset \"UTF-8\" (~37 KiB)",
+                "@font-face{font-family:ETm...lutions.com/wp-content/t\u2026 (~19 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 46 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 46,
+              "items_count": 15,
+              "why": "Polyfills written for very old browsers add extra JavaScript overhead for modern phones and laptops.",
+              "howto": "Update older plugins/themes and avoid shipping unnecessary legacy polyfill bundles where supported.",
+              "examples": [
+                "b4725079.assetcdn.net/.../...773ad5f3e8b5abdf50b2db.js (~13 KiB)",
+                "connect.facebook.net/en_US/fbevents.js (~10 KiB)",
+                "static.cloudflareinsights....7e07294d87301792088814092 (~10 KiB)",
+                "analytics.tiktok.com/.../main.MTUyMzg1YjAxMQ.js (~9 KiB)",
+                "static.hotjar.com/c/hotjar-6474910.js"
+              ]
+            },
+            {
+              "id": "dom-size",
+              "title": "Avoid an excessive DOM size",
+              "summary": "1,906 elements",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "why": "Too many nested page builder containers increase memory usage and slow layout recalculation on phones.",
+              "howto": "Simplify nested Elementor/WPBakery wrapper sections, trim hidden mobile duplicates, and limit homepage card loops.",
+              "examples": [
+                "Total DOM Elements: 1906",
+                "Maximum DOM Depth: 25",
+                "Maximum Child Elements: 52"
+              ]
+            },
+            {
+              "id": "bootup-time",
+              "title": "Reduce JavaScript execution time",
+              "summary": "4.9 s",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 17,
+              "why": "Slow JavaScript execution stalls page interactivity and causes high Total Blocking Time on mid-range smartphones.",
+              "howto": "Inspect the slowest scripts listed below: avoid combining everything into one giant JS file, delay heatmaps/widgets, and trim heavy animations.",
+              "examples": [
+                "b4725079.assetcdn.net/.../...ee3eb84172fc7f27db96b4.js (1,486 ms CPU)",
+                "Unattributable (1,266 ms CPU)",
+                "orientalhairsolutions.com/ (778 ms CPU)",
+                "b4725079.assetcdn.net/.../...773ad5f3e8b5abdf50b2db.js (650 ms CPU)",
+                "b4725079.assetcdn.net/.../...9ed845c3bfe8cc1955927e.js (514 ms CPU)"
+              ]
+            },
+            {
+              "id": "mainthread-work-breakdown",
+              "title": "Minimize main-thread work",
+              "summary": "7.8 s",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 7,
+              "why": "The phone processor spends several seconds parsing scripts and styling instead of responding smoothly to scrolling and taps.",
+              "howto": "Break up oversized script bundles, defer analytics/ads tags until after first interaction, and avoid heavy animations above the fold.",
+              "examples": [
+                "Script Evaluation: 4,626 ms",
+                "Other: 1,330 ms",
+                "Style & Layout: 756 ms",
+                "Script Parsing & Compilation: 418 ms",
+                "Parse HTML & CSS: 326 ms"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "meta-viewport",
+              "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Locking pinch-to-zoom (`user-scalable=no` or `maximum-scale=1`) prevents mobile users with low vision from enlarging small text.",
+              "howto": "Update the theme viewport `<meta name=\"viewport\">` tag to remove `user-scalable=no` and allow zooming up to `maximum-scale=5`.",
+              "examples": [
+                "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0..."
+              ]
+            },
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 15,
+              "why": "Low contrast between text and background colors makes headings and buttons hard to read outdoors or for low-vision visitors.",
+              "howto": "Darken text or add subtle dark overlays behind white text over hero photos until contrast reaches at least 4.5:1 (3:1 for large headings).",
+              "examples": [
+                "<h1>",
+                "<span style=\"color: #ffffff;\">",
+                "<h2>",
+                "<p>",
+                "<span data-time=\"3 months ago\" class=\"wpsr-review-date\">"
+              ]
+            },
+            {
+              "id": "link-name",
+              "title": "Links do not have a discernible name",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 4,
+              "why": "Icon-only links or carousel arrows with no text label appear blank to screen readers.",
+              "howto": "Add clear `aria-label` attributes or hidden descriptive text inside icon links, social buttons, and slider arrows.",
+              "examples": [
+                "<a href=\"https://orientalhairsolutions.com/\">",
+                "<a class=\"et-pb-arrow-prev\" href=\"#\">",
+                "<a class=\"et-pb-arrow-next\" href=\"#\">"
+              ]
+            },
+            {
+              "id": "heading-order",
+              "title": "Heading elements are not in a sequentially-descending order",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 6,
+              "why": "Skipping heading levels (such as jumping from H2 straight to H5) confuses screen-reader navigation and blurs page structure.",
+              "howto": "Keep headings sequential (`H1 -> H2 -> H3`) inside Elementor/WPBakery widgets by changing typography style separately from the HTML heading tag.",
+              "examples": [
+                "<h5 class=\"title\">",
+                "<h4 class=\"et_pb_module_header\">",
+                "<h4 class=\"dsm_card_title et_pb_module_header\">",
+                "<h4>",
+                "<h4 class=\"et_pb_toggle_title\">"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "deprecations",
+              "title": "Uses deprecated APIs",
+              "summary": "2 warnings found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Loaded scripts call browser APIs scheduled for removal, which risks future browser compatibility bugs.",
+              "howto": "Update older plugins/themes and identify whether warnings come from Cloudflare challenge/bot scripts or bundled theme JS.",
+              "examples": [
+                "FencedFrame (orientalhairsolutions.com/.../main.js)",
+                "StorageType.persistent is deprecated (orientalhairsolutions.com/.../main.js)"
+              ]
+            },
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "8 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 8,
+              "why": "External ad and analytics pixels rely on third-party cookies that modern browsers are phasing out or blocking.",
+              "howto": "Audit marketing tags (Google Ads, TikTok, Facebook, chat widgets) and migrate essential tracking to first-party or consented loading.",
+              "examples": [
+                "analytics.tiktok.com/.../events.js",
+                "googleads.g.doubleclick.net/.../16757687151",
+                "www.facebook.com/tr",
+                "insight.adsrvr.org/track/cei",
+                "match.adsrvr.org/track/cei"
+              ]
+            },
+            {
+              "id": "errors-in-console",
+              "title": "Browser errors were logged to the console",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Failed network requests (`HTTP 403/404`) or JavaScript runtime exceptions break tracking reliability and lower site quality.",
+              "howto": "Inspect the failing endpoints listed below (e.g. server-side analytics/GTM proxy endpoints returning HTTP 403) and fix routing or Cloudflare WAF exceptions.",
+              "examples": [
+                "Failed to load resource: the server responded with a status of 403 () (orientalhairsolutions.com/.../c)"
+              ]
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Chrome DevTools flagged browser compatibility, cookie, or resource policy warnings during page load.",
+              "howto": "Review the flagged ad/cookie/CORS sources listed below and align cookie attributes (`SameSite=None; Secure`) or remove unused trackers.",
+              "examples": [
+                "Cookie: analytics.tiktok.com/.../events.js, googleads.g.doubleclick.net/.../16757687151"
+              ]
+            },
+            {
+              "id": "valid-source-maps",
+              "title": "Missing source maps for large first-party JavaScript",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 5,
+              "why": "Large first-party JavaScript bundles lack `.map` files, making production errors harder for maintainers to debug.",
+              "howto": "Optional code hygiene fix: configure build tools or caching plugins not to expose broken sourceMap comments without maps.",
+              "examples": []
+            }
+          ],
+          "seo": []
+        },
+        "finding_counts": {
+          "performance": 12,
+          "accessibility": 4,
+          "best_practices": 5,
+          "seo": 0
+        }
+      },
+      "desktop": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "report_html": "reports/46796131747/orientalhairsolutions-desktop.html",
+        "runs": [
+          {
+            "run": "desktop-run-1",
+            "score": 90,
+            "fcp_s": 0.75,
+            "lcp_s": 1.16,
+            "cls": 0.032,
+            "tbt_ms": 101,
+            "si_s": 2.57,
+            "ttfb_ms": 213,
+            "mb": 4.98,
+            "acc": 87,
+            "bp": 56,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-2",
+            "score": 89,
+            "fcp_s": 0.78,
+            "lcp_s": 1.43,
+            "cls": 0.016,
+            "tbt_ms": 97,
+            "si_s": 2.49,
+            "ttfb_ms": 113,
+            "mb": 4.87,
+            "acc": 87,
+            "bp": 56,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-3",
+            "score": 89,
+            "fcp_s": 0.7,
+            "lcp_s": 1.36,
+            "cls": 0.016,
+            "tbt_ms": 107,
+            "si_s": 2.46,
+            "ttfb_ms": 168,
+            "mb": 4.87,
+            "acc": 87,
+            "bp": 56,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-4",
+            "score": 90,
+            "fcp_s": 0.88,
+            "lcp_s": 1.36,
+            "cls": 0.016,
+            "tbt_ms": 64,
+            "si_s": 2.38,
+            "ttfb_ms": 61,
+            "mb": 4.91,
+            "acc": 87,
+            "bp": 56,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-5",
+            "score": 88,
+            "fcp_s": 0.75,
+            "lcp_s": 1.25,
+            "cls": 0.016,
+            "tbt_ms": 166,
+            "si_s": 2.22,
+            "ttfb_ms": 191,
+            "mb": 4.88,
+            "acc": 87,
+            "bp": 56,
+            "seo": 100
+          }
+        ],
+        "score": {
+          "median": 89,
+          "min": 88,
+          "max": 90,
+          "n": 5,
+          "values": [
+            88,
+            89,
+            89,
+            90,
+            90
+          ]
+        },
+        "fcp_s": {
+          "median": 0.75,
+          "min": 0.7,
+          "max": 0.88,
+          "n": 5,
+          "values": [
+            0.7,
+            0.75,
+            0.75,
+            0.78,
+            0.88
+          ]
+        },
+        "lcp_s": {
+          "median": 1.36,
+          "min": 1.16,
+          "max": 1.43,
+          "n": 5,
+          "values": [
+            1.16,
+            1.25,
+            1.36,
+            1.36,
+            1.43
+          ]
+        },
+        "cls": {
+          "median": 0.016,
+          "min": 0.016,
+          "max": 0.032,
+          "n": 5,
+          "values": [
+            0.016,
+            0.016,
+            0.016,
+            0.016,
+            0.032
+          ]
+        },
+        "tbt_ms": {
+          "median": 101,
+          "min": 64,
+          "max": 166,
+          "n": 5,
+          "values": [
+            64,
+            97,
+            101,
+            107,
+            166
+          ]
+        },
+        "si_s": {
+          "median": 2.46,
+          "min": 2.22,
+          "max": 2.57,
+          "n": 5,
+          "values": [
+            2.22,
+            2.38,
+            2.46,
+            2.49,
+            2.57
+          ]
+        },
+        "ttfb_ms": {
+          "median": 168,
+          "min": 61,
+          "max": 213,
+          "n": 5,
+          "values": [
+            61,
+            113,
+            168,
+            191,
+            213
+          ]
+        },
+        "mb": {
+          "median": 4.88,
+          "min": 4.87,
+          "max": 4.98,
+          "n": 5,
+          "values": [
+            4.87,
+            4.87,
+            4.88,
+            4.91,
+            4.98
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 89,
+            "min": 88,
+            "max": 90,
+            "n": 5,
+            "values": [
+              88,
+              89,
+              89,
+              90,
+              90
+            ]
+          },
+          "accessibility": {
+            "median": 87,
+            "min": 87,
+            "max": 87,
+            "n": 5,
+            "values": [
+              87,
+              87,
+              87,
+              87,
+              87
+            ]
+          },
+          "best_practices": {
+            "median": 56,
+            "min": 56,
+            "max": 56,
+            "n": 5,
+            "values": [
+              56,
+              56,
+              56,
+              56,
+              56
+            ]
+          },
+          "seo": {
+            "median": 100,
+            "min": 100,
+            "max": 100,
+            "n": 5,
+            "values": [
+              100,
+              100,
+              100,
+              100,
+              100
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "render-blocking-resources",
+              "title": "Eliminate render-blocking resources",
+              "summary": "Est savings of 40 ms",
+              "score": 0,
+              "impact_ms": 42,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Browsers must finish downloading these stylesheets and scripts before drawing the top of the page, leaving visitors looking at a blank screen.",
+              "howto": "Defer non-critical JavaScript (such as sliders, Maps, and lightbox popups), inline tiny above-the-fold CSS, and trim Google Fonts weights loaded in <head>.",
+              "examples": [
+                "orientalhairsolutions.com/.../intlTelInput.min.css (~153 ms)",
+                "orientalhairsolutions.com/.../forminator-icons.min.css (~64 ms)"
+              ]
+            },
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 621 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 621,
+              "items_count": 10,
+              "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
+              "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
+              "examples": [
+                "static.hotjar.com/.../1300354-f42f6f2b.js (~111 KiB)",
+                "orientalhairsolutions.com/...VqCiN4YKFMoBGW61keXVaY3Ts (~78 KiB)",
+                "orientalhairsolutions.com/ohsAnalytics (~77 KiB)",
+                "orientalhairsolutions.com/...DhjZPNG6UjO6V5BDleYltbdOw (~64 KiB)",
+                "b4725079.assetcdn.net/.../scripts.min.js (~58 KiB)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 191 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 191,
+              "items_count": 11,
+              "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
+              "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
+              "examples": [
+                "b4725079.assetcdn.net/.../...al-Hair-Solutions_75.webp (~42 KiB)",
+                "orientalhairsolutions.com/.../flags.webp (~28 KiB)",
+                "b4725079.assetcdn.net/.../...lp_Cleansing-1001_75.webp (~24 KiB)",
+                "b4725079.assetcdn.net/.../...erbal_Scalp_Mask-1001.jpg (~22 KiB)",
+                "b4725079.assetcdn.net/.../..._Scalp_Diagnosis-1001.jpg (~20 KiB)"
+              ]
+            },
+            {
+              "id": "uses-responsive-images",
+              "title": "Properly size images",
+              "summary": "Est savings of 91 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 91,
+              "items_count": 6,
+              "why": "Desktop-sized images are being sent to small mobile screens and shrunk down in CSS, wasting bandwidth and decoding time.",
+              "howto": "Serve properly scaled responsive image sizes (`srcset` matching display width) rather than full-resolution originals inside thumbnails and banners.",
+              "examples": [
+                "b4725079.assetcdn.net/.../...eam_Infusion-1001_75.webp (~19 KiB)",
+                "b4725079.assetcdn.net/.../...lp_Cleansing-1001_75.webp (~16 KiB)",
+                "b4725079.assetcdn.net/.../...erbal_Scalp_Mask-1001.jpg (~15 KiB)",
+                "b4725079.assetcdn.net/.../...mula_Application-1001.jpg (~15 KiB)",
+                "b4725079.assetcdn.net/.../..._Scalp_Diagnosis-1001.jpg (~13 KiB)"
+              ]
+            },
+            {
+              "id": "unused-css-rules",
+              "title": "Reduce unused CSS",
+              "summary": "Est savings of 58 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 58,
+              "items_count": 2,
+              "why": "Large theme and plugin stylesheets force phones to download and process styling rules for widgets that do not appear on the homepage.",
+              "howto": "Enable unused-CSS trimming or per-page asset unloading in your performance plugin on staging and verify accordion/mobile-menu styling carefully.",
+              "examples": [
+                "@charset \"UTF-8\" (~40 KiB)",
+                "@font-face{font-family:ETm...lutions.com/wp-content/t\u2026 (~18 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 46 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 46,
+              "items_count": 15,
+              "why": "Polyfills written for very old browsers add extra JavaScript overhead for modern phones and laptops.",
+              "howto": "Update older plugins/themes and avoid shipping unnecessary legacy polyfill bundles where supported.",
+              "examples": [
+                "b4725079.assetcdn.net/.../...773ad5f3e8b5abdf50b2db.js (~13 KiB)",
+                "connect.facebook.net/en_US/fbevents.js (~10 KiB)",
+                "static.cloudflareinsights....7e07294d87301792088814092 (~10 KiB)",
+                "analytics.tiktok.com/.../main.MTUyMzg1YjAxMQ.js (~9 KiB)",
+                "static.hotjar.com/c/hotjar-6474910.js"
+              ]
+            },
+            {
+              "id": "bootup-time",
+              "title": "Reduce JavaScript execution time",
+              "summary": "2.1 s",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 15,
+              "why": "Slow JavaScript execution stalls page interactivity and causes high Total Blocking Time on mid-range smartphones.",
+              "howto": "Inspect the slowest scripts listed below: avoid combining everything into one giant JS file, delay heatmaps/widgets, and trim heavy animations.",
+              "examples": [
+                "static.hotjar.com/.../1300354-f42f6f2b.js (569 ms CPU)",
+                "b4725079.assetcdn.net/.../...9ed845c3bfe8cc1955927e.js (440 ms CPU)",
+                "Unattributable (408 ms CPU)",
+                "b4725079.assetcdn.net/.../...ee3eb84172fc7f27db96b4.js (404 ms CPU)",
+                "orientalhairsolutions.com/ (281 ms CPU)"
+              ]
+            },
+            {
+              "id": "mainthread-work-breakdown",
+              "title": "Minimize main-thread work",
+              "summary": "3.2 s",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 7,
+              "why": "The phone processor spends several seconds parsing scripts and styling instead of responding smoothly to scrolling and taps.",
+              "howto": "Break up oversized script bundles, defer analytics/ads tags until after first interaction, and avoid heavy animations above the fold.",
+              "examples": [
+                "Script Evaluation: 2,041 ms",
+                "Other: 438 ms",
+                "Style & Layout: 338 ms",
+                "Script Parsing & Compilation: 104 ms",
+                "Parse HTML & CSS: 101 ms"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "meta-viewport",
+              "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Locking pinch-to-zoom (`user-scalable=no` or `maximum-scale=1`) prevents mobile users with low vision from enlarging small text.",
+              "howto": "Update the theme viewport `<meta name=\"viewport\">` tag to remove `user-scalable=no` and allow zooming up to `maximum-scale=5`.",
+              "examples": [
+                "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0..."
+              ]
+            },
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 14,
+              "why": "Low contrast between text and background colors makes headings and buttons hard to read outdoors or for low-vision visitors.",
+              "howto": "Darken text or add subtle dark overlays behind white text over hero photos until contrast reaches at least 4.5:1 (3:1 for large headings).",
+              "examples": [
+                "<h1>",
+                "<span style=\"color: #ffffff;\">",
+                "<h2>",
+                "<p>",
+                "<span data-time=\"3 months ago\" class=\"wpsr-review-date\">"
+              ]
+            },
+            {
+              "id": "link-name",
+              "title": "Links do not have a discernible name",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 4,
+              "why": "Icon-only links or carousel arrows with no text label appear blank to screen readers.",
+              "howto": "Add clear `aria-label` attributes or hidden descriptive text inside icon links, social buttons, and slider arrows.",
+              "examples": [
+                "<a href=\"https://orientalhairsolutions.com/\">",
+                "<a class=\"et-pb-arrow-prev\" href=\"#\">",
+                "<a class=\"et-pb-arrow-next\" href=\"#\">"
+              ]
+            },
+            {
+              "id": "heading-order",
+              "title": "Heading elements are not in a sequentially-descending order",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 6,
+              "why": "Skipping heading levels (such as jumping from H2 straight to H5) confuses screen-reader navigation and blurs page structure.",
+              "howto": "Keep headings sequential (`H1 -> H2 -> H3`) inside Elementor/WPBakery widgets by changing typography style separately from the HTML heading tag.",
+              "examples": [
+                "<h5 class=\"title\">",
+                "<h4 class=\"et_pb_module_header\">",
+                "<h4 class=\"dsm_card_title et_pb_module_header\">",
+                "<h4>",
+                "<h4 class=\"et_pb_toggle_title\">"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "deprecations",
+              "title": "Uses deprecated APIs",
+              "summary": "2 warnings found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Loaded scripts call browser APIs scheduled for removal, which risks future browser compatibility bugs.",
+              "howto": "Update older plugins/themes and identify whether warnings come from Cloudflare challenge/bot scripts or bundled theme JS.",
+              "examples": [
+                "FencedFrame (orientalhairsolutions.com/.../main.js)",
+                "StorageType.persistent is deprecated (orientalhairsolutions.com/.../main.js)"
+              ]
+            },
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "8 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 8,
+              "why": "External ad and analytics pixels rely on third-party cookies that modern browsers are phasing out or blocking.",
+              "howto": "Audit marketing tags (Google Ads, TikTok, Facebook, chat widgets) and migrate essential tracking to first-party or consented loading.",
+              "examples": [
+                "analytics.tiktok.com/.../events.js",
+                "googleads.g.doubleclick.net/.../16757687151",
+                "www.facebook.com/tr",
+                "insight.adsrvr.org/track/cei",
+                "match.adsrvr.org/track/cei"
+              ]
+            },
+            {
+              "id": "errors-in-console",
+              "title": "Browser errors were logged to the console",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Failed network requests (`HTTP 403/404`) or JavaScript runtime exceptions break tracking reliability and lower site quality.",
+              "howto": "Inspect the failing endpoints listed below (e.g. server-side analytics/GTM proxy endpoints returning HTTP 403) and fix routing or Cloudflare WAF exceptions.",
+              "examples": [
+                "Failed to load resource: the server responded with a status of 403 () (orientalhairsolutions.com/.../c)"
+              ]
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Chrome DevTools flagged browser compatibility, cookie, or resource policy warnings during page load.",
+              "howto": "Review the flagged ad/cookie/CORS sources listed below and align cookie attributes (`SameSite=None; Secure`) or remove unused trackers.",
+              "examples": [
+                "Cookie: analytics.tiktok.com/.../events.js, googleads.g.doubleclick.net/.../16757687151"
+              ]
+            },
+            {
+              "id": "valid-source-maps",
+              "title": "Missing source maps for large first-party JavaScript",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 5,
+              "why": "Large first-party JavaScript bundles lack `.map` files, making production errors harder for maintainers to debug.",
+              "howto": "Optional code hygiene fix: configure build tools or caching plugins not to expose broken sourceMap comments without maps.",
+              "examples": []
+            }
+          ],
+          "seo": []
+        },
+        "finding_counts": {
+          "performance": 12,
+          "accessibility": 4,
+          "best_practices": 5,
+          "seo": 0
+        }
+      }
+    },
+    {
+      "slug": "6elements",
+      "name": "6 Elements",
+      "domain": "6elementshairspa.com",
+      "lighthouse_version": "12.8.2",
+      "fetch_range": [
+        "2026-12-02T02:35:13.378Z",
+        "2026-12-02T02:39:36.196Z"
+      ],
+      "mobile": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "report_html": "reports/46796131747/6elements-mobile.html",
+        "runs": [
+          {
+            "run": "mobile-run-1",
+            "score": 30,
+            "fcp_s": 5.88,
+            "lcp_s": 7.98,
+            "cls": 0.047,
+            "tbt_ms": 1460,
+            "si_s": 14.98,
+            "ttfb_ms": 755,
+            "mb": 4.72,
+            "acc": 81,
+            "bp": 57,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-2",
+            "score": 42,
+            "fcp_s": 7.7,
+            "lcp_s": 12.03,
+            "cls": 0.048,
+            "tbt_ms": 497,
+            "si_s": 16.87,
+            "ttfb_ms": 801,
+            "mb": 6.77,
+            "acc": 81,
+            "bp": 57,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-3",
+            "score": 42,
+            "fcp_s": 5.22,
+            "lcp_s": 7.75,
+            "cls": 0.047,
+            "tbt_ms": 580,
+            "si_s": 15.54,
+            "ttfb_ms": 758,
+            "mb": 6.76,
+            "acc": 81,
+            "bp": 57,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-4",
+            "score": 46,
+            "fcp_s": 4.24,
+            "lcp_s": 9.2,
+            "cls": 0.052,
+            "tbt_ms": 450,
+            "si_s": 16.54,
+            "ttfb_ms": 769,
+            "mb": 6.82,
+            "acc": 81,
+            "bp": 57,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-5",
+            "score": 44,
+            "fcp_s": 4.04,
+            "lcp_s": 6.76,
+            "cls": 0.051,
+            "tbt_ms": 584,
+            "si_s": 14.89,
+            "ttfb_ms": 761,
+            "mb": 6.77,
+            "acc": 81,
+            "bp": 57,
+            "seo": 92
+          }
+        ],
+        "score": {
+          "median": 42,
+          "min": 30,
+          "max": 46,
+          "n": 5,
+          "values": [
+            30,
+            42,
+            42,
+            44,
+            46
+          ]
+        },
+        "fcp_s": {
+          "median": 5.22,
+          "min": 4.04,
+          "max": 7.7,
+          "n": 5,
+          "values": [
+            4.04,
+            4.24,
+            5.22,
+            5.88,
+            7.7
+          ]
+        },
+        "lcp_s": {
+          "median": 7.98,
+          "min": 6.76,
+          "max": 12.03,
+          "n": 5,
+          "values": [
+            6.76,
+            7.75,
+            7.98,
+            9.2,
+            12.03
+          ]
+        },
+        "cls": {
+          "median": 0.048,
+          "min": 0.047,
+          "max": 0.052,
+          "n": 5,
+          "values": [
+            0.047,
+            0.047,
+            0.048,
+            0.051,
+            0.052
+          ]
+        },
+        "tbt_ms": {
+          "median": 580,
+          "min": 450,
+          "max": 1460,
+          "n": 5,
+          "values": [
+            450,
+            497,
+            580,
+            584,
+            1460
+          ]
+        },
+        "si_s": {
+          "median": 15.54,
+          "min": 14.89,
+          "max": 16.87,
+          "n": 5,
+          "values": [
+            14.89,
+            14.98,
+            15.54,
+            16.54,
+            16.87
+          ]
+        },
+        "ttfb_ms": {
+          "median": 761,
+          "min": 755,
+          "max": 801,
+          "n": 5,
+          "values": [
+            755,
+            758,
+            761,
+            769,
+            801
+          ]
+        },
+        "mb": {
+          "median": 6.77,
+          "min": 4.72,
+          "max": 6.82,
+          "n": 5,
+          "values": [
+            4.72,
+            6.76,
+            6.77,
+            6.77,
+            6.82
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 42,
+            "min": 30,
+            "max": 46,
+            "n": 5,
+            "values": [
+              30,
+              42,
+              42,
+              44,
+              46
+            ]
+          },
+          "accessibility": {
+            "median": 81,
+            "min": 81,
+            "max": 81,
+            "n": 5,
+            "values": [
+              81,
+              81,
+              81,
+              81,
+              81
+            ]
+          },
+          "best_practices": {
+            "median": 57,
+            "min": 57,
+            "max": 57,
+            "n": 5,
+            "values": [
+              57,
+              57,
+              57,
+              57,
+              57
+            ]
+          },
+          "seo": {
+            "median": 92,
+            "min": 92,
+            "max": 92,
+            "n": 5,
+            "values": [
+              92,
+              92,
+              92,
+              92,
+              92
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "redirects",
+              "title": "Avoid multiple page redirects",
+              "summary": "Est savings of 1,860 ms",
+              "score": 0,
+              "impact_ms": 1860,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Visitors landing on the initial URL are bounced to another address before downloading begins, adding a full wasted network round-trip on mobile data.",
+              "howto": "Point DNS, Cloudflare rules, and canonical WordPress Home/Site URL settings directly to the final destination domain without multi-hop www redirects.",
+              "examples": [
+                "www.6elementshairspa.com/ (~1,860 ms)",
+                "6elementshairspa.com/"
+              ]
+            },
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 670 KiB",
+              "score": 0,
+              "impact_ms": 750,
+              "impact_kb": 670,
+              "items_count": 11,
+              "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
+              "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
+              "examples": [
+                "static.hotjar.com/.../1300354-f42f6f2b.js (~116 KiB)",
+                "6elementshairspa.com/6eAna...erWNGAlotOd4QQGNWE6H2ACXD (~77 KiB)",
+                "6elementshairspa.com/6eAnalytics (~75 KiB)",
+                "6elementshairspa.com/6eAna...IYXEE2PYwaCToOEaapU5jZJcM (~71 KiB)",
+                "analytics.tiktok.com/.../main.MTUyMzg1YjAxMA.js (~59 KiB)"
+              ]
+            },
+            {
+              "id": "server-response-time",
+              "title": "Reduce initial server response time",
+              "summary": "Root document took 760 ms",
+              "score": 0,
+              "impact_ms": 658,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "The web server takes too long to send the first HTML byte, usually because public homepage HTML is rebuilt dynamically by WordPress on every cold visit.",
+              "howto": "Enable Cloudflare HTML page caching or full-page caching for logged-out visitors while bypassing wp-admin, login cookies, and booking/contact form submissions.",
+              "examples": [
+                "6elementshairspa.com/"
+              ]
+            },
+            {
+              "id": "render-blocking-resources",
+              "title": "Eliminate render-blocking resources",
+              "summary": "Est savings of 470 ms",
+              "score": 0,
+              "impact_ms": 473,
+              "impact_kb": 0,
+              "items_count": 9,
+              "why": "Browsers must finish downloading these stylesheets and scripts before drawing the top of the page, leaving visitors looking at a blank screen.",
+              "howto": "Defer non-critical JavaScript (such as sliders, Maps, and lightbox popups), inline tiny above-the-fold CSS, and trim Google Fonts weights loaded in <head>.",
+              "examples": [
+                "6elementshairspa.com/.../forminator-grid.open.min.css (~468 ms)",
+                "6elementshairspa.com/.../f...orm-material.full.min.css (~318 ms)",
+                "6elementshairspa.com/.../f...-material.select2.min.css (~168 ms)",
+                "6elementshairspa.com/.../forminator-utilities.min.css (~468 ms)",
+                "6elementshairspa.com/.../intlTelInput.min.css (~168 ms)"
+              ]
+            },
+            {
+              "id": "modern-image-formats",
+              "title": "Serve images in next-gen formats",
+              "summary": "Est savings of 1,921 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 1921,
+              "items_count": 6,
+              "why": "Older PNG and JPG banner files are much heavier to transfer on mobile networks than WebP or AVIF equivalents.",
+              "howto": "Convert homepage hero banners, background photos, and thumbnails to compressed WebP/AVIF while keeping originals backed up.",
+              "examples": [
+                "6elementshairspa.com/.../Wood-Mobile.png (~461 KiB)",
+                "6elementshairspa.com/.../Earth-Mobile.png (~410 KiB)",
+                "6elementshairspa.com/.../Metal-Mobile.png (~366 KiB)",
+                "6elementshairspa.com/.../Fire-Mobile.png (~301 KiB)",
+                "6elementshairspa.com/.../Water-Mobile.png (~202 KiB)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 390 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 390,
+              "items_count": 10,
+              "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
+              "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
+              "examples": [
+                "b4476002.assetcdn.net/.../...ment-2-6-E-Hair-Spa-.webp (~68 KiB)",
+                "b4476002.assetcdn.net/.../...atment-6-E-Hair-Spa-.webp (~57 KiB)",
+                "b4476002.assetcdn.net/.../...ment-3-6-E-Hair-Spa-.webp (~54 KiB)",
+                "b4476002.assetcdn.net/.../...atment-6-E-Hair-Spa-.webp (~51 KiB)",
+                "b4476002.assetcdn.net/.../...ment-2-6-E-Hair-Spa-.webp (~37 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 46 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 46,
+              "items_count": 15,
+              "why": "Polyfills written for very old browsers add extra JavaScript overhead for modern phones and laptops.",
+              "howto": "Update older plugins/themes and avoid shipping unnecessary legacy polyfill bundles where supported.",
+              "examples": [
+                "6elementshairspa.com/.../ie-compat.min.js (~13 KiB)",
+                "connect.facebook.net/en_US/fbevents.js (~10 KiB)",
+                "static.cloudflareinsights....7e07294d87301792088814092 (~10 KiB)",
+                "analytics.tiktok.com/.../main.MTUyMzg1YjAxMA.js (~9 KiB)",
+                "static.hotjar.com/c/hotjar-6474910.js"
+              ]
+            },
+            {
+              "id": "unused-css-rules",
+              "title": "Reduce unused CSS",
+              "summary": "Est savings of 38 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 38,
+              "items_count": 2,
+              "why": "Large theme and plugin stylesheets force phones to download and process styling rules for widgets that do not appear on the homepage.",
+              "howto": "Enable unused-CSS trimming or per-page asset unloading in your performance plugin on staging and verify accordion/mobile-menu styling carefully.",
+              "examples": [
+                "@charset \"UTF-8\" (~26 KiB)",
+                "@font-face{font-family:ETm...pa.com/wp-content/themes\u2026 (~13 KiB)"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "meta-viewport",
+              "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Locking pinch-to-zoom (`user-scalable=no` or `maximum-scale=1`) prevents mobile users with low vision from enlarging small text.",
+              "howto": "Update the theme viewport `<meta name=\"viewport\">` tag to remove `user-scalable=no` and allow zooming up to `maximum-scale=5`.",
+              "examples": [
+                "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0..."
+              ]
+            },
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 12,
+              "why": "Low contrast between text and background colors makes headings and buttons hard to read outdoors or for low-vision visitors.",
+              "howto": "Darken text or add subtle dark overlays behind white text over hero photos until contrast reaches at least 4.5:1 (3:1 for large headings).",
+              "examples": [
+                "<h1 class=\"header-text\">",
+                "<p>",
+                "<span class=\"select2-selection__placeholder\">",
+                "<span data-time=\"10 months ago\" class=\"wpsr-review-date\">",
+                "<span data-time=\"11 months ago\" class=\"wpsr-review-date\">"
+              ]
+            },
+            {
+              "id": "link-in-text-block",
+              "title": "Links rely on color to be distinguishable.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Links inside paragraphs rely only on subtle color difference without underlines, making them invisible to color-blind visitors.",
+              "howto": "Keep underlines visible (`text-decoration: underline`) on inline text links (such as Terms & Privacy Policy links) or ensure >= 3:1 contrast with surrounding text.",
+              "examples": [
+                "<a rel=\"noopener\" target=\"_blank\" href=\"/terms-and-conditions/\">",
+                "<a rel=\"noopener\" target=\"_blank\" href=\"/privacy-policy/\">"
+              ]
+            },
+            {
+              "id": "link-name",
+              "title": "Links do not have a discernible name",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Icon-only links or carousel arrows with no text label appear blank to screen readers.",
+              "howto": "Add clear `aria-label` attributes or hidden descriptive text inside icon links, social buttons, and slider arrows.",
+              "examples": [
+                "<a href=\"https://6elementshairspa.com/\">"
+              ]
+            },
+            {
+              "id": "target-size",
+              "title": "Touch targets do not have sufficient size or spacing.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Small or closely packed touch buttons on mobile screens are easy to mistap with a thumb.",
+              "howto": "Ensure mobile buttons, footer links, and pagination controls have comfortable tap height/spacing (at least 24-48px touch area).",
+              "examples": [
+                "<a href=\"/website-design-by-lemonade/\">"
+              ]
+            },
+            {
+              "id": "heading-order",
+              "title": "Heading elements are not in a sequentially-descending order",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 5,
+              "why": "Skipping heading levels (such as jumping from H2 straight to H5) confuses screen-reader navigation and blurs page structure.",
+              "howto": "Keep headings sequential (`H1 -> H2 -> H3`) inside Elementor/WPBakery widgets by changing typography style separately from the HTML heading tag.",
+              "examples": [
+                "<h5 class=\"title\">",
+                "<h4 class=\"dsm_card_title et_pb_module_header\">",
+                "<h4 class=\"et_pb_module_header\">",
+                "<h4>",
+                "<h4 class=\"et_pb_toggle_title\">"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "deprecations",
+              "title": "Uses deprecated APIs",
+              "summary": "2 warnings found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Loaded scripts call browser APIs scheduled for removal, which risks future browser compatibility bugs.",
+              "howto": "Update older plugins/themes and identify whether warnings come from Cloudflare challenge/bot scripts or bundled theme JS.",
+              "examples": [
+                "FencedFrame (6elementshairspa.com/.../main.js)",
+                "StorageType.persistent is deprecated (6elementshairspa.com/.../main.js)"
+              ]
+            },
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "3 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "why": "External ad and analytics pixels rely on third-party cookies that modern browsers are phasing out or blocking.",
+              "howto": "Audit marketing tags (Google Ads, TikTok, Facebook, chat widgets) and migrate essential tracking to first-party or consented loading.",
+              "examples": [
+                "analytics.tiktok.com/.../events.js",
+                "googleads.g.doubleclick.net/.../17303740452",
+                "www.facebook.com/tr"
+              ]
+            },
+            {
+              "id": "image-size-responsive",
+              "title": "Serves images with low resolution",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Displayed images are stretched larger than their natural file resolution, making logos or icons look blurry on Retina phones.",
+              "howto": "Upload crisp 2x/SVG logos and icons large enough to match their rendered dimensions across high-DPI screens.",
+              "examples": [
+                "b4476002.assetcdn.net/.../outlets.png"
+              ]
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Chrome DevTools flagged browser compatibility, cookie, or resource policy warnings during page load.",
+              "howto": "Review the flagged ad/cookie/CORS sources listed below and align cookie attributes (`SameSite=None; Secure`) or remove unused trackers.",
+              "examples": [
+                "Cookie: analytics.tiktok.com/.../events.js, googleads.g.doubleclick.net/.../17303740452"
+              ]
+            },
+            {
+              "id": "valid-source-maps",
+              "title": "Missing source maps for large first-party JavaScript",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "why": "Large first-party JavaScript bundles lack `.map` files, making production errors harder for maintainers to debug.",
+              "howto": "Optional code hygiene fix: configure build tools or caching plugins not to expose broken sourceMap comments without maps.",
+              "examples": []
+            }
+          ],
+          "seo": [
+            {
+              "id": "robots-txt",
+              "title": "robots.txt is not valid",
+              "summary": "1 error found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Unrecognized or invalid syntax inside `robots.txt` can confuse search-engine crawlers reading indexing rules.",
+              "howto": "Inspect line 31+ of `robots.txt` (often a Cloudflare managed `Content-Signal` directive or custom rule); remove or adjust non-standard lines in Cloudflare / Yoast / Rank Math.",
+              "examples": [
+                "Line 31: Unknown directive (`Content-Signal: search=yes,ai-train=no,use=reference`)"
+              ]
+            }
+          ]
+        },
+        "finding_counts": {
+          "performance": 16,
+          "accessibility": 6,
+          "best_practices": 5,
+          "seo": 1
+        }
+      },
+      "desktop": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "report_html": "reports/46796131747/6elements-desktop.html",
+        "runs": [
+          {
+            "run": "desktop-run-1",
+            "score": 70,
+            "fcp_s": 2.0,
+            "lcp_s": 2.63,
+            "cls": 0.007,
+            "tbt_ms": 6,
+            "si_s": 4.02,
+            "ttfb_ms": 771,
+            "mb": 5.43,
+            "acc": 84,
+            "bp": 59,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-2",
+            "score": 71,
+            "fcp_s": 1.87,
+            "lcp_s": 2.52,
+            "cls": 0.009,
+            "tbt_ms": 11,
+            "si_s": 4.31,
+            "ttfb_ms": 773,
+            "mb": 5.47,
+            "acc": 84,
+            "bp": 59,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-3",
+            "score": 71,
+            "fcp_s": 1.98,
+            "lcp_s": 2.49,
+            "cls": 0.01,
+            "tbt_ms": 2,
+            "si_s": 4.15,
+            "ttfb_ms": 801,
+            "mb": 5.46,
+            "acc": 84,
+            "bp": 59,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-4",
+            "score": 71,
+            "fcp_s": 1.91,
+            "lcp_s": 2.52,
+            "cls": 0.01,
+            "tbt_ms": 8,
+            "si_s": 4.26,
+            "ttfb_ms": 783,
+            "mb": 5.47,
+            "acc": 84,
+            "bp": 59,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-5",
+            "score": 66,
+            "fcp_s": 2.07,
+            "lcp_s": 3.26,
+            "cls": 0.01,
+            "tbt_ms": 6,
+            "si_s": 4.22,
+            "ttfb_ms": 761,
+            "mb": 5.43,
+            "acc": 84,
+            "bp": 59,
+            "seo": 92
+          }
+        ],
+        "score": {
+          "median": 71,
+          "min": 66,
+          "max": 71,
+          "n": 5,
+          "values": [
+            66,
+            70,
+            71,
+            71,
+            71
+          ]
+        },
+        "fcp_s": {
+          "median": 1.98,
+          "min": 1.87,
+          "max": 2.07,
+          "n": 5,
+          "values": [
+            1.87,
+            1.91,
+            1.98,
+            2.0,
+            2.07
+          ]
+        },
+        "lcp_s": {
+          "median": 2.52,
+          "min": 2.49,
+          "max": 3.26,
+          "n": 5,
+          "values": [
+            2.49,
+            2.52,
+            2.52,
+            2.63,
+            3.26
+          ]
+        },
+        "cls": {
+          "median": 0.01,
+          "min": 0.007,
+          "max": 0.01,
+          "n": 5,
+          "values": [
+            0.007,
+            0.009,
+            0.01,
+            0.01,
+            0.01
+          ]
+        },
+        "tbt_ms": {
+          "median": 6,
+          "min": 2,
+          "max": 11,
+          "n": 5,
+          "values": [
+            2,
+            6,
+            6,
+            8,
+            11
+          ]
+        },
+        "si_s": {
+          "median": 4.22,
+          "min": 4.02,
+          "max": 4.31,
+          "n": 5,
+          "values": [
+            4.02,
+            4.15,
+            4.22,
+            4.26,
+            4.31
+          ]
+        },
+        "ttfb_ms": {
+          "median": 773,
+          "min": 761,
+          "max": 801,
+          "n": 5,
+          "values": [
+            761,
+            771,
+            773,
+            783,
+            801
+          ]
+        },
+        "mb": {
+          "median": 5.46,
+          "min": 5.43,
+          "max": 5.47,
+          "n": 5,
+          "values": [
+            5.43,
+            5.43,
+            5.46,
+            5.47,
+            5.47
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 71,
+            "min": 66,
+            "max": 71,
+            "n": 5,
+            "values": [
+              66,
+              70,
+              71,
+              71,
+              71
+            ]
+          },
+          "accessibility": {
+            "median": 84,
+            "min": 84,
+            "max": 84,
+            "n": 5,
+            "values": [
+              84,
+              84,
+              84,
+              84,
+              84
+            ]
+          },
+          "best_practices": {
+            "median": 59,
+            "min": 59,
+            "max": 59,
+            "n": 5,
+            "values": [
+              59,
+              59,
+              59,
+              59,
+              59
+            ]
+          },
+          "seo": {
+            "median": 92,
+            "min": 92,
+            "max": 92,
+            "n": 5,
+            "values": [
+              92,
+              92,
+              92,
+              92,
+              92
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "redirects",
+              "title": "Avoid multiple page redirects",
+              "summary": "Est savings of 1,300 ms",
+              "score": 0,
+              "impact_ms": 1299,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Visitors landing on the initial URL are bounced to another address before downloading begins, adding a full wasted network round-trip on mobile data.",
+              "howto": "Point DNS, Cloudflare rules, and canonical WordPress Home/Site URL settings directly to the final destination domain without multi-hop www redirects.",
+              "examples": [
+                "www.6elementshairspa.com/ (~1,299 ms)",
+                "6elementshairspa.com/"
+              ]
+            },
+            {
+              "id": "server-response-time",
+              "title": "Reduce initial server response time",
+              "summary": "Root document took 770 ms",
+              "score": 0,
+              "impact_ms": 673,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "The web server takes too long to send the first HTML byte, usually because public homepage HTML is rebuilt dynamically by WordPress on every cold visit.",
+              "howto": "Enable Cloudflare HTML page caching or full-page caching for logged-out visitors while bypassing wp-admin, login cookies, and booking/contact form submissions.",
+              "examples": [
+                "6elementshairspa.com/"
+              ]
+            },
+            {
+              "id": "render-blocking-resources",
+              "title": "Eliminate render-blocking resources",
+              "summary": "Est savings of 100 ms",
+              "score": 0,
+              "impact_ms": 98,
+              "impact_kb": 0,
+              "items_count": 9,
+              "why": "Browsers must finish downloading these stylesheets and scripts before drawing the top of the page, leaving visitors looking at a blank screen.",
+              "howto": "Defer non-critical JavaScript (such as sliders, Maps, and lightbox popups), inline tiny above-the-fold CSS, and trim Google Fonts weights loaded in <head>.",
+              "examples": [
+                "6elementshairspa.com/.../f...orm-material.full.min.css (~175 ms)",
+                "6elementshairspa.com/.../f...-material.select2.min.css (~135 ms)",
+                "6elementshairspa.com/.../forminator-icons.min.css (~135 ms)",
+                "6elementshairspa.com/.../d...e7b44c9542a975f11d999.css (~175 ms)",
+                "6elementshairspa.com/.../f...orm-material.base.min.css (~215 ms)"
+              ]
+            },
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 668 KiB",
+              "score": 0,
+              "impact_ms": 80,
+              "impact_kb": 668,
+              "items_count": 11,
+              "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
+              "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
+              "examples": [
+                "static.hotjar.com/.../1300354-f42f6f2b.js (~115 KiB)",
+                "6elementshairspa.com/6eAna...erWNGAlotOd4QQGNWE6H2ACXD (~77 KiB)",
+                "6elementshairspa.com/6eAnalytics (~75 KiB)",
+                "6elementshairspa.com/6eAna...IYXEE2PYwaCToOEaapU5jZJcM (~70 KiB)",
+                "analytics.tiktok.com/.../main.MTUyMzg1YjAxMA.js (~60 KiB)"
+              ]
+            },
+            {
+              "id": "modern-image-formats",
+              "title": "Serve images in next-gen formats",
+              "summary": "Est savings of 761 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 761,
+              "items_count": 4,
+              "why": "Older PNG and JPG banner files are much heavier to transfer on mobile networks than WebP or AVIF equivalents.",
+              "howto": "Convert homepage hero banners, background photos, and thumbnails to compressed WebP/AVIF while keeping originals backed up.",
+              "examples": [
+                "6elementshairspa.com/.../Wood.png (~252 KiB)",
+                "6elementshairspa.com/.../Metal.png (~218 KiB)",
+                "6elementshairspa.com/.../Fire.png (~164 KiB)",
+                "6elementshairspa.com/.../Wind.png (~127 KiB)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 392 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 392,
+              "items_count": 11,
+              "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
+              "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
+              "examples": [
+                "b4476002.assetcdn.net/.../...ment-2-6-E-Hair-Spa-.webp (~68 KiB)",
+                "b4476002.assetcdn.net/.../...atment-6-E-Hair-Spa-.webp (~57 KiB)",
+                "b4476002.assetcdn.net/.../...ment-3-6-E-Hair-Spa-.webp (~54 KiB)",
+                "b4476002.assetcdn.net/.../...atment-6-E-Hair-Spa-.webp (~51 KiB)",
+                "b4476002.assetcdn.net/.../...ment-2-6-E-Hair-Spa-.webp (~37 KiB)"
+              ]
+            },
+            {
+              "id": "uses-responsive-images",
+              "title": "Properly size images",
+              "summary": "Est savings of 68 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 68,
+              "items_count": 4,
+              "why": "Desktop-sized images are being sent to small mobile screens and shrunk down in CSS, wasting bandwidth and decoding time.",
+              "howto": "Serve properly scaled responsive image sizes (`srcset` matching display width) rather than full-resolution originals inside thumbnails and banners.",
+              "examples": [
+                "b4476002.assetcdn.net/.../...ment-2-6-E-Hair-Spa-.webp (~20 KiB)",
+                "b4476002.assetcdn.net/.../...atment-6-E-Hair-Spa-.webp (~17 KiB)",
+                "b4476002.assetcdn.net/.../...ment-3-6-E-Hair-Spa-.webp (~16 KiB)",
+                "b4476002.assetcdn.net/.../...atment-6-E-Hair-Spa-.webp (~15 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 46 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 46,
+              "items_count": 15,
+              "why": "Polyfills written for very old browsers add extra JavaScript overhead for modern phones and laptops.",
+              "howto": "Update older plugins/themes and avoid shipping unnecessary legacy polyfill bundles where supported.",
+              "examples": [
+                "6elementshairspa.com/.../ie-compat.min.js (~13 KiB)",
+                "connect.facebook.net/en_US/fbevents.js (~10 KiB)",
+                "static.cloudflareinsights....7e07294d87301792088814092 (~10 KiB)",
+                "analytics.tiktok.com/.../main.MTUyMzg1YjAxMA.js (~9 KiB)",
+                "static.hotjar.com/c/hotjar-6474910.js"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "meta-viewport",
+              "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Locking pinch-to-zoom (`user-scalable=no` or `maximum-scale=1`) prevents mobile users with low vision from enlarging small text.",
+              "howto": "Update the theme viewport `<meta name=\"viewport\">` tag to remove `user-scalable=no` and allow zooming up to `maximum-scale=5`.",
+              "examples": [
+                "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0..."
+              ]
+            },
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 12,
+              "why": "Low contrast between text and background colors makes headings and buttons hard to read outdoors or for low-vision visitors.",
+              "howto": "Darken text or add subtle dark overlays behind white text over hero photos until contrast reaches at least 4.5:1 (3:1 for large headings).",
+              "examples": [
+                "<h1 class=\"header-text\">",
+                "<p>",
+                "<span class=\"select2-selection__placeholder\">",
+                "<span data-time=\"10 months ago\" class=\"wpsr-review-date\">",
+                "<span data-time=\"11 months ago\" class=\"wpsr-review-date\">"
+              ]
+            },
+            {
+              "id": "link-in-text-block",
+              "title": "Links rely on color to be distinguishable.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Links inside paragraphs rely only on subtle color difference without underlines, making them invisible to color-blind visitors.",
+              "howto": "Keep underlines visible (`text-decoration: underline`) on inline text links (such as Terms & Privacy Policy links) or ensure >= 3:1 contrast with surrounding text.",
+              "examples": [
+                "<a rel=\"noopener\" target=\"_blank\" href=\"/terms-and-conditions/\">",
+                "<a rel=\"noopener\" target=\"_blank\" href=\"/privacy-policy/\">"
+              ]
+            },
+            {
+              "id": "link-name",
+              "title": "Links do not have a discernible name",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Icon-only links or carousel arrows with no text label appear blank to screen readers.",
+              "howto": "Add clear `aria-label` attributes or hidden descriptive text inside icon links, social buttons, and slider arrows.",
+              "examples": [
+                "<a href=\"https://6elementshairspa.com/\">"
+              ]
+            },
+            {
+              "id": "heading-order",
+              "title": "Heading elements are not in a sequentially-descending order",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 5,
+              "why": "Skipping heading levels (such as jumping from H2 straight to H5) confuses screen-reader navigation and blurs page structure.",
+              "howto": "Keep headings sequential (`H1 -> H2 -> H3`) inside Elementor/WPBakery widgets by changing typography style separately from the HTML heading tag.",
+              "examples": [
+                "<h5 class=\"title\">",
+                "<h4 class=\"et_pb_module_header\">",
+                "<h4>",
+                "<h4 class=\"et_pb_toggle_title\">"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "deprecations",
+              "title": "Uses deprecated APIs",
+              "summary": "2 warnings found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Loaded scripts call browser APIs scheduled for removal, which risks future browser compatibility bugs.",
+              "howto": "Update older plugins/themes and identify whether warnings come from Cloudflare challenge/bot scripts or bundled theme JS.",
+              "examples": [
+                "FencedFrame (6elementshairspa.com/.../main.js)",
+                "StorageType.persistent is deprecated (6elementshairspa.com/.../main.js)"
+              ]
+            },
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "3 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "why": "External ad and analytics pixels rely on third-party cookies that modern browsers are phasing out or blocking.",
+              "howto": "Audit marketing tags (Google Ads, TikTok, Facebook, chat widgets) and migrate essential tracking to first-party or consented loading.",
+              "examples": [
+                "analytics.tiktok.com/.../events.js",
+                "googleads.g.doubleclick.net/.../17303740452",
+                "www.facebook.com/tr"
+              ]
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Chrome DevTools flagged browser compatibility, cookie, or resource policy warnings during page load.",
+              "howto": "Review the flagged ad/cookie/CORS sources listed below and align cookie attributes (`SameSite=None; Secure`) or remove unused trackers.",
+              "examples": [
+                "Cookie: analytics.tiktok.com/.../events.js, googleads.g.doubleclick.net/.../17303740452"
+              ]
+            },
+            {
+              "id": "valid-source-maps",
+              "title": "Missing source maps for large first-party JavaScript",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "why": "Large first-party JavaScript bundles lack `.map` files, making production errors harder for maintainers to debug.",
+              "howto": "Optional code hygiene fix: configure build tools or caching plugins not to expose broken sourceMap comments without maps.",
+              "examples": []
+            }
+          ],
+          "seo": [
+            {
+              "id": "robots-txt",
+              "title": "robots.txt is not valid",
+              "summary": "1 error found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Unrecognized or invalid syntax inside `robots.txt` can confuse search-engine crawlers reading indexing rules.",
+              "howto": "Inspect line 31+ of `robots.txt` (often a Cloudflare managed `Content-Signal` directive or custom rule); remove or adjust non-standard lines in Cloudflare / Yoast / Rank Math.",
+              "examples": [
+                "Line 31: Unknown directive (`Content-Signal: search=yes,ai-train=no,use=reference`)"
+              ]
+            }
+          ]
+        },
+        "finding_counts": {
+          "performance": 14,
+          "accessibility": 5,
+          "best_practices": 4,
+          "seo": 1
+        }
+      }
+    }
+  ]
+}

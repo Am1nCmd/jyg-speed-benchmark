@@ -1,8 +1,9 @@
 {
-  "run_id": "46789512187",
-  "run_url": "https://github.com/Am1nCmd/jyg-speed-benchmark/actions/runs/46789512187",
+  "run_id": "46796131747",
+  "run_url": "https://github.com/Am1nCmd/jyg-speed-benchmark/actions/runs/46796131747",
+  "release_url": "https://github.com/Am1nCmd/jyg-speed-benchmark/releases/tag/run-46796131747",
   "pages_url": "https://am1ncmd.github.io/jyg-speed-benchmark/",
-  "measured_at_utc": "2026-12-02 01:58 UTC",
+  "measured_at_utc": "2026-12-02 02:46 UTC",
   "period_label": "December 2026",
   "trigger": "workflow_dispatch",
   "lighthouse_version": "12.8.2",
@@ -15,23 +16,24 @@
       "domain": "jeanyipgroup.com",
       "lighthouse_version": "12.8.2",
       "fetch_range": [
-        "2026-12-02T01:43:59.671Z",
-        "2026-12-02T01:49:25.809Z"
+        "2026-12-02T02:35:12.380Z",
+        "2026-12-02T02:40:47.690Z"
       ],
       "mobile": {
         "ok_runs": 5,
         "fail_runs": 0,
+        "report_html": "reports/46796131747/jeanyipgroup-mobile.html",
         "runs": [
           {
             "run": "mobile-run-1",
-            "score": 30,
-            "fcp_s": 5.62,
-            "lcp_s": 6.02,
+            "score": 25,
+            "fcp_s": 8.94,
+            "lcp_s": 9.96,
             "cls": 0,
-            "tbt_ms": 2373,
-            "si_s": 14.47,
-            "ttfb_ms": 2114,
-            "mb": 4.9,
+            "tbt_ms": 4273,
+            "si_s": 15.06,
+            "ttfb_ms": 1892,
+            "mb": 5.02,
             "acc": 85,
             "bp": 57,
             "seo": 92
@@ -39,55 +41,55 @@
           {
             "run": "mobile-run-2",
             "score": 28,
-            "fcp_s": 6.13,
-            "lcp_s": 7.68,
+            "fcp_s": 6.18,
+            "lcp_s": 7.08,
             "cls": 0,
-            "tbt_ms": 2198,
-            "si_s": 13.13,
-            "ttfb_ms": 2125,
-            "mb": 5.03,
+            "tbt_ms": 2322,
+            "si_s": 11.92,
+            "ttfb_ms": 1830,
+            "mb": 4.91,
             "acc": 85,
             "bp": 57,
             "seo": 92
           },
           {
             "run": "mobile-run-3",
-            "score": 28,
-            "fcp_s": 6.13,
-            "lcp_s": 7.71,
+            "score": 29,
+            "fcp_s": 6.43,
+            "lcp_s": 7.79,
             "cls": 0,
-            "tbt_ms": 2172,
-            "si_s": 11.63,
-            "ttfb_ms": 1492,
-            "mb": 5.02,
+            "tbt_ms": 1990,
+            "si_s": 13.06,
+            "ttfb_ms": 1870,
+            "mb": 4.77,
             "acc": 85,
             "bp": 57,
             "seo": 92
           },
           {
             "run": "mobile-run-4",
-            "score": 29,
-            "fcp_s": 5.79,
-            "lcp_s": 6.75,
+            "score": 28,
+            "fcp_s": 7.05,
+            "lcp_s": 7.74,
             "cls": 0,
-            "tbt_ms": 2398,
-            "si_s": 14.29,
-            "ttfb_ms": 2600,
-            "mb": 4.89,
+            "tbt_ms": 2322,
+            "si_s": 12.6,
+            "ttfb_ms": 2029,
+            "mb": 4.97,
             "acc": 85,
-            "bp": 57,
+            "bp": 54,
             "seo": 92
           },
           {
             "run": "mobile-run-5",
             "score": 28,
-            "fcp_s": 6.08,
-            "lcp_s": 7.63,
+            "fcp_s": 5.88,
+            "lcp_s": 7.28,
             "cls": 0,
-            "tbt_ms": 2451,
-            "si_s": 13.18,
-            "ttfb_ms": 2191,
-            "mb": 4.91,
+            "tbt_ms": 2698,
+            "si_s": 12.21,
+            "ttfb_ms": 1866,
+            "mb": 5.03,
             "acc": 85,
             "bp": 57,
             "seo": 92
@@ -95,41 +97,41 @@
         ],
         "score": {
           "median": 28,
-          "min": 28,
-          "max": 30,
+          "min": 25,
+          "max": 29,
           "n": 5,
           "values": [
+            25,
             28,
             28,
             28,
-            29,
-            30
+            29
           ]
         },
         "fcp_s": {
-          "median": 6.08,
-          "min": 5.62,
-          "max": 6.13,
+          "median": 6.43,
+          "min": 5.88,
+          "max": 8.94,
           "n": 5,
           "values": [
-            5.62,
-            5.79,
-            6.08,
-            6.13,
-            6.13
+            5.88,
+            6.18,
+            6.43,
+            7.05,
+            8.94
           ]
         },
         "lcp_s": {
-          "median": 7.63,
-          "min": 6.02,
-          "max": 7.71,
+          "median": 7.74,
+          "min": 7.08,
+          "max": 9.96,
           "n": 5,
           "values": [
-            6.02,
-            6.75,
-            7.63,
-            7.68,
-            7.71
+            7.08,
+            7.28,
+            7.74,
+            7.79,
+            9.96
           ]
         },
         "cls": {
@@ -146,53 +148,53 @@
           ]
         },
         "tbt_ms": {
-          "median": 2373,
-          "min": 2172,
-          "max": 2451,
+          "median": 2322,
+          "min": 1990,
+          "max": 4273,
           "n": 5,
           "values": [
-            2172,
-            2198,
-            2373,
-            2398,
-            2451
+            1990,
+            2322,
+            2322,
+            2698,
+            4273
           ]
         },
         "si_s": {
-          "median": 13.18,
-          "min": 11.63,
-          "max": 14.47,
+          "median": 12.6,
+          "min": 11.92,
+          "max": 15.06,
           "n": 5,
           "values": [
-            11.63,
-            13.13,
-            13.18,
-            14.29,
-            14.47
+            11.92,
+            12.21,
+            12.6,
+            13.06,
+            15.06
           ]
         },
         "ttfb_ms": {
-          "median": 2125,
-          "min": 1492,
-          "max": 2600,
+          "median": 1870,
+          "min": 1830,
+          "max": 2029,
           "n": 5,
           "values": [
-            1492,
-            2114,
-            2125,
-            2191,
-            2600
+            1830,
+            1866,
+            1870,
+            1892,
+            2029
           ]
         },
         "mb": {
-          "median": 4.91,
-          "min": 4.89,
+          "median": 4.97,
+          "min": 4.77,
           "max": 5.03,
           "n": 5,
           "values": [
-            4.89,
-            4.9,
+            4.77,
             4.91,
+            4.97,
             5.02,
             5.03
           ]
@@ -200,15 +202,15 @@
         "categories": {
           "performance": {
             "median": 28,
-            "min": 28,
-            "max": 30,
+            "min": 25,
+            "max": 29,
             "n": 5,
             "values": [
+              25,
               28,
               28,
               28,
-              29,
-              30
+              29
             ]
           },
           "accessibility": {
@@ -226,11 +228,11 @@
           },
           "best_practices": {
             "median": 57,
-            "min": 57,
+            "min": 54,
             "max": 57,
             "n": 5,
             "values": [
-              57,
+              54,
               57,
               57,
               57,
@@ -256,27 +258,27 @@
             {
               "id": "render-blocking-resources",
               "title": "Eliminate render-blocking resources",
-              "summary": "Est savings of 3,910 ms",
+              "summary": "Est savings of 5,140 ms",
               "score": 0,
-              "impact_ms": 3911,
+              "impact_ms": 5140,
               "impact_kb": 0,
               "items_count": 46,
               "why": "Browsers must finish downloading these stylesheets and scripts before drawing the top of the page, leaving visitors looking at a blank screen.",
               "howto": "Defer non-critical JavaScript (such as sliders, Maps, and lightbox popups), inline tiny above-the-fold CSS, and trim Google Fonts weights loaded in <head>.",
               "examples": [
-                "jeanyipgroup.com/.../dynamic-mobmenu.css (~177 ms)",
-                "fonts.googleapis.com/css (~991 ms)",
-                "fonts.googleapis.com/css (~167 ms)",
-                "maps.googleapis.com/.../js (~4,422 ms)",
-                "jeanyipgroup.com/.../rs6.min.js (~1,991 ms)"
+                "jeanyipgroup.com/.../dynamic-mobmenu.css (~502 ms)",
+                "maps.googleapis.com/.../js (~3,386 ms)",
+                "fonts.googleapis.com/css (~925 ms)",
+                "cdn.jsdelivr.net/.../flatpickr.min.css (~959 ms)",
+                "jeanyipgroup.com/.../rs6.min.js (~2,941 ms)"
               ]
             },
             {
               "id": "server-response-time",
               "title": "Reduce initial server response time",
-              "summary": "Root document took 2,190 ms",
+              "summary": "Root document took 2,030 ms",
               "score": 0,
-              "impact_ms": 2091,
+              "impact_ms": 1929,
               "impact_kb": 0,
               "items_count": 1,
               "why": "The web server takes too long to send the first HTML byte, usually because public homepage HTML is rebuilt dynamically by WordPress on every cold visit.",
@@ -290,7 +292,7 @@
               "title": "Reduce unused JavaScript",
               "summary": "Est savings of 866 KiB",
               "score": 0,
-              "impact_ms": 1310,
+              "impact_ms": 1190,
               "impact_kb": 866,
               "items_count": 15,
               "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
@@ -308,7 +310,7 @@
               "title": "Reduce unused CSS",
               "summary": "Est savings of 129 KiB",
               "score": 0,
-              "impact_ms": 580,
+              "impact_ms": 660,
               "impact_kb": 129,
               "items_count": 6,
               "why": "Large theme and plugin stylesheets force phones to download and process styling rules for widgets that do not appear on the homepage.",
@@ -324,15 +326,15 @@
             {
               "id": "uses-rel-preconnect",
               "title": "Preconnect to required origins",
-              "summary": "Est savings of 300 ms",
+              "summary": "Est savings of 160 ms",
               "score": 0,
-              "impact_ms": 304,
+              "impact_ms": 159,
               "impact_kb": 0,
               "items_count": 1,
               "why": "Connecting to external hosts mid-load costs extra DNS and TLS round-trips before assets can start downloading.",
               "howto": "Keep third-party origins to a minimum and add `rel=\"preconnect\"` hints only for essential origins used immediately at load.",
               "examples": [
-                "maps.googleapis.com/ (~304 ms)"
+                "maps.googleapis.com/ (~159 ms)"
               ]
             },
             {
@@ -340,7 +342,7 @@
               "title": "Minify CSS",
               "summary": "Est savings of 13 KiB",
               "score": 0,
-              "impact_ms": 110,
+              "impact_ms": 100,
               "impact_kb": 13,
               "items_count": 2,
               "why": "Uncompressed CSS files contain comments and whitespace that bloat stylesheet downloads.",
@@ -348,24 +350,6 @@
               "examples": [
                 "jeanyipgroup.com/.../style.css (~10 KiB)",
                 "jeanyipgroup.com/.../plugin.css (~3 KiB)"
-              ]
-            },
-            {
-              "id": "unminified-javascript",
-              "title": "Minify JavaScript",
-              "summary": "Est savings of 22 KiB",
-              "score": 50,
-              "impact_ms": 10,
-              "impact_kb": 22,
-              "items_count": 6,
-              "why": "Unminified JS wastes mobile download bytes and slows script parsing.",
-              "howto": "Ensure theme/plugin scripts load minified builds (`.min.js`) or enable JS minification cleanly.",
-              "examples": [
-                "jeanyipgroup.com/.../total1.js (~7 KiB)",
-                "jeanyipgroup.com/.../scripts.js (~4 KiB)",
-                "jeanyipgroup.com/.../designesia.js (~3 KiB)",
-                "jeanyipgroup.com/.../maplace.js (~3 KiB)",
-                "jeanyipgroup.com/.../typed.js (~3 KiB)"
               ]
             },
             {
@@ -384,6 +368,24 @@
                 "jeanyipgroup.com/.../Jean-Yip-Beauty.jpg (~72 KiB)",
                 "jeanyipgroup.com/.../e-lght.jpg (~66 KiB)",
                 "jeanyipgroup.com/.../r6.jpg (~60 KiB)"
+              ]
+            },
+            {
+              "id": "modern-image-formats",
+              "title": "Serve images in next-gen formats",
+              "summary": "Est savings of 366 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 366,
+              "items_count": 11,
+              "why": "Older PNG and JPG banner files are much heavier to transfer on mobile networks than WebP or AVIF equivalents.",
+              "howto": "Convert homepage hero banners, background photos, and thumbnails to compressed WebP/AVIF while keeping originals backed up.",
+              "examples": [
+                "jeanyipgroup.com/.../homebaner-hairspa.jpg (~94 KiB)",
+                "jeanyipgroup.com/.../bg-3-testimo-1.jpg (~57 KiB)",
+                "jeanyipgroup.com/.../Jean-Yip-Beauty.jpg (~45 KiB)",
+                "jeanyipgroup.com/.../Classic-Pedicure.jpg (~37 KiB)",
+                "jeanyipgroup.com/.../e-lght.jpg (~32 KiB)"
               ]
             }
           ],
@@ -495,6 +497,20 @@
               ]
             },
             {
+              "id": "errors-in-console",
+              "title": "Browser errors were logged to the console",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Failed network requests (`HTTP 403/404`) or JavaScript runtime exceptions break tracking reliability and lower site quality.",
+              "howto": "Inspect the failing endpoints listed below (e.g. server-side analytics/GTM proxy endpoints returning HTTP 403) and fix routing or Cloudflare WAF exceptions.",
+              "examples": [
+                "Failed to load resource: the server responded with a status of 403 () (jeanyipgroup.com/.../c)"
+              ]
+            },
+            {
               "id": "inspector-issues",
               "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
               "summary": "",
@@ -542,201 +558,202 @@
         "finding_counts": {
           "performance": 22,
           "accessibility": 4,
-          "best_practices": 5,
+          "best_practices": 6,
           "seo": 1
         }
       },
       "desktop": {
         "ok_runs": 5,
         "fail_runs": 0,
+        "report_html": "reports/46796131747/jeanyipgroup-desktop.html",
         "runs": [
           {
             "run": "desktop-run-1",
-            "score": 73,
-            "fcp_s": 1.57,
-            "lcp_s": 1.82,
+            "score": 77,
+            "fcp_s": 1.45,
+            "lcp_s": 1.64,
             "cls": 0.003,
-            "tbt_ms": 184,
-            "si_s": 4.48,
-            "ttfb_ms": 2169,
-            "mb": 5.16,
-            "acc": 77,
-            "bp": 59,
-            "seo": 92
-          },
-          {
-            "run": "desktop-run-2",
-            "score": 74,
-            "fcp_s": 1.85,
-            "lcp_s": 2.07,
-            "cls": 0.003,
-            "tbt_ms": 59,
-            "si_s": 5.55,
-            "ttfb_ms": 2095,
+            "tbt_ms": 161,
+            "si_s": 4.15,
+            "ttfb_ms": 1887,
             "mb": 5.09,
             "acc": 77,
             "bp": 59,
             "seo": 92
           },
           {
-            "run": "desktop-run-3",
-            "score": 74,
-            "fcp_s": 1.45,
-            "lcp_s": 1.87,
+            "run": "desktop-run-2",
+            "score": 75,
+            "fcp_s": 1.62,
+            "lcp_s": 1.96,
             "cls": 0.003,
-            "tbt_ms": 176,
-            "si_s": 4.45,
-            "ttfb_ms": 2096,
+            "tbt_ms": 97,
+            "si_s": 5.39,
+            "ttfb_ms": 1934,
             "mb": 5.03,
+            "acc": 77,
+            "bp": 59,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-3",
+            "score": 73,
+            "fcp_s": 1.49,
+            "lcp_s": 1.77,
+            "cls": 0.003,
+            "tbt_ms": 192,
+            "si_s": 4.18,
+            "ttfb_ms": 2069,
+            "mb": 5.12,
             "acc": 77,
             "bp": 56,
             "seo": 92
           },
           {
             "run": "desktop-run-4",
-            "score": 55,
-            "fcp_s": 3.15,
-            "lcp_s": 9.87,
-            "cls": 0.003,
-            "tbt_ms": 92,
-            "si_s": 6.12,
-            "ttfb_ms": 1909,
-            "mb": 5.02,
+            "score": 74,
+            "fcp_s": 1.6,
+            "lcp_s": 1.98,
+            "cls": 0.004,
+            "tbt_ms": 143,
+            "si_s": 4.28,
+            "ttfb_ms": 1873,
+            "mb": 5.01,
             "acc": 77,
             "bp": 59,
             "seo": 92
           },
           {
             "run": "desktop-run-5",
-            "score": 57,
-            "fcp_s": 1.38,
-            "lcp_s": 6.07,
+            "score": 76,
+            "fcp_s": 1.31,
+            "lcp_s": 1.75,
             "cls": 0.003,
-            "tbt_ms": 194,
-            "si_s": 8.24,
-            "ttfb_ms": 8598,
-            "mb": 5.16,
+            "tbt_ms": 176,
+            "si_s": 4.32,
+            "ttfb_ms": 1778,
+            "mb": 5.56,
             "acc": 77,
             "bp": 59,
             "seo": 92
           }
         ],
         "score": {
-          "median": 73,
-          "min": 55,
-          "max": 74,
+          "median": 75,
+          "min": 73,
+          "max": 77,
           "n": 5,
           "values": [
-            55,
-            57,
             73,
             74,
-            74
+            75,
+            76,
+            77
           ]
         },
         "fcp_s": {
-          "median": 1.57,
-          "min": 1.38,
-          "max": 3.15,
+          "median": 1.49,
+          "min": 1.31,
+          "max": 1.62,
           "n": 5,
           "values": [
-            1.38,
+            1.31,
             1.45,
-            1.57,
-            1.85,
-            3.15
+            1.49,
+            1.6,
+            1.62
           ]
         },
         "lcp_s": {
-          "median": 2.07,
-          "min": 1.82,
-          "max": 9.87,
+          "median": 1.77,
+          "min": 1.64,
+          "max": 1.98,
           "n": 5,
           "values": [
-            1.82,
-            1.87,
-            2.07,
-            6.07,
-            9.87
+            1.64,
+            1.75,
+            1.77,
+            1.96,
+            1.98
           ]
         },
         "cls": {
           "median": 0.003,
           "min": 0.003,
-          "max": 0.003,
+          "max": 0.004,
           "n": 5,
           "values": [
             0.003,
             0.003,
             0.003,
             0.003,
-            0.003
+            0.004
           ]
         },
         "tbt_ms": {
-          "median": 176,
-          "min": 59,
-          "max": 194,
+          "median": 161,
+          "min": 97,
+          "max": 192,
           "n": 5,
           "values": [
-            59,
-            92,
+            97,
+            143,
+            161,
             176,
-            184,
-            194
+            192
           ]
         },
         "si_s": {
-          "median": 5.55,
-          "min": 4.45,
-          "max": 8.24,
+          "median": 4.28,
+          "min": 4.15,
+          "max": 5.39,
           "n": 5,
           "values": [
-            4.45,
-            4.48,
-            5.55,
-            6.12,
-            8.24
+            4.15,
+            4.18,
+            4.28,
+            4.32,
+            5.39
           ]
         },
         "ttfb_ms": {
-          "median": 2096,
-          "min": 1909,
-          "max": 8598,
+          "median": 1887,
+          "min": 1778,
+          "max": 2069,
           "n": 5,
           "values": [
-            1909,
-            2095,
-            2096,
-            2169,
-            8598
+            1778,
+            1873,
+            1887,
+            1934,
+            2069
           ]
         },
         "mb": {
           "median": 5.09,
-          "min": 5.02,
-          "max": 5.16,
+          "min": 5.01,
+          "max": 5.56,
           "n": 5,
           "values": [
-            5.02,
+            5.01,
             5.03,
             5.09,
-            5.16,
-            5.16
+            5.12,
+            5.56
           ]
         },
         "categories": {
           "performance": {
-            "median": 73,
-            "min": 55,
-            "max": 74,
+            "median": 75,
+            "min": 73,
+            "max": 77,
             "n": 5,
             "values": [
-              55,
-              57,
               73,
               74,
-              74
+              75,
+              76,
+              77
             ]
           },
           "accessibility": {
@@ -784,9 +801,9 @@
             {
               "id": "server-response-time",
               "title": "Reduce initial server response time",
-              "summary": "Root document took 2,170 ms",
+              "summary": "Root document took 1,930 ms",
               "score": 0,
-              "impact_ms": 2069,
+              "impact_ms": 1834,
               "impact_kb": 0,
               "items_count": 1,
               "why": "The web server takes too long to send the first HTML byte, usually because public homepage HTML is rebuilt dynamically by WordPress on every cold visit.",
@@ -798,37 +815,37 @@
             {
               "id": "render-blocking-resources",
               "title": "Eliminate render-blocking resources",
-              "summary": "Est savings of 870 ms",
+              "summary": "Est savings of 1,220 ms",
               "score": 0,
-              "impact_ms": 873,
+              "impact_ms": 1224,
               "impact_kb": 0,
-              "items_count": 46,
+              "items_count": 45,
               "why": "Browsers must finish downloading these stylesheets and scripts before drawing the top of the page, leaving visitors looking at a blank screen.",
               "howto": "Defer non-critical JavaScript (such as sliders, Maps, and lightbox popups), inline tiny above-the-fold CSS, and trim Google Fonts weights loaded in <head>.",
               "examples": [
-                "jeanyipgroup.com/.../dynamic-mobmenu.css (~80 ms)",
-                "maps.googleapis.com/.../js (~904 ms)",
-                "jeanyipgroup.com/.../rs6.min.js (~382 ms)",
-                "fonts.googleapis.com/css (~276 ms)",
-                "jeanyipgroup.com/.../rbtools.min.js (~231 ms)"
+                "jeanyipgroup.com/.../dynamic-mobmenu.css (~180 ms)",
+                "maps.googleapis.com/.../js (~549 ms)",
+                "fonts.googleapis.com/css (~266 ms)",
+                "jeanyipgroup.com/.../rs6.min.js (~459 ms)",
+                "jeanyipgroup.com/.../rbtools.min.js (~403 ms)"
               ]
             },
             {
               "id": "unused-javascript",
               "title": "Reduce unused JavaScript",
-              "summary": "Est savings of 866 KiB",
+              "summary": "Est savings of 883 KiB",
               "score": 0,
-              "impact_ms": 180,
-              "impact_kb": 866,
+              "impact_ms": 220,
+              "impact_kb": 883,
               "items_count": 15,
               "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
               "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
               "examples": [
-                "static.hotjar.com/.../1300354-f42f6f2b.js (~116 KiB)",
+                "static.hotjar.com/.../1300354-f42f6f2b.js (~128 KiB)",
                 "jeanyipgroup.com/.../rs6.min.js (~104 KiB)",
-                "jeanyipgroup.com/jygAnalyt...gUDFtYq-EQAHIG_5JcCCl-VTM (~83 KiB)",
-                "jeanyipgroup.com/jygAnalytics (~73 KiB)",
-                "jeanyipgroup.com/jygAnalyt...g1YKmDE1jKVaofZW2woQO6VMw (~70 KiB)"
+                "jeanyipgroup.com/jygAnalyt...zn0P0oH0pnKWgUDFtYq7cQVTM (~83 KiB)",
+                "jeanyipgroup.com/jygAnalytics (~72 KiB)",
+                "jeanyipgroup.com/jygAnalyt...Wq_mYymPeqGWg1YKmDEgDLVMw (~71 KiB)"
               ]
             },
             {
@@ -836,7 +853,7 @@
               "title": "Reduce unused CSS",
               "summary": "Est savings of 128 KiB",
               "score": 0,
-              "impact_ms": 150,
+              "impact_ms": 80,
               "impact_kb": 128,
               "items_count": 6,
               "why": "Large theme and plugin stylesheets force phones to download and process styling rules for widgets that do not appear on the homepage.",
@@ -850,27 +867,13 @@
               ]
             },
             {
-              "id": "uses-rel-preconnect",
-              "title": "Preconnect to required origins",
-              "summary": "Est savings of 80 ms",
-              "score": 0,
-              "impact_ms": 84,
-              "impact_kb": 0,
-              "items_count": 1,
-              "why": "Connecting to external hosts mid-load costs extra DNS and TLS round-trips before assets can start downloading.",
-              "howto": "Keep third-party origins to a minimum and add `rel=\"preconnect\"` hints only for essential origins used immediately at load.",
-              "examples": [
-                "maps.googleapis.com/ (~84 ms)"
-              ]
-            },
-            {
               "id": "offscreen-images",
               "title": "Defer offscreen images",
-              "summary": "Est savings of 644 KiB",
+              "summary": "Est savings of 565 KiB",
               "score": 50,
               "impact_ms": 0,
-              "impact_kb": 644,
-              "items_count": 19,
+              "impact_kb": 565,
+              "items_count": 13,
               "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
               "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
               "examples": [
@@ -915,6 +918,24 @@
                 "jeanyipgroup.com/.../Jean-Yip-Beauty.jpg (~45 KiB)",
                 "jeanyipgroup.com/.../Classic-Pedicure.jpg (~37 KiB)",
                 "jeanyipgroup.com/.../e-lght.jpg (~32 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 46 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 46,
+              "items_count": 13,
+              "why": "Polyfills written for very old browsers add extra JavaScript overhead for modern phones and laptops.",
+              "howto": "Update older plugins/themes and avoid shipping unnecessary legacy polyfill bundles where supported.",
+              "examples": [
+                "connect.facebook.net/en_US/fbevents.js (~10 KiB)",
+                "static.cloudflareinsights....7e07294d87301792088814092 (~10 KiB)",
+                "analytics.tiktok.com/.../main.MTUyMzg1YjAxMQ.js (~9 KiB)",
+                "jeanyipgroup.com/.../total1.js (~8 KiB)",
+                "cdn.jsdelivr.net/npm/flatpickr (~7 KiB)"
               ]
             }
           ],
@@ -1006,8 +1027,8 @@
                 "bzrcdn.openai.com/sdk/oaiq.min.js",
                 "analytics.tiktok.com/.../events.js",
                 "googleads.g.doubleclick.net/.../17086083265",
-                "bat.bing.com/action/0",
-                "www.facebook.com/tr"
+                "www.facebook.com/tr",
+                "bat.bing.com/action/0"
               ]
             },
             {
@@ -1056,7 +1077,7 @@
           ]
         },
         "finding_counts": {
-          "performance": 22,
+          "performance": 21,
           "accessibility": 4,
           "best_practices": 4,
           "seo": 1
@@ -1069,50 +1090,51 @@
       "domain": "cherylw.com.sg",
       "lighthouse_version": "12.8.2",
       "fetch_range": [
-        "2026-12-02T01:43:58.891Z",
-        "2026-12-02T01:46:48.541Z"
+        "2026-12-02T02:35:16.841Z",
+        "2026-12-02T02:38:10.409Z"
       ],
       "mobile": {
         "ok_runs": 5,
         "fail_runs": 0,
+        "report_html": "reports/46796131747/cherylw-mobile.html",
         "runs": [
           {
             "run": "mobile-run-1",
-            "score": 46,
-            "fcp_s": 2.44,
-            "lcp_s": 12.23,
-            "cls": 0.027,
-            "tbt_ms": 1422,
-            "si_s": 2.79,
-            "ttfb_ms": 41,
-            "mb": 1.51,
+            "score": 42,
+            "fcp_s": 2.56,
+            "lcp_s": 10.43,
+            "cls": 0,
+            "tbt_ms": 2173,
+            "si_s": 3.36,
+            "ttfb_ms": 51,
+            "mb": 1.5,
             "acc": 92,
             "bp": 61,
             "seo": 100
           },
           {
             "run": "mobile-run-2",
-            "score": 62,
-            "fcp_s": 1.27,
-            "lcp_s": 8.68,
-            "cls": 0.001,
-            "tbt_ms": 496,
-            "si_s": 1.43,
-            "ttfb_ms": 43,
-            "mb": 1.12,
+            "score": 50,
+            "fcp_s": 2.35,
+            "lcp_s": 10.15,
+            "cls": 0.002,
+            "tbt_ms": 1044,
+            "si_s": 2.35,
+            "ttfb_ms": 40,
+            "mb": 1.52,
             "acc": 92,
             "bp": 57,
             "seo": 100
           },
           {
             "run": "mobile-run-3",
-            "score": 55,
-            "fcp_s": 1.49,
-            "lcp_s": 12.6,
-            "cls": 0.028,
-            "tbt_ms": 854,
-            "si_s": 1.71,
-            "ttfb_ms": 94,
+            "score": 51,
+            "fcp_s": 1.29,
+            "lcp_s": 12.26,
+            "cls": 0.002,
+            "tbt_ms": 1204,
+            "si_s": 1.53,
+            "ttfb_ms": 48,
             "mb": 1.51,
             "acc": 92,
             "bp": 57,
@@ -1120,149 +1142,149 @@
           },
           {
             "run": "mobile-run-4",
-            "score": 54,
-            "fcp_s": 1.3,
-            "lcp_s": 11.08,
-            "cls": 0.028,
-            "tbt_ms": 908,
-            "si_s": 1.44,
-            "ttfb_ms": 57,
-            "mb": 1.52,
+            "score": 51,
+            "fcp_s": 2.06,
+            "lcp_s": 10.06,
+            "cls": 0.002,
+            "tbt_ms": 1052,
+            "si_s": 2.06,
+            "ttfb_ms": 41,
+            "mb": 1.51,
             "acc": 92,
             "bp": 57,
             "seo": 100
           },
           {
             "run": "mobile-run-5",
-            "score": 53,
-            "fcp_s": 2.08,
-            "lcp_s": 9.94,
-            "cls": 0.001,
-            "tbt_ms": 838,
-            "si_s": 2.08,
-            "ttfb_ms": 42,
-            "mb": 1.52,
+            "score": 50,
+            "fcp_s": 1.27,
+            "lcp_s": 9.78,
+            "cls": 0.002,
+            "tbt_ms": 1298,
+            "si_s": 1.54,
+            "ttfb_ms": 36,
+            "mb": 1.55,
             "acc": 92,
             "bp": 57,
             "seo": 100
           }
         ],
         "score": {
-          "median": 54,
-          "min": 46,
-          "max": 62,
+          "median": 50,
+          "min": 42,
+          "max": 51,
           "n": 5,
           "values": [
-            46,
-            53,
-            54,
-            55,
-            62
+            42,
+            50,
+            50,
+            51,
+            51
           ]
         },
         "fcp_s": {
-          "median": 1.49,
+          "median": 2.06,
           "min": 1.27,
-          "max": 2.44,
+          "max": 2.56,
           "n": 5,
           "values": [
             1.27,
-            1.3,
-            1.49,
-            2.08,
-            2.44
+            1.29,
+            2.06,
+            2.35,
+            2.56
           ]
         },
         "lcp_s": {
-          "median": 11.08,
-          "min": 8.68,
-          "max": 12.6,
+          "median": 10.15,
+          "min": 9.78,
+          "max": 12.26,
           "n": 5,
           "values": [
-            8.68,
-            9.94,
-            11.08,
-            12.23,
-            12.6
+            9.78,
+            10.06,
+            10.15,
+            10.43,
+            12.26
           ]
         },
         "cls": {
-          "median": 0.027,
-          "min": 0.001,
-          "max": 0.028,
+          "median": 0.002,
+          "min": 0.0,
+          "max": 0.002,
           "n": 5,
           "values": [
-            0.001,
-            0.001,
-            0.027,
-            0.028,
-            0.028
+            0.0,
+            0.002,
+            0.002,
+            0.002,
+            0.002
           ]
         },
         "tbt_ms": {
-          "median": 854,
-          "min": 496,
-          "max": 1422,
+          "median": 1204,
+          "min": 1044,
+          "max": 2173,
           "n": 5,
           "values": [
-            496,
-            838,
-            854,
-            908,
-            1422
+            1044,
+            1052,
+            1204,
+            1298,
+            2173
           ]
         },
         "si_s": {
-          "median": 1.71,
-          "min": 1.43,
-          "max": 2.79,
+          "median": 2.06,
+          "min": 1.53,
+          "max": 3.36,
           "n": 5,
           "values": [
-            1.43,
-            1.44,
-            1.71,
-            2.08,
-            2.79
+            1.53,
+            1.54,
+            2.06,
+            2.35,
+            3.36
           ]
         },
         "ttfb_ms": {
-          "median": 43,
-          "min": 41,
-          "max": 94,
+          "median": 41,
+          "min": 36,
+          "max": 51,
           "n": 5,
           "values": [
+            36,
+            40,
             41,
-            42,
-            43,
-            57,
-            94
+            48,
+            51
           ]
         },
         "mb": {
           "median": 1.51,
-          "min": 1.12,
-          "max": 1.52,
+          "min": 1.5,
+          "max": 1.55,
           "n": 5,
           "values": [
-            1.12,
+            1.5,
             1.51,
             1.51,
             1.52,
-            1.52
+            1.55
           ]
         },
         "categories": {
           "performance": {
-            "median": 54,
-            "min": 46,
-            "max": 62,
+            "median": 50,
+            "min": 42,
+            "max": 51,
             "n": 5,
             "values": [
-              46,
-              53,
-              54,
-              55,
-              62
+              42,
+              50,
+              50,
+              51,
+              51
             ]
           },
           "accessibility": {
@@ -1310,10 +1332,10 @@
             {
               "id": "unused-javascript",
               "title": "Reduce unused JavaScript",
-              "summary": "Est savings of 463 KiB",
+              "summary": "Est savings of 462 KiB",
               "score": 0,
-              "impact_ms": 1960,
-              "impact_kb": 463,
+              "impact_ms": 1550,
+              "impact_kb": 462,
               "items_count": 6,
               "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
               "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
@@ -1321,7 +1343,7 @@
                 "static.hotjar.com/.../1300354-f42f6f2b.js (~129 KiB)",
                 "cherylw.com.sg/cwAnalytics (~92 KiB)",
                 "cherylw.com.sg/cwAnalytics...gCLDonIn0a9_rA69Ii_sZVL2Z (~85 KiB)",
-                "cherylw.com.sg/cwAnalytics...G2wpLvb43hSvYQifxGB9gLvZk (~70 KiB)",
+                "cherylw.com.sg/cwAnalytics...G2wpLvb43hSvYQifxGB9gLvZk (~69 KiB)",
                 "connect.facebook.net/.../1675211483161528 (~52 KiB)"
               ]
             },
@@ -1330,17 +1352,17 @@
               "title": "Preconnect to required origins",
               "summary": "Est savings of 320 ms",
               "score": 0,
-              "impact_ms": 317,
+              "impact_ms": 318,
               "impact_kb": 0,
-              "items_count": 9,
+              "items_count": 8,
               "why": "Connecting to external hosts mid-load costs extra DNS and TLS round-trips before assets can start downloading.",
               "howto": "Keep third-party origins to a minimum and add `rel=\"preconnect\"` hints only for essential origins used immediately at load.",
               "examples": [
-                "googleads.g.doubleclick.net/ (~317 ms)",
-                "stats.g.doubleclick.net/ (~305 ms)",
-                "www.google-analytics.com/ (~305 ms)",
-                "analytics.google.com/ (~305 ms)",
-                "www.google.com/ (~300 ms)"
+                "googleads.g.doubleclick.net/ (~318 ms)",
+                "connect.facebook.net/ (~310 ms)",
+                "www.googletagmanager.com/ (~307 ms)",
+                "stats.g.doubleclick.net/ (~306 ms)",
+                "www.google-analytics.com/ (~306 ms)"
               ]
             },
             {
@@ -1394,7 +1416,7 @@
             {
               "id": "bootup-time",
               "title": "Reduce JavaScript execution time",
-              "summary": "1.9 s",
+              "summary": "2.4 s",
               "score": 0,
               "impact_ms": 0,
               "impact_kb": 0,
@@ -1402,17 +1424,17 @@
               "why": "Slow JavaScript execution stalls page interactivity and causes high Total Blocking Time on mid-range smartphones.",
               "howto": "Inspect the slowest scripts listed below: avoid combining everything into one giant JS file, delay heatmaps/widgets, and trim heavy animations.",
               "examples": [
-                "cherylw.com.sg/ (753 ms CPU)",
-                "Unattributable (482 ms CPU)",
-                "cherylw.com.sg/cwAnalytics...G2wpLvb43hSvYQifxGB9gLvZk (385 ms CPU)",
-                "static.hotjar.com/.../1300354-f42f6f2b.js (306 ms CPU)",
-                "connect.facebook.net/.../1675211483161528 (246 ms CPU)"
+                "cherylw.com.sg/ (913 ms CPU)",
+                "Unattributable (674 ms CPU)",
+                "cherylw.com.sg/cwAnalytics...G2wpLvb43hSvYQifxGB9gLvZk (512 ms CPU)",
+                "cherylw.com.sg/.../main.js (353 ms CPU)",
+                "connect.facebook.net/.../1675211483161528 (309 ms CPU)"
               ]
             },
             {
               "id": "mainthread-work-breakdown",
               "title": "Minimize main-thread work",
-              "summary": "3.1 s",
+              "summary": "3.8 s",
               "score": 0,
               "impact_ms": 0,
               "impact_kb": 0,
@@ -1420,17 +1442,17 @@
               "why": "The phone processor spends several seconds parsing scripts and styling instead of responding smoothly to scrolling and taps.",
               "howto": "Break up oversized script bundles, defer analytics/ads tags until after first interaction, and avoid heavy animations above the fold.",
               "examples": [
-                "Script Evaluation: 1,653 ms",
-                "Other: 518 ms",
-                "Style & Layout: 331 ms",
-                "Script Parsing & Compilation: 324 ms",
-                "Garbage Collection: 83 ms"
+                "Script Evaluation: 2,046 ms",
+                "Other: 751 ms",
+                "Style & Layout: 401 ms",
+                "Script Parsing & Compilation: 361 ms",
+                "Parse HTML & CSS: 113 ms"
               ]
             },
             {
               "id": "third-party-summary",
               "title": "Reduce the impact of third-party code",
-              "summary": "Third-party code blocked the main thread for 370 ms",
+              "summary": "Third-party code blocked the main thread for 400 ms",
               "score": 0,
               "impact_ms": 0,
               "impact_kb": 0,
@@ -1438,10 +1460,10 @@
               "why": "External ad pixels, heatmaps, or embed players execute on the main thread and lock user taps during load.",
               "howto": "Defer third-party marketing pixels (TikTok, Facebook, Hotjar) via consent/scroll triggers and use click-to-load facades for maps or video embeds.",
               "examples": [
-                "Facebook (283 ms blocking)",
-                "Hotjar (88 ms blocking)",
-                "Cloudflare (34 ms main thread)",
-                "Google/Doubleclick Ads (18 ms main thread)",
+                "Facebook (387 ms blocking)",
+                "Hotjar (13 ms blocking)",
+                "Cloudflare (20 ms main thread)",
+                "Google/Doubleclick Ads (7 ms main thread)",
                 "Google Analytics"
               ]
             }
@@ -1533,10 +1555,11 @@
               "score": 0,
               "impact_ms": 0,
               "impact_kb": 0,
-              "items_count": 2,
+              "items_count": 7,
               "why": "Failed network requests (`HTTP 403/404`) or JavaScript runtime exceptions break tracking reliability and lower site quality.",
               "howto": "Inspect the failing endpoints listed below (e.g. server-side analytics/GTM proxy endpoints returning HTTP 403) and fix routing or Cloudflare WAF exceptions.",
               "examples": [
+                "Failed to load resource: the server responded with a status of 403 () (cherylw.com.sg/cwAnalytics/a)",
                 "Failed to load resource: the server responded with a status of 403 () (cherylw.com.sg/.../c)"
               ]
             },
@@ -1579,16 +1602,17 @@
       "desktop": {
         "ok_runs": 5,
         "fail_runs": 0,
+        "report_html": "reports/46796131747/cherylw-desktop.html",
         "runs": [
           {
             "run": "desktop-run-1",
-            "score": 90,
-            "fcp_s": 0.72,
-            "lcp_s": 2.04,
+            "score": 98,
+            "fcp_s": 0.32,
+            "lcp_s": 1.01,
             "cls": 0.006,
-            "tbt_ms": 57,
-            "si_s": 0.98,
-            "ttfb_ms": 50,
+            "tbt_ms": 102,
+            "si_s": 0.59,
+            "ttfb_ms": 23,
             "mb": 1.51,
             "acc": 92,
             "bp": 56,
@@ -1596,13 +1620,13 @@
           },
           {
             "run": "desktop-run-2",
-            "score": 96,
-            "fcp_s": 0.36,
-            "lcp_s": 1.21,
-            "cls": 0.003,
-            "tbt_ms": 106,
-            "si_s": 0.71,
-            "ttfb_ms": 41,
+            "score": 97,
+            "fcp_s": 0.56,
+            "lcp_s": 1.07,
+            "cls": 0.006,
+            "tbt_ms": 111,
+            "si_s": 0.66,
+            "ttfb_ms": 52,
             "mb": 1.51,
             "acc": 92,
             "bp": 56,
@@ -1610,13 +1634,13 @@
           },
           {
             "run": "desktop-run-3",
-            "score": 87,
-            "fcp_s": 0.56,
-            "lcp_s": 2.36,
+            "score": 96,
+            "fcp_s": 0.46,
+            "lcp_s": 1.06,
             "cls": 0.003,
-            "tbt_ms": 58,
-            "si_s": 1.01,
-            "ttfb_ms": 64,
+            "tbt_ms": 127,
+            "si_s": 0.67,
+            "ttfb_ms": 53,
             "mb": 1.5,
             "acc": 92,
             "bp": 56,
@@ -1624,149 +1648,149 @@
           },
           {
             "run": "desktop-run-4",
-            "score": 97,
-            "fcp_s": 0.48,
-            "lcp_s": 1.23,
-            "cls": 0.005,
-            "tbt_ms": 8,
-            "si_s": 0.62,
-            "ttfb_ms": 73,
-            "mb": 1.11,
+            "score": 94,
+            "fcp_s": 0.72,
+            "lcp_s": 1.05,
+            "cls": 0.006,
+            "tbt_ms": 162,
+            "si_s": 0.72,
+            "ttfb_ms": 47,
+            "mb": 1.51,
             "acc": 92,
             "bp": 56,
             "seo": 100
           },
           {
             "run": "desktop-run-5",
-            "score": 92,
-            "fcp_s": 0.59,
-            "lcp_s": 1.82,
+            "score": 95,
+            "fcp_s": 0.32,
+            "lcp_s": 1.03,
             "cls": 0.006,
-            "tbt_ms": 14,
-            "si_s": 0.75,
-            "ttfb_ms": 65,
-            "mb": 1.11,
+            "tbt_ms": 151,
+            "si_s": 0.53,
+            "ttfb_ms": 30,
+            "mb": 1.5,
             "acc": 92,
             "bp": 56,
             "seo": 100
           }
         ],
         "score": {
-          "median": 92,
-          "min": 87,
-          "max": 97,
+          "median": 96,
+          "min": 94,
+          "max": 98,
           "n": 5,
           "values": [
-            87,
-            90,
-            92,
+            94,
+            95,
             96,
-            97
+            97,
+            98
           ]
         },
         "fcp_s": {
-          "median": 0.56,
-          "min": 0.36,
+          "median": 0.46,
+          "min": 0.32,
           "max": 0.72,
           "n": 5,
           "values": [
-            0.36,
-            0.48,
+            0.32,
+            0.32,
+            0.46,
             0.56,
-            0.59,
             0.72
           ]
         },
         "lcp_s": {
-          "median": 1.82,
-          "min": 1.21,
-          "max": 2.36,
+          "median": 1.05,
+          "min": 1.01,
+          "max": 1.07,
           "n": 5,
           "values": [
-            1.21,
-            1.23,
-            1.82,
-            2.04,
-            2.36
+            1.01,
+            1.03,
+            1.05,
+            1.06,
+            1.07
           ]
         },
         "cls": {
-          "median": 0.005,
+          "median": 0.006,
           "min": 0.003,
           "max": 0.006,
           "n": 5,
           "values": [
             0.003,
-            0.003,
-            0.005,
+            0.006,
+            0.006,
             0.006,
             0.006
           ]
         },
         "tbt_ms": {
-          "median": 57,
-          "min": 8,
-          "max": 106,
+          "median": 127,
+          "min": 102,
+          "max": 162,
           "n": 5,
           "values": [
-            8,
-            14,
-            57,
-            58,
-            106
+            102,
+            111,
+            127,
+            151,
+            162
           ]
         },
         "si_s": {
-          "median": 0.75,
-          "min": 0.62,
-          "max": 1.01,
+          "median": 0.66,
+          "min": 0.53,
+          "max": 0.72,
           "n": 5,
           "values": [
-            0.62,
-            0.71,
-            0.75,
-            0.98,
-            1.01
+            0.53,
+            0.59,
+            0.66,
+            0.67,
+            0.72
           ]
         },
         "ttfb_ms": {
-          "median": 64,
-          "min": 41,
-          "max": 73,
+          "median": 47,
+          "min": 23,
+          "max": 53,
           "n": 5,
           "values": [
-            41,
-            50,
-            64,
-            65,
-            73
+            23,
+            30,
+            47,
+            52,
+            53
           ]
         },
         "mb": {
-          "median": 1.5,
-          "min": 1.11,
+          "median": 1.51,
+          "min": 1.5,
           "max": 1.51,
           "n": 5,
           "values": [
-            1.11,
-            1.11,
             1.5,
+            1.5,
+            1.51,
             1.51,
             1.51
           ]
         },
         "categories": {
           "performance": {
-            "median": 92,
-            "min": 87,
-            "max": 97,
+            "median": 96,
+            "min": 94,
+            "max": 98,
             "n": 5,
             "values": [
-              87,
-              90,
-              92,
+              94,
+              95,
               96,
-              97
+              97,
+              98
             ]
           },
           "accessibility": {
@@ -1814,34 +1838,19 @@
             {
               "id": "unused-javascript",
               "title": "Reduce unused JavaScript",
-              "summary": "Est savings of 310 KiB",
+              "summary": "Est savings of 463 KiB",
               "score": 0,
-              "impact_ms": 170,
-              "impact_kb": 310,
-              "items_count": 4,
+              "impact_ms": 80,
+              "impact_kb": 463,
+              "items_count": 6,
               "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
               "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
               "examples": [
                 "static.hotjar.com/.../1300354-f42f6f2b.js (~129 KiB)",
-                "cherylw.com.sg/cwAnalytics (~93 KiB)",
-                "connect.facebook.net/.../1675211483161528 (~52 KiB)",
-                "connect.facebook.net/en_US/fbevents.js (~35 KiB)"
-              ]
-            },
-            {
-              "id": "uses-rel-preconnect",
-              "title": "Preconnect to required origins",
-              "summary": "Est savings of 110 ms",
-              "score": 0,
-              "impact_ms": 113,
-              "impact_kb": 0,
-              "items_count": 3,
-              "why": "Connecting to external hosts mid-load costs extra DNS and TLS round-trips before assets can start downloading.",
-              "howto": "Keep third-party origins to a minimum and add `rel=\"preconnect\"` hints only for essential origins used immediately at load.",
-              "examples": [
-                "connect.facebook.net/ (~113 ms)",
-                "www.googletagmanager.com/ (~86 ms)",
-                "static.hotjar.com/ (~81 ms)"
+                "cherylw.com.sg/cwAnalytics (~92 KiB)",
+                "cherylw.com.sg/cwAnalytics...gCLDonIn0a9_rA69Ii_sZVL2Z (~84 KiB)",
+                "cherylw.com.sg/cwAnalytics...G2wpLvb43hSvYQifxGB9gLvZk (~70 KiB)",
+                "connect.facebook.net/.../1675211483161528 (~52 KiB)"
               ]
             },
             {
@@ -1851,7 +1860,7 @@
               "score": 50,
               "impact_ms": 0,
               "impact_kb": 22,
-              "items_count": 6,
+              "items_count": 8,
               "why": "Polyfills written for very old browsers add extra JavaScript overhead for modern phones and laptops.",
               "howto": "Update older plugins/themes and avoid shipping unnecessary legacy polyfill bundles where supported.",
               "examples": [
@@ -1877,15 +1886,15 @@
               ]
             },
             {
-              "id": "largest-contentful-paint-element",
-              "title": "Largest Contentful Paint element",
-              "summary": "1,820 ms",
+              "id": "bf-cache",
+              "title": "Page prevented back/forward cache restoration",
+              "summary": "2 failure reasons",
               "score": 0,
               "impact_ms": 0,
               "impact_kb": 0,
-              "items_count": 2,
-              "why": "Identifies the exact headline or hero banner that determines when visitors feel the page has loaded.",
-              "howto": "Keep the highlighted hero element lightweight, un-lazy-loaded, preloaded when an image, and free from blocking CSS/JS overlays.",
+              "items_count": 1,
+              "why": "Pages ineligible for Back/Forward Cache must reload completely when a visitor presses Back on their browser.",
+              "howto": "Avoid `unload` listeners, clean up `no-store` cache directives on public pages, and keep connections tidy before navigation.",
               "examples": []
             },
             {
@@ -1991,14 +2000,15 @@
             {
               "id": "third-party-cookies",
               "title": "Uses third-party cookies",
-              "summary": "1 cookie found",
+              "summary": "2 cookies found",
               "score": 0,
               "impact_ms": 0,
               "impact_kb": 0,
-              "items_count": 1,
+              "items_count": 2,
               "why": "External ad and analytics pixels rely on third-party cookies that modern browsers are phasing out or blocking.",
               "howto": "Audit marketing tags (Google Ads, TikTok, Facebook, chat widgets) and migrate essential tracking to first-party or consented loading.",
               "examples": [
+                "googleads.g.doubleclick.net/.../11093806642",
                 "www.facebook.com/tr"
               ]
             },
@@ -2009,15 +2019,11 @@
               "score": 0,
               "impact_ms": 0,
               "impact_kb": 0,
-              "items_count": 8,
+              "items_count": 1,
               "why": "Failed network requests (`HTTP 403/404`) or JavaScript runtime exceptions break tracking reliability and lower site quality.",
               "howto": "Inspect the failing endpoints listed below (e.g. server-side analytics/GTM proxy endpoints returning HTTP 403) and fix routing or Cloudflare WAF exceptions.",
               "examples": [
-                "Failed to load resource: the server responded with a status of 403 () (cherylw.com.sg/cwAnalytics...pLvb43hSvYQifxGB9gL8Oy9mQ)",
-                "Failed to load resource: the server responded with a status of 403 () (cherylw.com.sg/cwAnalytics...DonIn0a9_rA69Ii_sZVNkLvZk)",
-                "Failed to load resource: the server responded with a status of 403 () (cherylw.com.sg/cwAnalytics)",
-                "Refused to execute script from 'https://cherylw.com.sg/cwAnalytics/?id=AW-11093806642&cx=c (cherylw.com.sg/)",
-                "Refused to execute script from 'https://cherylw.com.sg/cwAnalytics/?id=G-75ND1Z64KG&cx=c&g (cherylw.com.sg/)"
+                "Failed to load resource: the server responded with a status of 403 () (cherylw.com.sg/.../c)"
               ]
             },
             {
@@ -2031,16 +2037,28 @@
               "why": "Chrome DevTools flagged browser compatibility, cookie, or resource policy warnings during page load.",
               "howto": "Review the flagged ad/cookie/CORS sources listed below and align cookie attributes (`SameSite=None; Secure`) or remove unused trackers.",
               "examples": [
-                "Cookie: www.facebook.com/tr"
+                "Cookie: googleads.g.doubleclick.net/.../11093806642, www.facebook.com/tr"
               ]
+            },
+            {
+              "id": "valid-source-maps",
+              "title": "Missing source maps for large first-party JavaScript",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Large first-party JavaScript bundles lack `.map` files, making production errors harder for maintainers to debug.",
+              "howto": "Optional code hygiene fix: configure build tools or caching plugins not to expose broken sourceMap comments without maps.",
+              "examples": []
             }
           ],
           "seo": []
         },
         "finding_counts": {
-          "performance": 7,
+          "performance": 6,
           "accessibility": 3,
-          "best_practices": 4,
+          "best_practices": 5,
           "seo": 0
         }
       }
@@ -2051,121 +2069,122 @@
       "domain": "jymedicalaesthetics.com",
       "lighthouse_version": "12.8.2",
       "fetch_range": [
-        "2026-12-02T01:44:10.508Z",
-        "2026-12-02T01:48:35.006Z"
+        "2026-12-02T02:35:12.126Z",
+        "2026-12-02T02:39:28.777Z"
       ],
       "mobile": {
         "ok_runs": 5,
         "fail_runs": 0,
+        "report_html": "reports/46796131747/jymedicalaesthetics-mobile.html",
         "runs": [
           {
             "run": "mobile-run-1",
             "score": 44,
-            "fcp_s": 3.51,
-            "lcp_s": 5.74,
+            "fcp_s": 7.97,
+            "lcp_s": 13.49,
             "cls": 0,
-            "tbt_ms": 888,
-            "si_s": 8.5,
-            "ttfb_ms": 1690,
-            "mb": 3.21,
+            "tbt_ms": 436,
+            "si_s": 13.71,
+            "ttfb_ms": 2761,
+            "mb": 4.53,
             "acc": 91,
             "bp": 79,
             "seo": 92
           },
           {
             "run": "mobile-run-2",
-            "score": 67,
-            "fcp_s": 3.79,
-            "lcp_s": 4.06,
+            "score": 70,
+            "fcp_s": 2.78,
+            "lcp_s": 4.48,
             "cls": 0,
-            "tbt_ms": 326,
-            "si_s": 5.86,
-            "ttfb_ms": 1714,
-            "mb": 3.13,
+            "tbt_ms": 348,
+            "si_s": 3.95,
+            "ttfb_ms": 1129,
+            "mb": 2.99,
             "acc": 91,
-            "bp": 79,
+            "bp": 75,
             "seo": 92
           },
           {
             "run": "mobile-run-3",
-            "score": 65,
-            "fcp_s": 3.0,
-            "lcp_s": 5.04,
+            "score": 64,
+            "fcp_s": 4.1,
+            "lcp_s": 4.88,
             "cls": 0,
-            "tbt_ms": 352,
-            "si_s": 5.0,
-            "ttfb_ms": 1154,
-            "mb": 3.4,
+            "tbt_ms": 288,
+            "si_s": 5.62,
+            "ttfb_ms": 1107,
+            "mb": 3.12,
             "acc": 91,
             "bp": 79,
             "seo": 92
           },
           {
             "run": "mobile-run-4",
-            "score": 48,
-            "fcp_s": 7.53,
-            "lcp_s": 11.85,
+            "score": 59,
+            "fcp_s": 4.17,
+            "lcp_s": 5.24,
             "cls": 0,
-            "tbt_ms": 327,
-            "si_s": 11.17,
-            "ttfb_ms": 1532,
-            "mb": 4.47,
+            "tbt_ms": 282,
+            "si_s": 8.9,
+            "ttfb_ms": 3454,
+            "mb": 3.4,
             "acc": 91,
             "bp": 79,
             "seo": 92
           },
           {
             "run": "mobile-run-5",
-            "score": 67,
-            "fcp_s": 2.87,
-            "lcp_s": 4.28,
+            "score": 55,
+            "fcp_s": 4.17,
+            "lcp_s": 5.62,
             "cls": 0,
-            "tbt_ms": 418,
-            "si_s": 4.89,
-            "ttfb_ms": 1746,
-            "mb": 3.17,
+            "tbt_ms": 301,
+            "si_s": 12.5,
+            "ttfb_ms": 5983,
+            "mb": 3.12,
             "acc": 91,
             "bp": 79,
             "seo": 92
           }
         ],
         "score": {
-          "median": 65,
+          "median": 59,
           "min": 44,
-          "max": 67,
+          "max": 70,
           "n": 5,
           "values": [
             44,
-            48,
-            65,
-            67,
-            67
+            55,
+            59,
+            64,
+            70
           ]
         },
         "fcp_s": {
-          "median": 3.51,
-          "min": 2.87,
-          "max": 7.53,
+          "median": 4.17,
+          "min": 2.78,
+          "max": 7.97,
           "n": 5,
           "values": [
-            2.87,
-            3.0,
-            3.51,
-            3.79,
-            7.53
+            2.78,
+            4.1,
+            4.17,
+            4.17,
+            7.97
           ]
         },
         "lcp_s": {
-          "median": 5.04,
-          "min": 4.06,
-          "max": 11.85,
+          "median": 5.24,
+          "min": 4.48,
+          "max": 13.49,
           "n": 5,
           "values": [
-            4.06,
-            4.28,
-            5.04,
-            5.74,
-            11.85
+            4.48,
+            4.88,
+            5.24,
+            5.62,
+            13.49
           ]
         },
         "cls": {
@@ -2182,69 +2201,69 @@
           ]
         },
         "tbt_ms": {
-          "median": 352,
-          "min": 326,
-          "max": 888,
+          "median": 301,
+          "min": 282,
+          "max": 436,
           "n": 5,
           "values": [
-            326,
-            327,
-            352,
-            418,
-            888
+            282,
+            288,
+            301,
+            348,
+            436
           ]
         },
         "si_s": {
-          "median": 5.86,
-          "min": 4.89,
-          "max": 11.17,
+          "median": 8.9,
+          "min": 3.95,
+          "max": 13.71,
           "n": 5,
           "values": [
-            4.89,
-            5.0,
-            5.86,
-            8.5,
-            11.17
+            3.95,
+            5.62,
+            8.9,
+            12.5,
+            13.71
           ]
         },
         "ttfb_ms": {
-          "median": 1690,
-          "min": 1154,
-          "max": 1746,
+          "median": 2761,
+          "min": 1107,
+          "max": 5983,
           "n": 5,
           "values": [
-            1154,
-            1532,
-            1690,
-            1714,
-            1746
+            1107,
+            1129,
+            2761,
+            3454,
+            5983
           ]
         },
         "mb": {
-          "median": 3.21,
-          "min": 3.13,
-          "max": 4.47,
+          "median": 3.12,
+          "min": 2.99,
+          "max": 4.53,
           "n": 5,
           "values": [
-            3.13,
-            3.17,
-            3.21,
+            2.99,
+            3.12,
+            3.12,
             3.4,
-            4.47
+            4.53
           ]
         },
         "categories": {
           "performance": {
-            "median": 65,
+            "median": 59,
             "min": 44,
-            "max": 67,
+            "max": 70,
             "n": 5,
             "values": [
               44,
-              48,
-              65,
-              67,
-              67
+              55,
+              59,
+              64,
+              70
             ]
           },
           "accessibility": {
@@ -2262,11 +2281,11 @@
           },
           "best_practices": {
             "median": 79,
-            "min": 79,
+            "min": 75,
             "max": 79,
             "n": 5,
             "values": [
-              79,
+              75,
               79,
               79,
               79,
@@ -2292,9 +2311,9 @@
             {
               "id": "server-response-time",
               "title": "Reduce initial server response time",
-              "summary": "Root document took 1,150 ms",
+              "summary": "Root document took 3,450 ms",
               "score": 0,
-              "impact_ms": 1054,
+              "impact_ms": 3354,
               "impact_kb": 0,
               "items_count": 1,
               "why": "The web server takes too long to send the first HTML byte, usually because public homepage HTML is rebuilt dynamically by WordPress on every cold visit.",
@@ -2306,19 +2325,19 @@
             {
               "id": "render-blocking-resources",
               "title": "Eliminate render-blocking resources",
-              "summary": "Est savings of 980 ms",
+              "summary": "Est savings of 2,860 ms",
               "score": 0,
-              "impact_ms": 983,
+              "impact_ms": 2859,
               "impact_kb": 0,
               "items_count": 35,
               "why": "Browsers must finish downloading these stylesheets and scripts before drawing the top of the page, leaving visitors looking at a blank screen.",
               "howto": "Defer non-critical JavaScript (such as sliders, Maps, and lightbox popups), inline tiny above-the-fold CSS, and trim Google Fonts weights loaded in <head>.",
               "examples": [
-                "fonts.googleapis.com/css (~171 ms)",
-                "fonts.googleapis.com/css (~831 ms)",
-                "jymedicalaesthetics.com/.../jquery.min.js (~709 ms)",
-                "jymedicalaesthetics.com/.../jquery-migrate.min.js (~362 ms)",
-                "jymedicalaesthetics.com/.../post-30.css (~188 ms)"
+                "fonts.googleapis.com/css (~173 ms)",
+                "fonts.googleapis.com/css (~835 ms)",
+                "jymedicalaesthetics.com/.../base-desktop.css (~482 ms)",
+                "jymedicalaesthetics.com/.../widget-google_maps.min.css (~482 ms)",
+                "jymedicalaesthetics.com/.../jquery.min.js (~949 ms)"
               ]
             },
             {
@@ -2326,7 +2345,7 @@
               "title": "Reduce unused JavaScript",
               "summary": "Est savings of 303 KiB",
               "score": 0,
-              "impact_ms": 350,
+              "impact_ms": 620,
               "impact_kb": 303,
               "items_count": 5,
               "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
@@ -2448,7 +2467,7 @@
                 "<h3 class=\"elementor-heading-title elementor-size-default\">",
                 "<span style=\"color:#A38C6B\">",
                 "<h3 data-interaction-id=\"22f9fe4\" class=\"e-22f9fe4-688c0a6 e-heading...",
-                "<sup>"
+                "<sub>"
               ]
             },
             {
@@ -2540,73 +2559,74 @@
       "desktop": {
         "ok_runs": 5,
         "fail_runs": 0,
+        "report_html": "reports/46796131747/jymedicalaesthetics-desktop.html",
         "runs": [
           {
             "run": "desktop-run-1",
-            "score": 87,
-            "fcp_s": 0.98,
-            "lcp_s": 1.89,
-            "cls": 0.01,
-            "tbt_ms": 0,
-            "si_s": 1.93,
-            "ttfb_ms": 1678,
-            "mb": 4.79,
+            "score": 86,
+            "fcp_s": 1.18,
+            "lcp_s": 1.55,
+            "cls": 0.001,
+            "tbt_ms": 7,
+            "si_s": 2.76,
+            "ttfb_ms": 1647,
+            "mb": 4.62,
             "acc": 91,
             "bp": 81,
             "seo": 92
           },
           {
             "run": "desktop-run-2",
-            "score": 91,
-            "fcp_s": 0.88,
-            "lcp_s": 1.6,
-            "cls": 0.01,
-            "tbt_ms": 4,
-            "si_s": 1.7,
-            "ttfb_ms": 1495,
-            "mb": 4.66,
+            "score": 85,
+            "fcp_s": 1.1,
+            "lcp_s": 1.58,
+            "cls": 0.001,
+            "tbt_ms": 10,
+            "si_s": 2.84,
+            "ttfb_ms": 2798,
+            "mb": 4.79,
             "acc": 91,
             "bp": 78,
             "seo": 92
           },
           {
             "run": "desktop-run-3",
-            "score": 86,
-            "fcp_s": 0.97,
-            "lcp_s": 1.97,
+            "score": 87,
+            "fcp_s": 0.96,
+            "lcp_s": 1.82,
             "cls": 0.01,
-            "tbt_ms": 4,
-            "si_s": 2.05,
-            "ttfb_ms": 1703,
-            "mb": 4.63,
+            "tbt_ms": 3,
+            "si_s": 2.01,
+            "ttfb_ms": 1645,
+            "mb": 4.79,
             "acc": 91,
             "bp": 81,
             "seo": 92
           },
           {
             "run": "desktop-run-4",
-            "score": 87,
-            "fcp_s": 0.97,
-            "lcp_s": 1.98,
+            "score": 89,
+            "fcp_s": 0.9,
+            "lcp_s": 1.6,
             "cls": 0.01,
-            "tbt_ms": 6,
-            "si_s": 1.79,
-            "ttfb_ms": 1147,
-            "mb": 4.59,
+            "tbt_ms": 0,
+            "si_s": 2.17,
+            "ttfb_ms": 1597,
+            "mb": 4.61,
             "acc": 91,
-            "bp": 81,
+            "bp": 78,
             "seo": 92
           },
           {
             "run": "desktop-run-5",
-            "score": 86,
-            "fcp_s": 0.97,
-            "lcp_s": 1.95,
+            "score": 87,
+            "fcp_s": 0.93,
+            "lcp_s": 1.93,
             "cls": 0.01,
-            "tbt_ms": 2,
-            "si_s": 1.94,
-            "ttfb_ms": 1715,
-            "mb": 4.59,
+            "tbt_ms": 6,
+            "si_s": 1.88,
+            "ttfb_ms": 1510,
+            "mb": 4.62,
             "acc": 91,
             "bp": 81,
             "seo": 92
@@ -2614,120 +2634,120 @@
         ],
         "score": {
           "median": 87,
-          "min": 86,
-          "max": 91,
+          "min": 85,
+          "max": 89,
           "n": 5,
           "values": [
-            86,
+            85,
             86,
             87,
             87,
-            91
+            89
           ]
         },
         "fcp_s": {
-          "median": 0.97,
-          "min": 0.88,
-          "max": 0.98,
+          "median": 0.96,
+          "min": 0.9,
+          "max": 1.18,
           "n": 5,
           "values": [
-            0.88,
-            0.97,
-            0.97,
-            0.97,
-            0.98
+            0.9,
+            0.93,
+            0.96,
+            1.1,
+            1.18
           ]
         },
         "lcp_s": {
-          "median": 1.95,
-          "min": 1.6,
-          "max": 1.98,
+          "median": 1.6,
+          "min": 1.55,
+          "max": 1.93,
           "n": 5,
           "values": [
+            1.55,
+            1.58,
             1.6,
-            1.89,
-            1.95,
-            1.97,
-            1.98
+            1.82,
+            1.93
           ]
         },
         "cls": {
           "median": 0.01,
-          "min": 0.01,
+          "min": 0.001,
           "max": 0.01,
           "n": 5,
           "values": [
-            0.01,
-            0.01,
+            0.001,
+            0.001,
             0.01,
             0.01,
             0.01
           ]
         },
         "tbt_ms": {
-          "median": 4,
+          "median": 6,
           "min": 0,
-          "max": 6,
+          "max": 10,
           "n": 5,
           "values": [
             0,
-            2,
-            4,
-            4,
-            6
+            3,
+            6,
+            7,
+            10
           ]
         },
         "si_s": {
-          "median": 1.93,
-          "min": 1.7,
-          "max": 2.05,
+          "median": 2.17,
+          "min": 1.88,
+          "max": 2.84,
           "n": 5,
           "values": [
-            1.7,
-            1.79,
-            1.93,
-            1.94,
-            2.05
+            1.88,
+            2.01,
+            2.17,
+            2.76,
+            2.84
           ]
         },
         "ttfb_ms": {
-          "median": 1678,
-          "min": 1147,
-          "max": 1715,
+          "median": 1645,
+          "min": 1510,
+          "max": 2798,
           "n": 5,
           "values": [
-            1147,
-            1495,
-            1678,
-            1703,
-            1715
+            1510,
+            1597,
+            1645,
+            1647,
+            2798
           ]
         },
         "mb": {
-          "median": 4.63,
-          "min": 4.59,
+          "median": 4.62,
+          "min": 4.61,
           "max": 4.79,
           "n": 5,
           "values": [
-            4.59,
-            4.59,
-            4.63,
-            4.66,
+            4.61,
+            4.62,
+            4.62,
+            4.79,
             4.79
           ]
         },
         "categories": {
           "performance": {
             "median": 87,
-            "min": 86,
-            "max": 91,
+            "min": 85,
+            "max": 89,
             "n": 5,
             "values": [
-              86,
+              85,
               86,
               87,
               87,
-              91
+              89
             ]
           },
           "accessibility": {
@@ -2750,7 +2770,7 @@
             "n": 5,
             "values": [
               78,
-              81,
+              78,
               81,
               81,
               81
@@ -2775,9 +2795,9 @@
             {
               "id": "server-response-time",
               "title": "Reduce initial server response time",
-              "summary": "Root document took 1,680 ms",
+              "summary": "Root document took 1,640 ms",
               "score": 0,
-              "impact_ms": 1578,
+              "impact_ms": 1545,
               "impact_kb": 0,
               "items_count": 1,
               "why": "The web server takes too long to send the first HTML byte, usually because public homepage HTML is rebuilt dynamically by WordPress on every cold visit.",
@@ -2789,28 +2809,28 @@
             {
               "id": "render-blocking-resources",
               "title": "Eliminate render-blocking resources",
-              "summary": "Est savings of 320 ms",
+              "summary": "Est savings of 310 ms",
               "score": 0,
-              "impact_ms": 315,
+              "impact_ms": 306,
               "impact_kb": 0,
               "items_count": 28,
               "why": "Browsers must finish downloading these stylesheets and scripts before drawing the top of the page, leaving visitors looking at a blank screen.",
               "howto": "Defer non-critical JavaScript (such as sliders, Maps, and lightbox popups), inline tiny above-the-fold CSS, and trim Google Fonts weights loaded in <head>.",
               "examples": [
-                "jymedicalaesthetics.com/.../widget-form.min.css (~80 ms)",
-                "fonts.googleapis.com/css (~57 ms)",
-                "fonts.googleapis.com/css (~264 ms)",
-                "jymedicalaesthetics.com/.../widget-google_maps.min.css (~80 ms)",
-                "jymedicalaesthetics.com/.....9746-frontend-desktop.css (~80 ms)"
+                "fonts.googleapis.com/css (~64 ms)",
+                "fonts.googleapis.com/css (~281 ms)",
+                "jymedicalaesthetics.com/.....9746-frontend-desktop.css (~69 ms)",
+                "jymedicalaesthetics.com/.../post-12445.css (~69 ms)",
+                "jymedicalaesthetics.com/.../widget-form.min.css (~69 ms)"
               ]
             },
             {
               "id": "unused-javascript",
               "title": "Reduce unused JavaScript",
-              "summary": "Est savings of 303 KiB",
+              "summary": "Est savings of 302 KiB",
               "score": 0,
-              "impact_ms": 170,
-              "impact_kb": 303,
+              "impact_ms": 150,
+              "impact_kb": 302,
               "items_count": 5,
               "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
               "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
@@ -2859,6 +2879,20 @@
               ]
             },
             {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 160 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 160,
+              "items_count": 1,
+              "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
+              "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
+              "examples": [
+                "jymedicalaesthetics.com/.../From-banner-scaled.webp (~160 KiB)"
+              ]
+            },
+            {
               "id": "legacy-javascript",
               "title": "Avoid serving legacy JavaScript to modern browsers",
               "summary": "Est savings of 11 KiB",
@@ -2888,18 +2922,6 @@
               "examples": [
                 "jymedicalaesthetics.com/.../elementor-forms.js (~2 KiB)"
               ]
-            },
-            {
-              "id": "largest-contentful-paint-element",
-              "title": "Largest Contentful Paint element",
-              "summary": "1,890 ms",
-              "score": 0,
-              "impact_ms": 0,
-              "impact_kb": 0,
-              "items_count": 2,
-              "why": "Identifies the exact headline or hero banner that determines when visitors feel the page has loaded.",
-              "howto": "Keep the highlighted hero element lightweight, un-lazy-loaded, preloaded when an image, and free from blocking CSS/JS overlays.",
-              "examples": []
             }
           ],
           "accessibility": [
@@ -3001,7 +3023,7 @@
           ]
         },
         "finding_counts": {
-          "performance": 12,
+          "performance": 13,
           "accessibility": 3,
           "best_practices": 2,
           "seo": 1
@@ -3014,200 +3036,201 @@
       "domain": "orientalhairsolutions.com",
       "lighthouse_version": "12.8.2",
       "fetch_range": [
-        "2026-12-02T01:44:04.554Z",
-        "2026-12-02T01:56:32.265Z"
+        "2026-12-02T02:35:33.804Z",
+        "2026-12-02T02:44:45.667Z"
       ],
       "mobile": {
         "ok_runs": 5,
         "fail_runs": 0,
+        "report_html": "reports/46796131747/orientalhairsolutions-mobile.html",
         "runs": [
           {
             "run": "mobile-run-1",
-            "score": 36,
-            "fcp_s": 3.18,
-            "lcp_s": 5.63,
-            "cls": 0.05,
-            "tbt_ms": 3586,
-            "si_s": 7.42,
-            "ttfb_ms": 187,
-            "mb": 4.85,
+            "score": 42,
+            "fcp_s": 2.75,
+            "lcp_s": 5.18,
+            "cls": 0.0,
+            "tbt_ms": 2066,
+            "si_s": 6.63,
+            "ttfb_ms": 104,
+            "mb": 4.8,
             "acc": 87,
             "bp": 57,
             "seo": 100
           },
           {
             "run": "mobile-run-2",
-            "score": 37,
-            "fcp_s": 2.92,
-            "lcp_s": 5.8,
-            "cls": 0.0,
-            "tbt_ms": 2950,
-            "si_s": 7.61,
-            "ttfb_ms": 74,
-            "mb": 4.8,
+            "score": 52,
+            "fcp_s": 2.74,
+            "lcp_s": 4.53,
+            "cls": 0,
+            "tbt_ms": 1127,
+            "si_s": 5.85,
+            "ttfb_ms": 151,
+            "mb": 4.43,
             "acc": 87,
-            "bp": 61,
+            "bp": 57,
             "seo": 100
           },
           {
             "run": "mobile-run-3",
-            "score": 45,
-            "fcp_s": 2.76,
-            "lcp_s": 4.27,
-            "cls": 0,
-            "tbt_ms": 2607,
-            "si_s": 7.73,
-            "ttfb_ms": 208,
-            "mb": 4.84,
+            "score": 50,
+            "fcp_s": 2.7,
+            "lcp_s": 4.51,
+            "cls": 0.0,
+            "tbt_ms": 1181,
+            "si_s": 6.69,
+            "ttfb_ms": 83,
+            "mb": 4.79,
             "acc": 87,
             "bp": 57,
             "seo": 100
           },
           {
             "run": "mobile-run-4",
-            "score": 48,
-            "fcp_s": 2.68,
-            "lcp_s": 4.04,
+            "score": 47,
+            "fcp_s": 2.74,
+            "lcp_s": 4.72,
             "cls": 0,
-            "tbt_ms": 2684,
-            "si_s": 6.84,
-            "ttfb_ms": 180,
-            "mb": 4.88,
+            "tbt_ms": 1389,
+            "si_s": 6.65,
+            "ttfb_ms": 204,
+            "mb": 4.86,
             "acc": 87,
             "bp": 57,
             "seo": 100
           },
           {
             "run": "mobile-run-5",
-            "score": 46,
-            "fcp_s": 2.66,
-            "lcp_s": 4.47,
+            "score": 50,
+            "fcp_s": 2.72,
+            "lcp_s": 4.56,
             "cls": 0.0,
-            "tbt_ms": 2266,
-            "si_s": 6.96,
-            "ttfb_ms": 153,
-            "mb": 4.81,
+            "tbt_ms": 1172,
+            "si_s": 6.41,
+            "ttfb_ms": 72,
+            "mb": 4.8,
             "acc": 87,
             "bp": 57,
             "seo": 100
           }
         ],
         "score": {
-          "median": 45,
-          "min": 36,
-          "max": 48,
+          "median": 50,
+          "min": 42,
+          "max": 52,
           "n": 5,
           "values": [
-            36,
-            37,
-            45,
-            46,
-            48
+            42,
+            47,
+            50,
+            50,
+            52
           ]
         },
         "fcp_s": {
-          "median": 2.76,
-          "min": 2.66,
-          "max": 3.18,
+          "median": 2.74,
+          "min": 2.7,
+          "max": 2.75,
           "n": 5,
           "values": [
-            2.66,
-            2.68,
-            2.76,
-            2.92,
-            3.18
+            2.7,
+            2.72,
+            2.74,
+            2.74,
+            2.75
           ]
         },
         "lcp_s": {
-          "median": 4.47,
-          "min": 4.04,
-          "max": 5.8,
+          "median": 4.56,
+          "min": 4.51,
+          "max": 5.18,
           "n": 5,
           "values": [
-            4.04,
-            4.27,
-            4.47,
-            5.63,
-            5.8
+            4.51,
+            4.53,
+            4.56,
+            4.72,
+            5.18
           ]
         },
         "cls": {
           "median": 0.0,
           "min": 0.0,
-          "max": 0.05,
+          "max": 0.0,
           "n": 5,
           "values": [
             0.0,
             0.0,
             0.0,
             0.0,
-            0.05
+            0.0
           ]
         },
         "tbt_ms": {
-          "median": 2684,
-          "min": 2266,
-          "max": 3586,
+          "median": 1181,
+          "min": 1127,
+          "max": 2066,
           "n": 5,
           "values": [
-            2266,
-            2607,
-            2684,
-            2950,
-            3586
+            1127,
+            1172,
+            1181,
+            1389,
+            2066
           ]
         },
         "si_s": {
-          "median": 7.42,
-          "min": 6.84,
-          "max": 7.73,
+          "median": 6.63,
+          "min": 5.85,
+          "max": 6.69,
           "n": 5,
           "values": [
-            6.84,
-            6.96,
-            7.42,
-            7.61,
-            7.73
+            5.85,
+            6.41,
+            6.63,
+            6.65,
+            6.69
           ]
         },
         "ttfb_ms": {
-          "median": 180,
-          "min": 74,
-          "max": 208,
+          "median": 104,
+          "min": 72,
+          "max": 204,
           "n": 5,
           "values": [
-            74,
-            153,
-            180,
-            187,
-            208
+            72,
+            83,
+            104,
+            151,
+            204
           ]
         },
         "mb": {
-          "median": 4.84,
-          "min": 4.8,
-          "max": 4.88,
+          "median": 4.8,
+          "min": 4.43,
+          "max": 4.86,
           "n": 5,
           "values": [
+            4.43,
+            4.79,
             4.8,
-            4.81,
-            4.84,
-            4.85,
-            4.88
+            4.8,
+            4.86
           ]
         },
         "categories": {
           "performance": {
-            "median": 45,
-            "min": 36,
-            "max": 48,
+            "median": 50,
+            "min": 42,
+            "max": 52,
             "n": 5,
             "values": [
-              36,
-              37,
-              45,
-              46,
-              48
+              42,
+              47,
+              50,
+              50,
+              52
             ]
           },
           "accessibility": {
@@ -3226,14 +3249,14 @@
           "best_practices": {
             "median": 57,
             "min": 57,
-            "max": 61,
+            "max": 57,
             "n": 5,
             "values": [
               57,
               57,
               57,
               57,
-              61
+              57
             ]
           },
           "seo": {
@@ -3255,33 +3278,33 @@
             {
               "id": "render-blocking-resources",
               "title": "Eliminate render-blocking resources",
-              "summary": "Est savings of 150 ms",
+              "summary": "Est savings of 290 ms",
               "score": 0,
-              "impact_ms": 154,
+              "impact_ms": 290,
               "impact_kb": 0,
               "items_count": 1,
               "why": "Browsers must finish downloading these stylesheets and scripts before drawing the top of the page, leaving visitors looking at a blank screen.",
               "howto": "Defer non-critical JavaScript (such as sliders, Maps, and lightbox popups), inline tiny above-the-fold CSS, and trim Google Fonts weights loaded in <head>.",
               "examples": [
-                "b4725079.assetcdn.net/.../...773ad5f3e8b5abdf50b2db.js (~302 ms)"
+                "b4725079.assetcdn.net/.../...773ad5f3e8b5abdf50b2db.js (~301 ms)"
               ]
             },
             {
               "id": "offscreen-images",
               "title": "Defer offscreen images",
-              "summary": "Est savings of 248 KiB",
+              "summary": "Est savings of 194 KiB",
               "score": 0,
               "impact_ms": 150,
-              "impact_kb": 248,
-              "items_count": 17,
+              "impact_kb": 194,
+              "items_count": 14,
               "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
               "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
               "examples": [
-                "b4725079.assetcdn.net/.../...eam_Infusion-1001_75.webp (~29 KiB)",
+                "b4725079.assetcdn.net/.../...al-Hair-Solutions_75.webp (~42 KiB)",
                 "orientalhairsolutions.com/.../flags.webp (~28 KiB)",
-                "b4725079.assetcdn.net/.../...lp_Cleansing-1001_75.webp (~24 KiB)",
-                "b4725079.assetcdn.net/.../...erbal_Scalp_Mask-1001.jpg (~22 KiB)",
-                "b4725079.assetcdn.net/.../...mula_Application-1001.jpg (~22 KiB)"
+                "b4725079.assetcdn.net/.../..._Scalp_Diagnosis-1001.jpg (~20 KiB)",
+                "b4725079.assetcdn.net/.../...requency_Therapy-1001.jpg (~18 KiB)",
+                "b4725079.assetcdn.net/.../...E8%B4%9E%E5%AD%90_75.webp (~11 KiB)"
               ]
             },
             {
@@ -3299,7 +3322,7 @@
                 "orientalhairsolutions.com/...E4JVqCiN4YKFMoBGW61keXd07 (~78 KiB)",
                 "orientalhairsolutions.com/ohsAnalytics (~77 KiB)",
                 "orientalhairsolutions.com/...c0VDhjZPNG6UjO6V5BDleY3Ts (~64 KiB)",
-                "b4725079.assetcdn.net/.../scripts.min.js (~58 KiB)"
+                "b4725079.assetcdn.net/.../scripts.min.js (~59 KiB)"
               ]
             },
             {
@@ -3354,25 +3377,25 @@
             {
               "id": "bootup-time",
               "title": "Reduce JavaScript execution time",
-              "summary": "7.0 s",
+              "summary": "4.9 s",
               "score": 0,
               "impact_ms": 0,
               "impact_kb": 0,
-              "items_count": 19,
+              "items_count": 17,
               "why": "Slow JavaScript execution stalls page interactivity and causes high Total Blocking Time on mid-range smartphones.",
               "howto": "Inspect the slowest scripts listed below: avoid combining everything into one giant JS file, delay heatmaps/widgets, and trim heavy animations.",
               "examples": [
-                "b4725079.assetcdn.net/.../...ee3eb84172fc7f27db96b4.js (1,905 ms CPU)",
-                "Unattributable (1,363 ms CPU)",
-                "orientalhairsolutions.com/ (1,335 ms CPU)",
-                "b4725079.assetcdn.net/.../...9ed845c3bfe8cc1955927e.js (1,022 ms CPU)",
-                "b4725079.assetcdn.net/.../...773ad5f3e8b5abdf50b2db.js (913 ms CPU)"
+                "b4725079.assetcdn.net/.../...ee3eb84172fc7f27db96b4.js (1,486 ms CPU)",
+                "Unattributable (1,266 ms CPU)",
+                "orientalhairsolutions.com/ (778 ms CPU)",
+                "b4725079.assetcdn.net/.../...773ad5f3e8b5abdf50b2db.js (650 ms CPU)",
+                "b4725079.assetcdn.net/.../...9ed845c3bfe8cc1955927e.js (514 ms CPU)"
               ]
             },
             {
               "id": "mainthread-work-breakdown",
               "title": "Minimize main-thread work",
-              "summary": "11.4 s",
+              "summary": "7.8 s",
               "score": 0,
               "impact_ms": 0,
               "impact_kb": 0,
@@ -3380,11 +3403,11 @@
               "why": "The phone processor spends several seconds parsing scripts and styling instead of responding smoothly to scrolling and taps.",
               "howto": "Break up oversized script bundles, defer analytics/ads tags until after first interaction, and avoid heavy animations above the fold.",
               "examples": [
-                "Script Evaluation: 6,619 ms",
-                "Other: 1,769 ms",
-                "Style & Layout: 1,369 ms",
-                "Script Parsing & Compilation: 621 ms",
-                "Parse HTML & CSS: 542 ms"
+                "Script Evaluation: 4,626 ms",
+                "Other: 1,330 ms",
+                "Style & Layout: 756 ms",
+                "Script Parsing & Compilation: 418 ms",
+                "Parse HTML & CSS: 326 ms"
               ]
             }
           ],
@@ -3485,9 +3508,9 @@
               "examples": [
                 "analytics.tiktok.com/.../events.js",
                 "googleads.g.doubleclick.net/.../16757687151",
+                "www.facebook.com/tr",
                 "insight.adsrvr.org/track/cei",
-                "match.adsrvr.org/track/cei",
-                "www.facebook.com/tr"
+                "match.adsrvr.org/track/cei"
               ]
             },
             {
@@ -3543,17 +3566,18 @@
       "desktop": {
         "ok_runs": 5,
         "fail_runs": 0,
+        "report_html": "reports/46796131747/orientalhairsolutions-desktop.html",
         "runs": [
           {
             "run": "desktop-run-1",
-            "score": 81,
-            "fcp_s": 0.85,
-            "lcp_s": 1.33,
-            "cls": 0.016,
-            "tbt_ms": 256,
-            "si_s": 2.41,
-            "ttfb_ms": 166,
-            "mb": 4.89,
+            "score": 90,
+            "fcp_s": 0.75,
+            "lcp_s": 1.16,
+            "cls": 0.032,
+            "tbt_ms": 101,
+            "si_s": 2.57,
+            "ttfb_ms": 213,
+            "mb": 4.98,
             "acc": 87,
             "bp": 56,
             "seo": 100
@@ -3561,97 +3585,97 @@
           {
             "run": "desktop-run-2",
             "score": 89,
-            "fcp_s": 0.73,
-            "lcp_s": 1.32,
+            "fcp_s": 0.78,
+            "lcp_s": 1.43,
             "cls": 0.016,
-            "tbt_ms": 114,
-            "si_s": 2.48,
-            "ttfb_ms": 176,
-            "mb": 4.88,
+            "tbt_ms": 97,
+            "si_s": 2.49,
+            "ttfb_ms": 113,
+            "mb": 4.87,
             "acc": 87,
-            "bp": 59,
+            "bp": 56,
             "seo": 100
           },
           {
             "run": "desktop-run-3",
-            "score": 85,
-            "fcp_s": 0.95,
-            "lcp_s": 1.5,
+            "score": 89,
+            "fcp_s": 0.7,
+            "lcp_s": 1.36,
             "cls": 0.016,
-            "tbt_ms": 153,
-            "si_s": 2.59,
-            "ttfb_ms": 199,
+            "tbt_ms": 107,
+            "si_s": 2.46,
+            "ttfb_ms": 168,
             "mb": 4.87,
             "acc": 87,
-            "bp": 59,
+            "bp": 56,
             "seo": 100
           },
           {
             "run": "desktop-run-4",
-            "score": 85,
-            "fcp_s": 0.84,
-            "lcp_s": 1.33,
-            "cls": 0.032,
-            "tbt_ms": 180,
-            "si_s": 2.55,
-            "ttfb_ms": 56,
+            "score": 90,
+            "fcp_s": 0.88,
+            "lcp_s": 1.36,
+            "cls": 0.016,
+            "tbt_ms": 64,
+            "si_s": 2.38,
+            "ttfb_ms": 61,
             "mb": 4.91,
             "acc": 87,
-            "bp": 59,
+            "bp": 56,
             "seo": 100
           },
           {
             "run": "desktop-run-5",
-            "score": 86,
-            "fcp_s": 0.83,
-            "lcp_s": 1.38,
+            "score": 88,
+            "fcp_s": 0.75,
+            "lcp_s": 1.25,
             "cls": 0.016,
-            "tbt_ms": 154,
-            "si_s": 2.54,
-            "ttfb_ms": 144,
+            "tbt_ms": 166,
+            "si_s": 2.22,
+            "ttfb_ms": 191,
             "mb": 4.88,
             "acc": 87,
-            "bp": 59,
+            "bp": 56,
             "seo": 100
           }
         ],
         "score": {
-          "median": 85,
-          "min": 81,
-          "max": 89,
+          "median": 89,
+          "min": 88,
+          "max": 90,
           "n": 5,
           "values": [
-            81,
-            85,
-            85,
-            86,
-            89
+            88,
+            89,
+            89,
+            90,
+            90
           ]
         },
         "fcp_s": {
-          "median": 0.84,
-          "min": 0.73,
-          "max": 0.95,
+          "median": 0.75,
+          "min": 0.7,
+          "max": 0.88,
           "n": 5,
           "values": [
-            0.73,
-            0.83,
-            0.84,
-            0.85,
-            0.95
+            0.7,
+            0.75,
+            0.75,
+            0.78,
+            0.88
           ]
         },
         "lcp_s": {
-          "median": 1.33,
-          "min": 1.32,
-          "max": 1.5,
+          "median": 1.36,
+          "min": 1.16,
+          "max": 1.43,
           "n": 5,
           "values": [
-            1.32,
-            1.33,
-            1.33,
-            1.38,
-            1.5
+            1.16,
+            1.25,
+            1.36,
+            1.36,
+            1.43
           ]
         },
         "cls": {
@@ -3668,69 +3692,69 @@
           ]
         },
         "tbt_ms": {
-          "median": 154,
-          "min": 114,
-          "max": 256,
+          "median": 101,
+          "min": 64,
+          "max": 166,
           "n": 5,
           "values": [
-            114,
-            153,
-            154,
-            180,
-            256
+            64,
+            97,
+            101,
+            107,
+            166
           ]
         },
         "si_s": {
-          "median": 2.54,
-          "min": 2.41,
-          "max": 2.59,
+          "median": 2.46,
+          "min": 2.22,
+          "max": 2.57,
           "n": 5,
           "values": [
-            2.41,
-            2.48,
-            2.54,
-            2.55,
-            2.59
+            2.22,
+            2.38,
+            2.46,
+            2.49,
+            2.57
           ]
         },
         "ttfb_ms": {
-          "median": 166,
-          "min": 56,
-          "max": 199,
+          "median": 168,
+          "min": 61,
+          "max": 213,
           "n": 5,
           "values": [
-            56,
-            144,
-            166,
-            176,
-            199
+            61,
+            113,
+            168,
+            191,
+            213
           ]
         },
         "mb": {
           "median": 4.88,
           "min": 4.87,
-          "max": 4.91,
+          "max": 4.98,
           "n": 5,
           "values": [
             4.87,
+            4.87,
             4.88,
-            4.88,
-            4.89,
-            4.91
+            4.91,
+            4.98
           ]
         },
         "categories": {
           "performance": {
-            "median": 85,
-            "min": 81,
-            "max": 89,
+            "median": 89,
+            "min": 88,
+            "max": 90,
             "n": 5,
             "values": [
-              81,
-              85,
-              85,
-              86,
-              89
+              88,
+              89,
+              89,
+              90,
+              90
             ]
           },
           "accessibility": {
@@ -3747,16 +3771,16 @@
             ]
           },
           "best_practices": {
-            "median": 59,
+            "median": 56,
             "min": 56,
-            "max": 59,
+            "max": 56,
             "n": 5,
             "values": [
               56,
-              59,
-              59,
-              59,
-              59
+              56,
+              56,
+              56,
+              56
             ]
           },
           "seo": {
@@ -3778,52 +3802,52 @@
             {
               "id": "render-blocking-resources",
               "title": "Eliminate render-blocking resources",
-              "summary": "Est savings of 50 ms",
+              "summary": "Est savings of 40 ms",
               "score": 0,
-              "impact_ms": 45,
+              "impact_ms": 42,
               "impact_kb": 0,
               "items_count": 2,
               "why": "Browsers must finish downloading these stylesheets and scripts before drawing the top of the page, leaving visitors looking at a blank screen.",
               "howto": "Defer non-critical JavaScript (such as sliders, Maps, and lightbox popups), inline tiny above-the-fold CSS, and trim Google Fonts weights loaded in <head>.",
               "examples": [
-                "orientalhairsolutions.com/.../forminator-icons.min.css (~64 ms)",
-                "orientalhairsolutions.com/.../intlTelInput.min.css (~155 ms)"
+                "orientalhairsolutions.com/.../intlTelInput.min.css (~153 ms)",
+                "orientalhairsolutions.com/.../forminator-icons.min.css (~64 ms)"
               ]
             },
             {
               "id": "unused-javascript",
               "title": "Reduce unused JavaScript",
-              "summary": "Est savings of 639 KiB",
+              "summary": "Est savings of 621 KiB",
               "score": 50,
               "impact_ms": 0,
-              "impact_kb": 639,
+              "impact_kb": 621,
               "items_count": 10,
               "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
               "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
               "examples": [
-                "static.hotjar.com/.../1300354-f42f6f2b.js (~128 KiB)",
-                "orientalhairsolutions.com/...E4JVqCiN4YKFMoBGW61keXd07 (~79 KiB)",
+                "static.hotjar.com/.../1300354-f42f6f2b.js (~111 KiB)",
+                "orientalhairsolutions.com/...VqCiN4YKFMoBGW61keXVaY3Ts (~78 KiB)",
                 "orientalhairsolutions.com/ohsAnalytics (~77 KiB)",
-                "orientalhairsolutions.com/...c0VDhjZPNG6UjO6V5BDleY3Ts (~64 KiB)",
+                "orientalhairsolutions.com/...DhjZPNG6UjO6V5BDleYltbdOw (~64 KiB)",
                 "b4725079.assetcdn.net/.../scripts.min.js (~58 KiB)"
               ]
             },
             {
               "id": "offscreen-images",
               "title": "Defer offscreen images",
-              "summary": "Est savings of 149 KiB",
+              "summary": "Est savings of 191 KiB",
               "score": 50,
               "impact_ms": 0,
-              "impact_kb": 149,
-              "items_count": 10,
+              "impact_kb": 191,
+              "items_count": 11,
               "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
               "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
               "examples": [
+                "b4725079.assetcdn.net/.../...al-Hair-Solutions_75.webp (~42 KiB)",
                 "orientalhairsolutions.com/.../flags.webp (~28 KiB)",
                 "b4725079.assetcdn.net/.../...lp_Cleansing-1001_75.webp (~24 KiB)",
                 "b4725079.assetcdn.net/.../...erbal_Scalp_Mask-1001.jpg (~22 KiB)",
-                "b4725079.assetcdn.net/.../..._Scalp_Diagnosis-1001.jpg (~20 KiB)",
-                "b4725079.assetcdn.net/.../...requency_Therapy-1001.jpg (~18 KiB)"
+                "b4725079.assetcdn.net/.../..._Scalp_Diagnosis-1001.jpg (~20 KiB)"
               ]
             },
             {
@@ -3880,25 +3904,25 @@
             {
               "id": "bootup-time",
               "title": "Reduce JavaScript execution time",
-              "summary": "2.6 s",
+              "summary": "2.1 s",
               "score": 0,
               "impact_ms": 0,
               "impact_kb": 0,
-              "items_count": 14,
+              "items_count": 15,
               "why": "Slow JavaScript execution stalls page interactivity and causes high Total Blocking Time on mid-range smartphones.",
               "howto": "Inspect the slowest scripts listed below: avoid combining everything into one giant JS file, delay heatmaps/widgets, and trim heavy animations.",
               "examples": [
-                "b4725079.assetcdn.net/.../...03e65d033fa8416a52d409.js (539 ms CPU)",
-                "b4725079.assetcdn.net/.../...9ed845c3bfe8cc1955927e.js (509 ms CPU)",
-                "static.hotjar.com/.../1300354-f42f6f2b.js (507 ms CPU)",
-                "b4725079.assetcdn.net/.../...ee3eb84172fc7f27db96b4.js (460 ms CPU)",
-                "Unattributable (409 ms CPU)"
+                "static.hotjar.com/.../1300354-f42f6f2b.js (569 ms CPU)",
+                "b4725079.assetcdn.net/.../...9ed845c3bfe8cc1955927e.js (440 ms CPU)",
+                "Unattributable (408 ms CPU)",
+                "b4725079.assetcdn.net/.../...ee3eb84172fc7f27db96b4.js (404 ms CPU)",
+                "orientalhairsolutions.com/ (281 ms CPU)"
               ]
             },
             {
               "id": "mainthread-work-breakdown",
               "title": "Minimize main-thread work",
-              "summary": "4.1 s",
+              "summary": "3.2 s",
               "score": 0,
               "impact_ms": 0,
               "impact_kb": 0,
@@ -3906,11 +3930,11 @@
               "why": "The phone processor spends several seconds parsing scripts and styling instead of responding smoothly to scrolling and taps.",
               "howto": "Break up oversized script bundles, defer analytics/ads tags until after first interaction, and avoid heavy animations above the fold.",
               "examples": [
-                "Script Evaluation: 2,605 ms",
-                "Other: 607 ms",
-                "Style & Layout: 411 ms",
-                "Script Parsing & Compilation: 171 ms",
-                "Parse HTML & CSS: 132 ms"
+                "Script Evaluation: 2,041 ms",
+                "Other: 438 ms",
+                "Style & Layout: 338 ms",
+                "Script Parsing & Compilation: 104 ms",
+                "Parse HTML & CSS: 101 ms"
               ]
             }
           ],
@@ -4017,6 +4041,20 @@
               ]
             },
             {
+              "id": "errors-in-console",
+              "title": "Browser errors were logged to the console",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Failed network requests (`HTTP 403/404`) or JavaScript runtime exceptions break tracking reliability and lower site quality.",
+              "howto": "Inspect the failing endpoints listed below (e.g. server-side analytics/GTM proxy endpoints returning HTTP 403) and fix routing or Cloudflare WAF exceptions.",
+              "examples": [
+                "Failed to load resource: the server responded with a status of 403 () (orientalhairsolutions.com/.../c)"
+              ]
+            },
+            {
               "id": "inspector-issues",
               "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
               "summary": "",
@@ -4048,7 +4086,7 @@
         "finding_counts": {
           "performance": 12,
           "accessibility": 4,
-          "best_practices": 4,
+          "best_practices": 5,
           "seo": 0
         }
       }
@@ -4059,22 +4097,23 @@
       "domain": "6elementshairspa.com",
       "lighthouse_version": "12.8.2",
       "fetch_range": [
-        "2026-12-02T01:44:20.308Z",
-        "2026-12-02T01:49:24.244Z"
+        "2026-12-02T02:35:13.378Z",
+        "2026-12-02T02:39:36.196Z"
       ],
       "mobile": {
         "ok_runs": 5,
         "fail_runs": 0,
+        "report_html": "reports/46796131747/6elements-mobile.html",
         "runs": [
           {
             "run": "mobile-run-1",
-            "score": 29,
-            "fcp_s": 7.96,
-            "lcp_s": 17.4,
-            "cls": 0.053,
-            "tbt_ms": 1379,
-            "si_s": 15.35,
-            "ttfb_ms": 1015,
+            "score": 30,
+            "fcp_s": 5.88,
+            "lcp_s": 7.98,
+            "cls": 0.047,
+            "tbt_ms": 1460,
+            "si_s": 14.98,
+            "ttfb_ms": 755,
             "mb": 4.72,
             "acc": 81,
             "bp": 57,
@@ -4082,177 +4121,177 @@
           },
           {
             "run": "mobile-run-2",
-            "score": 37,
-            "fcp_s": 6.49,
-            "lcp_s": 9.41,
-            "cls": 0.05,
-            "tbt_ms": 758,
-            "si_s": 16.59,
-            "ttfb_ms": 988,
-            "mb": 4.75,
+            "score": 42,
+            "fcp_s": 7.7,
+            "lcp_s": 12.03,
+            "cls": 0.048,
+            "tbt_ms": 497,
+            "si_s": 16.87,
+            "ttfb_ms": 801,
+            "mb": 6.77,
             "acc": 81,
             "bp": 57,
             "seo": 92
           },
           {
             "run": "mobile-run-3",
-            "score": 37,
-            "fcp_s": 5.99,
-            "lcp_s": 7.79,
-            "cls": 0.063,
-            "tbt_ms": 752,
-            "si_s": 13.29,
-            "ttfb_ms": 1026,
-            "mb": 4.71,
+            "score": 42,
+            "fcp_s": 5.22,
+            "lcp_s": 7.75,
+            "cls": 0.047,
+            "tbt_ms": 580,
+            "si_s": 15.54,
+            "ttfb_ms": 758,
+            "mb": 6.76,
             "acc": 81,
             "bp": 57,
             "seo": 92
           },
           {
             "run": "mobile-run-4",
-            "score": 35,
-            "fcp_s": 4.51,
-            "lcp_s": 8.85,
-            "cls": 0.055,
-            "tbt_ms": 969,
-            "si_s": 13.6,
-            "ttfb_ms": 1153,
-            "mb": 6.83,
+            "score": 46,
+            "fcp_s": 4.24,
+            "lcp_s": 9.2,
+            "cls": 0.052,
+            "tbt_ms": 450,
+            "si_s": 16.54,
+            "ttfb_ms": 769,
+            "mb": 6.82,
             "acc": 81,
             "bp": 57,
             "seo": 92
           },
           {
             "run": "mobile-run-5",
-            "score": 34,
-            "fcp_s": 8.15,
-            "lcp_s": 14.74,
+            "score": 44,
+            "fcp_s": 4.04,
+            "lcp_s": 6.76,
             "cls": 0.051,
-            "tbt_ms": 903,
-            "si_s": 18.24,
-            "ttfb_ms": 1139,
-            "mb": 4.71,
+            "tbt_ms": 584,
+            "si_s": 14.89,
+            "ttfb_ms": 761,
+            "mb": 6.77,
             "acc": 81,
             "bp": 57,
             "seo": 92
           }
         ],
         "score": {
-          "median": 35,
-          "min": 29,
-          "max": 37,
+          "median": 42,
+          "min": 30,
+          "max": 46,
           "n": 5,
           "values": [
-            29,
-            34,
-            35,
-            37,
-            37
+            30,
+            42,
+            42,
+            44,
+            46
           ]
         },
         "fcp_s": {
-          "median": 6.49,
-          "min": 4.51,
-          "max": 8.15,
+          "median": 5.22,
+          "min": 4.04,
+          "max": 7.7,
           "n": 5,
           "values": [
-            4.51,
-            5.99,
-            6.49,
-            7.96,
-            8.15
+            4.04,
+            4.24,
+            5.22,
+            5.88,
+            7.7
           ]
         },
         "lcp_s": {
-          "median": 9.41,
-          "min": 7.79,
-          "max": 17.4,
+          "median": 7.98,
+          "min": 6.76,
+          "max": 12.03,
           "n": 5,
           "values": [
-            7.79,
-            8.85,
-            9.41,
-            14.74,
-            17.4
+            6.76,
+            7.75,
+            7.98,
+            9.2,
+            12.03
           ]
         },
         "cls": {
-          "median": 0.053,
-          "min": 0.05,
-          "max": 0.063,
+          "median": 0.048,
+          "min": 0.047,
+          "max": 0.052,
           "n": 5,
           "values": [
-            0.05,
+            0.047,
+            0.047,
+            0.048,
             0.051,
-            0.053,
-            0.055,
-            0.063
+            0.052
           ]
         },
         "tbt_ms": {
-          "median": 903,
-          "min": 752,
-          "max": 1379,
+          "median": 580,
+          "min": 450,
+          "max": 1460,
           "n": 5,
           "values": [
-            752,
-            758,
-            903,
-            969,
-            1379
+            450,
+            497,
+            580,
+            584,
+            1460
           ]
         },
         "si_s": {
-          "median": 15.35,
-          "min": 13.29,
-          "max": 18.24,
+          "median": 15.54,
+          "min": 14.89,
+          "max": 16.87,
           "n": 5,
           "values": [
-            13.29,
-            13.6,
-            15.35,
-            16.59,
-            18.24
+            14.89,
+            14.98,
+            15.54,
+            16.54,
+            16.87
           ]
         },
         "ttfb_ms": {
-          "median": 1026,
-          "min": 988,
-          "max": 1153,
+          "median": 761,
+          "min": 755,
+          "max": 801,
           "n": 5,
           "values": [
-            988,
-            1015,
-            1026,
-            1139,
-            1153
+            755,
+            758,
+            761,
+            769,
+            801
           ]
         },
         "mb": {
-          "median": 4.72,
-          "min": 4.71,
-          "max": 6.83,
+          "median": 6.77,
+          "min": 4.72,
+          "max": 6.82,
           "n": 5,
           "values": [
-            4.71,
-            4.71,
             4.72,
-            4.75,
-            6.83
+            6.76,
+            6.77,
+            6.77,
+            6.82
           ]
         },
         "categories": {
           "performance": {
-            "median": 35,
-            "min": 29,
-            "max": 37,
+            "median": 42,
+            "min": 30,
+            "max": 46,
             "n": 5,
             "values": [
-              29,
-              34,
-              35,
-              37,
-              37
+              30,
+              42,
+              42,
+              44,
+              46
             ]
           },
           "accessibility": {
@@ -4300,24 +4339,42 @@
             {
               "id": "redirects",
               "title": "Avoid multiple page redirects",
-              "summary": "Est savings of 2,190 ms",
+              "summary": "Est savings of 1,860 ms",
               "score": 0,
-              "impact_ms": 2194,
+              "impact_ms": 1860,
               "impact_kb": 0,
               "items_count": 2,
               "why": "Visitors landing on the initial URL are bounced to another address before downloading begins, adding a full wasted network round-trip on mobile data.",
               "howto": "Point DNS, Cloudflare rules, and canonical WordPress Home/Site URL settings directly to the final destination domain without multi-hop www redirects.",
               "examples": [
-                "www.6elementshairspa.com/ (~2,194 ms)",
+                "www.6elementshairspa.com/ (~1,860 ms)",
                 "6elementshairspa.com/"
+              ]
+            },
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 670 KiB",
+              "score": 0,
+              "impact_ms": 750,
+              "impact_kb": 670,
+              "items_count": 11,
+              "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
+              "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
+              "examples": [
+                "static.hotjar.com/.../1300354-f42f6f2b.js (~116 KiB)",
+                "6elementshairspa.com/6eAna...erWNGAlotOd4QQGNWE6H2ACXD (~77 KiB)",
+                "6elementshairspa.com/6eAnalytics (~75 KiB)",
+                "6elementshairspa.com/6eAna...IYXEE2PYwaCToOEaapU5jZJcM (~71 KiB)",
+                "analytics.tiktok.com/.../main.MTUyMzg1YjAxMA.js (~59 KiB)"
               ]
             },
             {
               "id": "server-response-time",
               "title": "Reduce initial server response time",
-              "summary": "Root document took 1,150 ms",
+              "summary": "Root document took 760 ms",
               "score": 0,
-              "impact_ms": 1053,
+              "impact_ms": 658,
               "impact_kb": 0,
               "items_count": 1,
               "why": "The web server takes too long to send the first HTML byte, usually because public homepage HTML is rebuilt dynamically by WordPress on every cold visit.",
@@ -4327,39 +4384,21 @@
               ]
             },
             {
-              "id": "unused-javascript",
-              "title": "Reduce unused JavaScript",
-              "summary": "Est savings of 665 KiB",
-              "score": 0,
-              "impact_ms": 900,
-              "impact_kb": 665,
-              "items_count": 11,
-              "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
-              "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
-              "examples": [
-                "static.hotjar.com/.../1300354-f42f6f2b.js (~110 KiB)",
-                "6elementshairspa.com/6eAna...erWNGAlotOd4QQGNWE6H2ACXD (~77 KiB)",
-                "6elementshairspa.com/6eAnalytics (~75 KiB)",
-                "6elementshairspa.com/6eAna...IYXEE2PYwaCToOEaapU5jZJcM (~70 KiB)",
-                "analytics.tiktok.com/.../main.MTUyMzg1YjAxMA.js (~61 KiB)"
-              ]
-            },
-            {
               "id": "render-blocking-resources",
               "title": "Eliminate render-blocking resources",
               "summary": "Est savings of 470 ms",
               "score": 0,
-              "impact_ms": 472,
+              "impact_ms": 473,
               "impact_kb": 0,
               "items_count": 9,
               "why": "Browsers must finish downloading these stylesheets and scripts before drawing the top of the page, leaving visitors looking at a blank screen.",
               "howto": "Defer non-critical JavaScript (such as sliders, Maps, and lightbox popups), inline tiny above-the-fold CSS, and trim Google Fonts weights loaded in <head>.",
               "examples": [
-                "6elementshairspa.com/.../script.min.js (~772 ms)",
-                "6elementshairspa.com/.../d...e7b44c9542a975f11d999.css (~622 ms)",
-                "6elementshairspa.com/.../forminator-icons.min.css (~472 ms)",
-                "6elementshairspa.com/.../f...orm-material.base.min.css (~772 ms)",
-                "6elementshairspa.com/.../f...orm-material.full.min.css (~772 ms)"
+                "6elementshairspa.com/.../forminator-grid.open.min.css (~468 ms)",
+                "6elementshairspa.com/.../f...orm-material.full.min.css (~318 ms)",
+                "6elementshairspa.com/.../f...-material.select2.min.css (~168 ms)",
+                "6elementshairspa.com/.../forminator-utilities.min.css (~468 ms)",
+                "6elementshairspa.com/.../intlTelInput.min.css (~168 ms)"
               ]
             },
             {
@@ -4383,11 +4422,11 @@
             {
               "id": "offscreen-images",
               "title": "Defer offscreen images",
-              "summary": "Est savings of 452 KiB",
+              "summary": "Est savings of 390 KiB",
               "score": 50,
               "impact_ms": 0,
-              "impact_kb": 452,
-              "items_count": 14,
+              "impact_kb": 390,
+              "items_count": 10,
               "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
               "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
               "examples": [
@@ -4627,194 +4666,195 @@
       "desktop": {
         "ok_runs": 5,
         "fail_runs": 0,
+        "report_html": "reports/46796131747/6elements-desktop.html",
         "runs": [
           {
             "run": "desktop-run-1",
-            "score": 69,
-            "fcp_s": 2.13,
-            "lcp_s": 2.62,
+            "score": 70,
+            "fcp_s": 2.0,
+            "lcp_s": 2.63,
             "cls": 0.007,
-            "tbt_ms": 62,
-            "si_s": 4.65,
-            "ttfb_ms": 989,
-            "mb": 5.5,
+            "tbt_ms": 6,
+            "si_s": 4.02,
+            "ttfb_ms": 771,
+            "mb": 5.43,
             "acc": 84,
             "bp": 59,
             "seo": 92
           },
           {
             "run": "desktop-run-2",
-            "score": 68,
-            "fcp_s": 2.19,
-            "lcp_s": 2.69,
-            "cls": 0.007,
-            "tbt_ms": 18,
-            "si_s": 4.7,
-            "ttfb_ms": 987,
-            "mb": 5.49,
+            "score": 71,
+            "fcp_s": 1.87,
+            "lcp_s": 2.52,
+            "cls": 0.009,
+            "tbt_ms": 11,
+            "si_s": 4.31,
+            "ttfb_ms": 773,
+            "mb": 5.47,
             "acc": 84,
             "bp": 59,
             "seo": 92
           },
           {
             "run": "desktop-run-3",
-            "score": 66,
-            "fcp_s": 2.33,
-            "lcp_s": 2.96,
-            "cls": 0.009,
-            "tbt_ms": 29,
-            "si_s": 4.42,
-            "ttfb_ms": 1030,
-            "mb": 5.45,
+            "score": 71,
+            "fcp_s": 1.98,
+            "lcp_s": 2.49,
+            "cls": 0.01,
+            "tbt_ms": 2,
+            "si_s": 4.15,
+            "ttfb_ms": 801,
+            "mb": 5.46,
             "acc": 84,
             "bp": 59,
             "seo": 92
           },
           {
             "run": "desktop-run-4",
-            "score": 57,
-            "fcp_s": 4.43,
-            "lcp_s": 4.94,
-            "cls": 0.007,
-            "tbt_ms": 12,
-            "si_s": 6.89,
-            "ttfb_ms": 1011,
-            "mb": 4.61,
+            "score": 71,
+            "fcp_s": 1.91,
+            "lcp_s": 2.52,
+            "cls": 0.01,
+            "tbt_ms": 8,
+            "si_s": 4.26,
+            "ttfb_ms": 783,
+            "mb": 5.47,
             "acc": 84,
             "bp": 59,
             "seo": 92
           },
           {
             "run": "desktop-run-5",
-            "score": 55,
-            "fcp_s": 6.93,
-            "lcp_s": 7.52,
-            "cls": 0.008,
-            "tbt_ms": 28,
-            "si_s": 9.25,
-            "ttfb_ms": 991,
-            "mb": 5.49,
+            "score": 66,
+            "fcp_s": 2.07,
+            "lcp_s": 3.26,
+            "cls": 0.01,
+            "tbt_ms": 6,
+            "si_s": 4.22,
+            "ttfb_ms": 761,
+            "mb": 5.43,
             "acc": 84,
             "bp": 59,
             "seo": 92
           }
         ],
         "score": {
-          "median": 66,
-          "min": 55,
-          "max": 69,
+          "median": 71,
+          "min": 66,
+          "max": 71,
           "n": 5,
           "values": [
-            55,
-            57,
             66,
-            68,
-            69
+            70,
+            71,
+            71,
+            71
           ]
         },
         "fcp_s": {
-          "median": 2.33,
-          "min": 2.13,
-          "max": 6.93,
+          "median": 1.98,
+          "min": 1.87,
+          "max": 2.07,
           "n": 5,
           "values": [
-            2.13,
-            2.19,
-            2.33,
-            4.43,
-            6.93
+            1.87,
+            1.91,
+            1.98,
+            2.0,
+            2.07
           ]
         },
         "lcp_s": {
-          "median": 2.96,
-          "min": 2.62,
-          "max": 7.52,
+          "median": 2.52,
+          "min": 2.49,
+          "max": 3.26,
           "n": 5,
           "values": [
-            2.62,
-            2.69,
-            2.96,
-            4.94,
-            7.52
+            2.49,
+            2.52,
+            2.52,
+            2.63,
+            3.26
           ]
         },
         "cls": {
-          "median": 0.007,
+          "median": 0.01,
           "min": 0.007,
-          "max": 0.009,
+          "max": 0.01,
           "n": 5,
           "values": [
             0.007,
-            0.007,
-            0.007,
-            0.008,
-            0.009
+            0.009,
+            0.01,
+            0.01,
+            0.01
           ]
         },
         "tbt_ms": {
-          "median": 28,
-          "min": 12,
-          "max": 62,
+          "median": 6,
+          "min": 2,
+          "max": 11,
           "n": 5,
           "values": [
-            12,
-            18,
-            28,
-            29,
-            62
+            2,
+            6,
+            6,
+            8,
+            11
           ]
         },
         "si_s": {
-          "median": 4.7,
-          "min": 4.42,
-          "max": 9.25,
+          "median": 4.22,
+          "min": 4.02,
+          "max": 4.31,
           "n": 5,
           "values": [
-            4.42,
-            4.65,
-            4.7,
-            6.89,
-            9.25
+            4.02,
+            4.15,
+            4.22,
+            4.26,
+            4.31
           ]
         },
         "ttfb_ms": {
-          "median": 991,
-          "min": 987,
-          "max": 1030,
+          "median": 773,
+          "min": 761,
+          "max": 801,
           "n": 5,
           "values": [
-            987,
-            989,
-            991,
-            1011,
-            1030
+            761,
+            771,
+            773,
+            783,
+            801
           ]
         },
         "mb": {
-          "median": 5.49,
-          "min": 4.61,
-          "max": 5.5,
+          "median": 5.46,
+          "min": 5.43,
+          "max": 5.47,
           "n": 5,
           "values": [
-            4.61,
-            5.45,
-            5.49,
-            5.49,
-            5.5
+            5.43,
+            5.43,
+            5.46,
+            5.47,
+            5.47
           ]
         },
         "categories": {
           "performance": {
-            "median": 66,
-            "min": 55,
-            "max": 69,
+            "median": 71,
+            "min": 66,
+            "max": 71,
             "n": 5,
             "values": [
-              55,
-              57,
               66,
-              68,
-              69
+              70,
+              71,
+              71,
+              71
             ]
           },
           "accessibility": {
@@ -4862,24 +4902,24 @@
             {
               "id": "redirects",
               "title": "Avoid multiple page redirects",
-              "summary": "Est savings of 1,610 ms",
+              "summary": "Est savings of 1,300 ms",
               "score": 0,
-              "impact_ms": 1614,
+              "impact_ms": 1299,
               "impact_kb": 0,
               "items_count": 2,
               "why": "Visitors landing on the initial URL are bounced to another address before downloading begins, adding a full wasted network round-trip on mobile data.",
               "howto": "Point DNS, Cloudflare rules, and canonical WordPress Home/Site URL settings directly to the final destination domain without multi-hop www redirects.",
               "examples": [
-                "www.6elementshairspa.com/ (~1,614 ms)",
+                "www.6elementshairspa.com/ (~1,299 ms)",
                 "6elementshairspa.com/"
               ]
             },
             {
               "id": "server-response-time",
               "title": "Reduce initial server response time",
-              "summary": "Root document took 1,030 ms",
+              "summary": "Root document took 770 ms",
               "score": 0,
-              "impact_ms": 930,
+              "impact_ms": 673,
               "impact_kb": 0,
               "items_count": 1,
               "why": "The web server takes too long to send the first HTML byte, usually because public homepage HTML is rebuilt dynamically by WordPress on every cold visit.",
@@ -4891,37 +4931,37 @@
             {
               "id": "render-blocking-resources",
               "title": "Eliminate render-blocking resources",
-              "summary": "Est savings of 160 ms",
+              "summary": "Est savings of 100 ms",
               "score": 0,
-              "impact_ms": 159,
+              "impact_ms": 98,
               "impact_kb": 0,
               "items_count": 9,
               "why": "Browsers must finish downloading these stylesheets and scripts before drawing the top of the page, leaving visitors looking at a blank screen.",
               "howto": "Defer non-critical JavaScript (such as sliders, Maps, and lightbox popups), inline tiny above-the-fold CSS, and trim Google Fonts weights loaded in <head>.",
               "examples": [
-                "6elementshairspa.com/.../intlTelInput.min.css (~159 ms)",
-                "6elementshairspa.com/.../d...e7b44c9542a975f11d999.css (~200 ms)",
-                "6elementshairspa.com/.../forminator-icons.min.css (~159 ms)",
-                "6elementshairspa.com/.../f...orm-material.full.min.css (~200 ms)",
-                "6elementshairspa.com/.../forminator-grid.open.min.css (~159 ms)"
+                "6elementshairspa.com/.../f...orm-material.full.min.css (~175 ms)",
+                "6elementshairspa.com/.../f...-material.select2.min.css (~135 ms)",
+                "6elementshairspa.com/.../forminator-icons.min.css (~135 ms)",
+                "6elementshairspa.com/.../d...e7b44c9542a975f11d999.css (~175 ms)",
+                "6elementshairspa.com/.../f...orm-material.base.min.css (~215 ms)"
               ]
             },
             {
               "id": "unused-javascript",
               "title": "Reduce unused JavaScript",
-              "summary": "Est savings of 665 KiB",
+              "summary": "Est savings of 668 KiB",
               "score": 0,
-              "impact_ms": 130,
-              "impact_kb": 665,
+              "impact_ms": 80,
+              "impact_kb": 668,
               "items_count": 11,
               "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
               "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
               "examples": [
-                "static.hotjar.com/.../1300354-f42f6f2b.js (~110 KiB)",
+                "static.hotjar.com/.../1300354-f42f6f2b.js (~115 KiB)",
                 "6elementshairspa.com/6eAna...erWNGAlotOd4QQGNWE6H2ACXD (~77 KiB)",
                 "6elementshairspa.com/6eAnalytics (~75 KiB)",
                 "6elementshairspa.com/6eAna...IYXEE2PYwaCToOEaapU5jZJcM (~70 KiB)",
-                "analytics.tiktok.com/.../main.MTUyMzg1YjAxMA.js (~61 KiB)"
+                "analytics.tiktok.com/.../main.MTUyMzg1YjAxMA.js (~60 KiB)"
               ]
             },
             {
@@ -5103,8 +5143,8 @@
               "howto": "Audit marketing tags (Google Ads, TikTok, Facebook, chat widgets) and migrate essential tracking to first-party or consented loading.",
               "examples": [
                 "analytics.tiktok.com/.../events.js",
-                "www.facebook.com/tr",
-                "googleads.g.doubleclick.net/.../17303740452"
+                "googleads.g.doubleclick.net/.../17303740452",
+                "www.facebook.com/tr"
               ]
             },
             {
@@ -5118,7 +5158,7 @@
               "why": "Chrome DevTools flagged browser compatibility, cookie, or resource policy warnings during page load.",
               "howto": "Review the flagged ad/cookie/CORS sources listed below and align cookie attributes (`SameSite=None; Secure`) or remove unused trackers.",
               "examples": [
-                "Cookie: analytics.tiktok.com/.../events.js, analytics.tiktok.com/.../main.MTUyMzg1YjAxMA.js"
+                "Cookie: analytics.tiktok.com/.../events.js, googleads.g.doubleclick.net/.../17303740452"
               ]
             },
             {
@@ -5152,7 +5192,7 @@
           ]
         },
         "finding_counts": {
-          "performance": 15,
+          "performance": 14,
           "accessibility": 5,
           "best_practices": 4,
           "seo": 1
