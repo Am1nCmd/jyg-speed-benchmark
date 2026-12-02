@@ -1,0 +1,4583 @@
+{
+  "run_id": "46773216615",
+  "run_url": "https://github.com/Am1nCmd/jyg-speed-benchmark/actions/runs/46773216615",
+  "pages_url": "https://am1ncmd.github.io/jyg-speed-benchmark/",
+  "measured_at_utc": "2026-12-02 00:02 UTC",
+  "period_label": "December 2026",
+  "trigger": "workflow_dispatch",
+  "lighthouse_version": "12.8.2",
+  "total_ok_runs": 48,
+  "total_fail_runs": 2,
+  "sites": [
+    {
+      "slug": "jeanyipgroup",
+      "name": "Jean Yip Group",
+      "domain": "jeanyipgroup.com",
+      "lighthouse_version": "12.8.2",
+      "fetch_range": [
+        "2026-12-01T23:49:25.244Z",
+        "2026-12-01T23:53:32.822Z"
+      ],
+      "mobile": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "runs": [
+          {
+            "run": "mobile-run-1",
+            "score": 26,
+            "fcp_s": 7.41,
+            "lcp_s": 7.68,
+            "cls": 0,
+            "tbt_ms": 4840,
+            "si_s": 16.87,
+            "ttfb_ms": 2089,
+            "mb": 5.57,
+            "acc": 85,
+            "bp": 57,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-2",
+            "score": 28,
+            "fcp_s": 6.11,
+            "lcp_s": 7.76,
+            "cls": 0,
+            "tbt_ms": 2480,
+            "si_s": 12.33,
+            "ttfb_ms": 2068,
+            "mb": 5.62,
+            "acc": 85,
+            "bp": 54,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-3",
+            "score": 28,
+            "fcp_s": 6.23,
+            "lcp_s": 7.48,
+            "cls": 0,
+            "tbt_ms": 2320,
+            "si_s": 12.9,
+            "ttfb_ms": 2086,
+            "mb": 5.02,
+            "acc": 85,
+            "bp": 57,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-4",
+            "score": 30,
+            "fcp_s": 10.13,
+            "lcp_s": 15.1,
+            "cls": 0,
+            "tbt_ms": 1319,
+            "si_s": 17.15,
+            "ttfb_ms": 1576,
+            "mb": 4.92,
+            "acc": 85,
+            "bp": 54,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-5",
+            "score": 30,
+            "fcp_s": 5.82,
+            "lcp_s": 6.6,
+            "cls": 0,
+            "tbt_ms": 2183,
+            "si_s": 11.76,
+            "ttfb_ms": 2073,
+            "mb": 4.92,
+            "acc": 85,
+            "bp": 54,
+            "seo": 92
+          }
+        ],
+        "score": {
+          "median": 28,
+          "min": 26,
+          "max": 30,
+          "n": 5,
+          "values": [
+            26,
+            28,
+            28,
+            30,
+            30
+          ]
+        },
+        "fcp_s": {
+          "median": 6.23,
+          "min": 5.82,
+          "max": 10.13,
+          "n": 5,
+          "values": [
+            5.82,
+            6.11,
+            6.23,
+            7.41,
+            10.13
+          ]
+        },
+        "lcp_s": {
+          "median": 7.68,
+          "min": 6.6,
+          "max": 15.1,
+          "n": 5,
+          "values": [
+            6.6,
+            7.48,
+            7.68,
+            7.76,
+            15.1
+          ]
+        },
+        "cls": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "n": 5,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "tbt_ms": {
+          "median": 2320,
+          "min": 1319,
+          "max": 4840,
+          "n": 5,
+          "values": [
+            1319,
+            2183,
+            2320,
+            2480,
+            4840
+          ]
+        },
+        "si_s": {
+          "median": 12.9,
+          "min": 11.76,
+          "max": 17.15,
+          "n": 5,
+          "values": [
+            11.76,
+            12.33,
+            12.9,
+            16.87,
+            17.15
+          ]
+        },
+        "ttfb_ms": {
+          "median": 2073,
+          "min": 1576,
+          "max": 2089,
+          "n": 5,
+          "values": [
+            1576,
+            2068,
+            2073,
+            2086,
+            2089
+          ]
+        },
+        "mb": {
+          "median": 5.02,
+          "min": 4.92,
+          "max": 5.62,
+          "n": 5,
+          "values": [
+            4.92,
+            4.92,
+            5.02,
+            5.57,
+            5.62
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 28,
+            "min": 26,
+            "max": 30,
+            "n": 5,
+            "values": [
+              26,
+              28,
+              28,
+              30,
+              30
+            ]
+          },
+          "accessibility": {
+            "median": 85,
+            "min": 85,
+            "max": 85,
+            "n": 5,
+            "values": [
+              85,
+              85,
+              85,
+              85,
+              85
+            ]
+          },
+          "best_practices": {
+            "median": 54,
+            "min": 54,
+            "max": 57,
+            "n": 5,
+            "values": [
+              54,
+              54,
+              54,
+              57,
+              57
+            ]
+          },
+          "seo": {
+            "median": 92,
+            "min": 92,
+            "max": 92,
+            "n": 5,
+            "values": [
+              92,
+              92,
+              92,
+              92,
+              92
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "render-blocking-resources",
+              "title": "Eliminate render-blocking resources",
+              "summary": "Est savings of 4,220 ms",
+              "score": 0,
+              "impact_ms": 4223,
+              "impact_kb": 0,
+              "items_count": 46,
+              "examples": [
+                "jeanyipgroup.com/.../dynamic-mobmenu.css (~176 ms)",
+                "maps.googleapis.com/.../js (~4,675 ms)",
+                "fonts.googleapis.com/css (~928 ms)"
+              ]
+            },
+            {
+              "id": "server-response-time",
+              "title": "Reduce initial server response time",
+              "summary": "Root document took 2,090 ms",
+              "score": 0,
+              "impact_ms": 1986,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": [
+                "jeanyipgroup.com/"
+              ]
+            },
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 867 KiB",
+              "score": 0,
+              "impact_ms": 1290,
+              "impact_kb": 867,
+              "items_count": 15,
+              "examples": [
+                "static.hotjar.com/.../1300354-f42f6f2b.js (~116 KiB)",
+                "jeanyipgroup.com/.../rs6.min.js (~104 KiB)",
+                "jeanyipgroup.com/jygAnalyt...zn0P0oH0pnKWgUDFtYq7cQVTM (~82 KiB)"
+              ]
+            },
+            {
+              "id": "unused-css-rules",
+              "title": "Reduce unused CSS",
+              "summary": "Est savings of 129 KiB",
+              "score": 0,
+              "impact_ms": 670,
+              "impact_kb": 129,
+              "items_count": 6,
+              "examples": [
+                "jeanyipgroup.com/.../js_composer.min.css (~45 KiB)",
+                "jeanyipgroup.com/.../style.css (~28 KiB)",
+                "/* ///////////////////////...g *  */html {  scrol\u2026 } \u2026 (~17 KiB)"
+              ]
+            },
+            {
+              "id": "uses-rel-preconnect",
+              "title": "Preconnect to required origins",
+              "summary": "Est savings of 330 ms",
+              "score": 0,
+              "impact_ms": 335,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": [
+                "maps.googleapis.com/ (~335 ms)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 682 KiB",
+              "score": 0,
+              "impact_ms": 170,
+              "impact_kb": 682,
+              "items_count": 24,
+              "examples": [
+                "jeanyipgroup.com/.../bg-3-testimo-1.jpg (~99 KiB)",
+                "jeanyipgroup.com/.../Classic-Pedicure.jpg (~77 KiB)",
+                "jeanyipgroup.com/.../Jean-Yip-Beauty.jpg (~72 KiB)"
+              ]
+            },
+            {
+              "id": "unminified-css",
+              "title": "Minify CSS",
+              "summary": "Est savings of 13 KiB",
+              "score": 0,
+              "impact_ms": 140,
+              "impact_kb": 13,
+              "items_count": 2,
+              "examples": [
+                "jeanyipgroup.com/.../style.css (~10 KiB)",
+                "jeanyipgroup.com/.../plugin.css (~3 KiB)"
+              ]
+            },
+            {
+              "id": "modern-image-formats",
+              "title": "Serve images in next-gen formats",
+              "summary": "Est savings of 366 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 366,
+              "items_count": 11,
+              "examples": [
+                "jeanyipgroup.com/.../homebaner-hairspa.jpg (~94 KiB)",
+                "jeanyipgroup.com/.../bg-3-testimo-1.jpg (~57 KiB)",
+                "jeanyipgroup.com/.../Jean-Yip-Beauty.jpg (~45 KiB)"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "frame-title",
+              "title": "`<frame>` or `<iframe>` elements do not have a title",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": [
+                "<iframe loading=\"lazy\" width=\"100%\" height=\"260px\" src=\"https://..."
+              ]
+            },
+            {
+              "id": "link-name",
+              "title": "Links do not have a discernible name",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 9,
+              "examples": [
+                "<a target=\"_self\" href=\"//jeanyipgroup.com/beauty/\" style=\"touch...",
+                "<a class=\"simple-ajax-popup-align-top\" href=\"https://jeanyipgrou..."
+              ]
+            },
+            {
+              "id": "list",
+              "title": "Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": [
+                "<ul class=\"owl-carousel client__slides owl-theme\" data-visible=\"..."
+              ]
+            },
+            {
+              "id": "listitem",
+              "title": "List items (`<li>`) are not contained within `<ul>`, `<ol>` or `<menu>` parent elements.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 7,
+              "examples": [
+                "<li>"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "deprecations",
+              "title": "Uses deprecated APIs",
+              "summary": "2 warnings found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": []
+            },
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "7 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 7,
+              "examples": [
+                "bzrcdn.openai.com/sdk/oaiq.min.js",
+                "analytics.tiktok.com/.../events.js",
+                "googleads.g.doubleclick.net/.../17086083265"
+              ]
+            },
+            {
+              "id": "image-size-responsive",
+              "title": "Serves images with low resolution",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": [
+                "jeanyipgroup.com/.../jeanyip-logo.png.webp"
+              ]
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": []
+            },
+            {
+              "id": "valid-source-maps",
+              "title": "Missing source maps for large first-party JavaScript",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "examples": []
+            }
+          ],
+          "seo": [
+            {
+              "id": "crawlable-anchors",
+              "title": "Links are not crawlable",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": [
+                "<a class=\"lb-cancel\">",
+                "<a class=\"lb-close\">"
+              ]
+            }
+          ]
+        },
+        "finding_counts": {
+          "performance": 22,
+          "accessibility": 4,
+          "best_practices": 5,
+          "seo": 1
+        }
+      },
+      "desktop": {
+        "ok_runs": 3,
+        "fail_runs": 2,
+        "runs": [
+          {
+            "run": "desktop-run-1",
+            "score": 74,
+            "fcp_s": 1.44,
+            "lcp_s": 1.64,
+            "cls": 0.003,
+            "tbt_ms": 208,
+            "si_s": 3.91,
+            "ttfb_ms": 1565,
+            "mb": 5.15,
+            "acc": 77,
+            "bp": 59,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-2",
+            "score": 76,
+            "fcp_s": 1.41,
+            "lcp_s": 1.68,
+            "cls": 0.003,
+            "tbt_ms": 170,
+            "si_s": 4.22,
+            "ttfb_ms": 2041,
+            "mb": 5.15,
+            "acc": 77,
+            "bp": 59,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-3",
+            "score": 66,
+            "fcp_s": 1.74,
+            "lcp_s": 2.71,
+            "cls": 0.003,
+            "tbt_ms": 151,
+            "si_s": 4.99,
+            "ttfb_ms": 3017,
+            "mb": 5.52,
+            "acc": 77,
+            "bp": 59,
+            "seo": 92
+          }
+        ],
+        "score": {
+          "median": 74,
+          "min": 66,
+          "max": 76,
+          "n": 3,
+          "values": [
+            66,
+            74,
+            76
+          ]
+        },
+        "fcp_s": {
+          "median": 1.44,
+          "min": 1.41,
+          "max": 1.74,
+          "n": 3,
+          "values": [
+            1.41,
+            1.44,
+            1.74
+          ]
+        },
+        "lcp_s": {
+          "median": 1.68,
+          "min": 1.64,
+          "max": 2.71,
+          "n": 3,
+          "values": [
+            1.64,
+            1.68,
+            2.71
+          ]
+        },
+        "cls": {
+          "median": 0.003,
+          "min": 0.003,
+          "max": 0.003,
+          "n": 3,
+          "values": [
+            0.003,
+            0.003,
+            0.003
+          ]
+        },
+        "tbt_ms": {
+          "median": 170,
+          "min": 151,
+          "max": 208,
+          "n": 3,
+          "values": [
+            151,
+            170,
+            208
+          ]
+        },
+        "si_s": {
+          "median": 4.22,
+          "min": 3.91,
+          "max": 4.99,
+          "n": 3,
+          "values": [
+            3.91,
+            4.22,
+            4.99
+          ]
+        },
+        "ttfb_ms": {
+          "median": 2041,
+          "min": 1565,
+          "max": 3017,
+          "n": 3,
+          "values": [
+            1565,
+            2041,
+            3017
+          ]
+        },
+        "mb": {
+          "median": 5.15,
+          "min": 5.15,
+          "max": 5.52,
+          "n": 3,
+          "values": [
+            5.15,
+            5.15,
+            5.52
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 74,
+            "min": 66,
+            "max": 76,
+            "n": 3,
+            "values": [
+              66,
+              74,
+              76
+            ]
+          },
+          "accessibility": {
+            "median": 77,
+            "min": 77,
+            "max": 77,
+            "n": 3,
+            "values": [
+              77,
+              77,
+              77
+            ]
+          },
+          "best_practices": {
+            "median": 59,
+            "min": 59,
+            "max": 59,
+            "n": 3,
+            "values": [
+              59,
+              59,
+              59
+            ]
+          },
+          "seo": {
+            "median": 92,
+            "min": 92,
+            "max": 92,
+            "n": 3,
+            "values": [
+              92,
+              92,
+              92
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "server-response-time",
+              "title": "Reduce initial server response time",
+              "summary": "Root document took 1,570 ms",
+              "score": 0,
+              "impact_ms": 1465,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": [
+                "jeanyipgroup.com/"
+              ]
+            },
+            {
+              "id": "render-blocking-resources",
+              "title": "Eliminate render-blocking resources",
+              "summary": "Est savings of 830 ms",
+              "score": 0,
+              "impact_ms": 831,
+              "impact_kb": 0,
+              "items_count": 46,
+              "examples": [
+                "jeanyipgroup.com/.../dynamic-mobmenu.css (~71 ms)",
+                "maps.googleapis.com/.../js (~899 ms)",
+                "jeanyipgroup.com/.../rs6.min.js (~407 ms)"
+              ]
+            },
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 854 KiB",
+              "score": 0,
+              "impact_ms": 180,
+              "impact_kb": 854,
+              "items_count": 15,
+              "examples": [
+                "jeanyipgroup.com/.../rs6.min.js (~104 KiB)",
+                "static.hotjar.com/.../1300354-f42f6f2b.js (~101 KiB)",
+                "jeanyipgroup.com/jygAnalyt...zn0P0oH0pnKWgUDFtYq7cQVTM (~83 KiB)"
+              ]
+            },
+            {
+              "id": "uses-rel-preconnect",
+              "title": "Preconnect to required origins",
+              "summary": "Est savings of 120 ms",
+              "score": 0,
+              "impact_ms": 116,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": [
+                "maps.googleapis.com/ (~116 ms)"
+              ]
+            },
+            {
+              "id": "unused-css-rules",
+              "title": "Reduce unused CSS",
+              "summary": "Est savings of 128 KiB",
+              "score": 0,
+              "impact_ms": 70,
+              "impact_kb": 128,
+              "items_count": 6,
+              "examples": [
+                "jeanyipgroup.com/.../js_composer.min.css (~45 KiB)",
+                "jeanyipgroup.com/.../style.css (~27 KiB)",
+                "/* ///////////////////////...g *  */html {  scrol\u2026 } \u2026 (~17 KiB)"
+              ]
+            },
+            {
+              "id": "unminified-css",
+              "title": "Minify CSS",
+              "summary": "Est savings of 13 KiB",
+              "score": 50,
+              "impact_ms": 10,
+              "impact_kb": 13,
+              "items_count": 2,
+              "examples": [
+                "jeanyipgroup.com/.../style.css (~10 KiB)",
+                "jeanyipgroup.com/.../plugin.css (~3 KiB)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 644 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 644,
+              "items_count": 19,
+              "examples": [
+                "jeanyipgroup.com/.../bg-3-testimo-1.jpg (~99 KiB)",
+                "jeanyipgroup.com/.../Classic-Pedicure.jpg (~77 KiB)",
+                "jeanyipgroup.com/.../Jean-Yip-Beauty.jpg (~72 KiB)"
+              ]
+            },
+            {
+              "id": "uses-responsive-images",
+              "title": "Properly size images",
+              "summary": "Est savings of 443 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 443,
+              "items_count": 22,
+              "examples": [
+                "jeanyipgroup.com/.../cover.webp (~47 KiB)",
+                "jeanyipgroup.com/.../Classic-Pedicure.jpg (~46 KiB)",
+                "jeanyipgroup.com/.../Jean-Yip-Beauty.jpg (~43 KiB)"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "frame-title",
+              "title": "`<frame>` or `<iframe>` elements do not have a title",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": [
+                "<iframe loading=\"lazy\" width=\"100%\" height=\"260px\" src=\"https://..."
+              ]
+            },
+            {
+              "id": "link-name",
+              "title": "Links do not have a discernible name",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 8,
+              "examples": [
+                "<a class=\"simple-ajax-popup-align-top\" href=\"https://jeanyipgrou..."
+              ]
+            },
+            {
+              "id": "list",
+              "title": "Lists do not contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": [
+                "<ul class=\"owl-carousel client__slides owl-theme\" data-visible=\"..."
+              ]
+            },
+            {
+              "id": "listitem",
+              "title": "List items (`<li>`) are not contained within `<ul>`, `<ol>` or `<menu>` parent elements.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 7,
+              "examples": [
+                "<li>"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "deprecations",
+              "title": "Uses deprecated APIs",
+              "summary": "2 warnings found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": []
+            },
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "7 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 7,
+              "examples": [
+                "bzrcdn.openai.com/sdk/oaiq.min.js",
+                "analytics.tiktok.com/.../events.js",
+                "googleads.g.doubleclick.net/.../17086083265"
+              ]
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": []
+            },
+            {
+              "id": "valid-source-maps",
+              "title": "Missing source maps for large first-party JavaScript",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "examples": []
+            }
+          ],
+          "seo": [
+            {
+              "id": "crawlable-anchors",
+              "title": "Links are not crawlable",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": [
+                "<a class=\"lb-cancel\">",
+                "<a class=\"lb-close\">"
+              ]
+            }
+          ]
+        },
+        "finding_counts": {
+          "performance": 22,
+          "accessibility": 4,
+          "best_practices": 4,
+          "seo": 1
+        }
+      }
+    },
+    {
+      "slug": "cherylw",
+      "name": "Cheryl W",
+      "domain": "cherylw.com.sg",
+      "lighthouse_version": "12.8.2",
+      "fetch_range": [
+        "2026-12-01T23:48:48.777Z",
+        "2026-12-01T23:51:27.562Z"
+      ],
+      "mobile": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "runs": [
+          {
+            "run": "mobile-run-1",
+            "score": 51,
+            "fcp_s": 1.48,
+            "lcp_s": 11.67,
+            "cls": 0.0,
+            "tbt_ms": 1164,
+            "si_s": 2.52,
+            "ttfb_ms": 53,
+            "mb": 1.52,
+            "acc": 92,
+            "bp": 57,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-2",
+            "score": 65,
+            "fcp_s": 2.34,
+            "lcp_s": 8.05,
+            "cls": 0.002,
+            "tbt_ms": 340,
+            "si_s": 2.34,
+            "ttfb_ms": 38,
+            "mb": 1.12,
+            "acc": 92,
+            "bp": 57,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-3",
+            "score": 57,
+            "fcp_s": 3.29,
+            "lcp_s": 9.2,
+            "cls": 0.002,
+            "tbt_ms": 442,
+            "si_s": 3.29,
+            "ttfb_ms": 39,
+            "mb": 1.12,
+            "acc": 92,
+            "bp": 57,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-4",
+            "score": 50,
+            "fcp_s": 1.28,
+            "lcp_s": 10.16,
+            "cls": 0.002,
+            "tbt_ms": 1318,
+            "si_s": 1.52,
+            "ttfb_ms": 34,
+            "mb": 1.51,
+            "acc": 92,
+            "bp": 57,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-5",
+            "score": 50,
+            "fcp_s": 1.28,
+            "lcp_s": 9.33,
+            "cls": 0.002,
+            "tbt_ms": 1303,
+            "si_s": 1.64,
+            "ttfb_ms": 38,
+            "mb": 1.51,
+            "acc": 92,
+            "bp": 57,
+            "seo": 100
+          }
+        ],
+        "score": {
+          "median": 51,
+          "min": 50,
+          "max": 65,
+          "n": 5,
+          "values": [
+            50,
+            50,
+            51,
+            57,
+            65
+          ]
+        },
+        "fcp_s": {
+          "median": 1.48,
+          "min": 1.28,
+          "max": 3.29,
+          "n": 5,
+          "values": [
+            1.28,
+            1.28,
+            1.48,
+            2.34,
+            3.29
+          ]
+        },
+        "lcp_s": {
+          "median": 9.33,
+          "min": 8.05,
+          "max": 11.67,
+          "n": 5,
+          "values": [
+            8.05,
+            9.2,
+            9.33,
+            10.16,
+            11.67
+          ]
+        },
+        "cls": {
+          "median": 0.002,
+          "min": 0.0,
+          "max": 0.002,
+          "n": 5,
+          "values": [
+            0.0,
+            0.002,
+            0.002,
+            0.002,
+            0.002
+          ]
+        },
+        "tbt_ms": {
+          "median": 1164,
+          "min": 340,
+          "max": 1318,
+          "n": 5,
+          "values": [
+            340,
+            442,
+            1164,
+            1303,
+            1318
+          ]
+        },
+        "si_s": {
+          "median": 2.34,
+          "min": 1.52,
+          "max": 3.29,
+          "n": 5,
+          "values": [
+            1.52,
+            1.64,
+            2.34,
+            2.52,
+            3.29
+          ]
+        },
+        "ttfb_ms": {
+          "median": 38,
+          "min": 34,
+          "max": 53,
+          "n": 5,
+          "values": [
+            34,
+            38,
+            38,
+            39,
+            53
+          ]
+        },
+        "mb": {
+          "median": 1.51,
+          "min": 1.12,
+          "max": 1.52,
+          "n": 5,
+          "values": [
+            1.12,
+            1.12,
+            1.51,
+            1.51,
+            1.52
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 51,
+            "min": 50,
+            "max": 65,
+            "n": 5,
+            "values": [
+              50,
+              50,
+              51,
+              57,
+              65
+            ]
+          },
+          "accessibility": {
+            "median": 92,
+            "min": 92,
+            "max": 92,
+            "n": 5,
+            "values": [
+              92,
+              92,
+              92,
+              92,
+              92
+            ]
+          },
+          "best_practices": {
+            "median": 57,
+            "min": 57,
+            "max": 57,
+            "n": 5,
+            "values": [
+              57,
+              57,
+              57,
+              57,
+              57
+            ]
+          },
+          "seo": {
+            "median": 100,
+            "min": 100,
+            "max": 100,
+            "n": 5,
+            "values": [
+              100,
+              100,
+              100,
+              100,
+              100
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 463 KiB",
+              "score": 0,
+              "impact_ms": 2250,
+              "impact_kb": 463,
+              "items_count": 6,
+              "examples": [
+                "static.hotjar.com/.../1300354-f42f6f2b.js (~129 KiB)",
+                "cherylw.com.sg/cwAnalytics (~92 KiB)",
+                "cherylw.com.sg/cwAnalytics...gCLDonIn0a9_rA69Ii_sZVL2Z (~85 KiB)"
+              ]
+            },
+            {
+              "id": "uses-rel-preconnect",
+              "title": "Preconnect to required origins",
+              "summary": "Est savings of 320 ms",
+              "score": 0,
+              "impact_ms": 324,
+              "impact_kb": 0,
+              "items_count": 9,
+              "examples": [
+                "googleads.g.doubleclick.net/ (~324 ms)",
+                "stats.g.doubleclick.net/ (~305 ms)",
+                "analytics.google.com/ (~305 ms)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 22 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 22,
+              "items_count": 8,
+              "examples": [
+                "connect.facebook.net/en_US/fbevents.js (~10 KiB)",
+                "static.cloudflareinsights....7e07294d87301792088814092 (~10 KiB)",
+                "static.hotjar.com/c/hotjar-6474910.js"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 11 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 11,
+              "items_count": 1,
+              "examples": [
+                "cherylw.com.sg/.../MyGoal_desktop_60.webp (~11 KiB)"
+              ]
+            },
+            {
+              "id": "dom-size",
+              "title": "Avoid an excessive DOM size",
+              "summary": "1,270 elements",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "examples": [
+                "<path d=\"M838 162C746 71 633 25 500 25 371 25 258 71 163 162 71 ...",
+                "<body class=\"home wp-singular page-template-default page page-id..."
+              ]
+            },
+            {
+              "id": "bootup-time",
+              "title": "Reduce JavaScript execution time",
+              "summary": "2.5 s",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 9,
+              "examples": [
+                "cherylw.com.sg/",
+                "Unattributable",
+                "cherylw.com.sg/cwAnalytics...G2wpLvb43hSvYQifxGB9gLvZk"
+              ]
+            },
+            {
+              "id": "mainthread-work-breakdown",
+              "title": "Minimize main-thread work",
+              "summary": "4.1 s",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 7,
+              "examples": []
+            },
+            {
+              "id": "third-party-summary",
+              "title": "Reduce the impact of third-party code",
+              "summary": "Third-party code blocked the main thread for 270 ms",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 8,
+              "examples": [
+                "Facebook (253 ms blocking)",
+                "Hotjar (15 ms blocking)",
+                "Cloudflare (23 ms main thread)"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "aria-command-name",
+              "title": "`button`, `link`, and `menuitem` elements do not have accessible names.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": [
+                "<div class=\"elementor-swiper-button elementor-swiper-button-prev...",
+                "<div class=\"elementor-swiper-button elementor-swiper-button-next..."
+              ]
+            },
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 20,
+              "examples": [
+                "<span class=\"elementor-button-text\">",
+                "<font class=\"color-gold\">",
+                "<h5 class=\"elementor-heading-title elementor-size-default\">"
+              ]
+            },
+            {
+              "id": "heading-order",
+              "title": "Heading elements are not in a sequentially-descending order",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 4,
+              "examples": [
+                "<h5 class=\"elementor-heading-title elementor-size-default\">"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "deprecations",
+              "title": "Uses deprecated APIs",
+              "summary": "2 warnings found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": []
+            },
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "2 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": [
+                "googleads.g.doubleclick.net/.../11093806642",
+                "www.facebook.com/tr"
+              ]
+            },
+            {
+              "id": "errors-in-console",
+              "title": "Browser errors were logged to the console",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": []
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": []
+            },
+            {
+              "id": "valid-source-maps",
+              "title": "Missing source maps for large first-party JavaScript",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": []
+            }
+          ],
+          "seo": []
+        },
+        "finding_counts": {
+          "performance": 10,
+          "accessibility": 3,
+          "best_practices": 5,
+          "seo": 0
+        }
+      },
+      "desktop": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "runs": [
+          {
+            "run": "desktop-run-1",
+            "score": 85,
+            "fcp_s": 0.55,
+            "lcp_s": 2.11,
+            "cls": 0.006,
+            "tbt_ms": 181,
+            "si_s": 0.74,
+            "ttfb_ms": 41,
+            "mb": 1.5,
+            "acc": 92,
+            "bp": 56,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-2",
+            "score": 96,
+            "fcp_s": 0.57,
+            "lcp_s": 1.11,
+            "cls": 0.003,
+            "tbt_ms": 132,
+            "si_s": 0.68,
+            "ttfb_ms": 41,
+            "mb": 1.5,
+            "acc": 92,
+            "bp": 56,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-3",
+            "score": 96,
+            "fcp_s": 0.53,
+            "lcp_s": 1.05,
+            "cls": 0.006,
+            "tbt_ms": 120,
+            "si_s": 0.62,
+            "ttfb_ms": 28,
+            "mb": 1.51,
+            "acc": 92,
+            "bp": 56,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-4",
+            "score": 98,
+            "fcp_s": 0.68,
+            "lcp_s": 1.03,
+            "cls": 0.006,
+            "tbt_ms": 79,
+            "si_s": 0.68,
+            "ttfb_ms": 34,
+            "mb": 1.5,
+            "acc": 92,
+            "bp": 56,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-5",
+            "score": 94,
+            "fcp_s": 0.55,
+            "lcp_s": 1.04,
+            "cls": 0.006,
+            "tbt_ms": 175,
+            "si_s": 0.68,
+            "ttfb_ms": 42,
+            "mb": 1.5,
+            "acc": 92,
+            "bp": 56,
+            "seo": 100
+          }
+        ],
+        "score": {
+          "median": 96,
+          "min": 85,
+          "max": 98,
+          "n": 5,
+          "values": [
+            85,
+            94,
+            96,
+            96,
+            98
+          ]
+        },
+        "fcp_s": {
+          "median": 0.55,
+          "min": 0.53,
+          "max": 0.68,
+          "n": 5,
+          "values": [
+            0.53,
+            0.55,
+            0.55,
+            0.57,
+            0.68
+          ]
+        },
+        "lcp_s": {
+          "median": 1.05,
+          "min": 1.03,
+          "max": 2.11,
+          "n": 5,
+          "values": [
+            1.03,
+            1.04,
+            1.05,
+            1.11,
+            2.11
+          ]
+        },
+        "cls": {
+          "median": 0.006,
+          "min": 0.003,
+          "max": 0.006,
+          "n": 5,
+          "values": [
+            0.003,
+            0.006,
+            0.006,
+            0.006,
+            0.006
+          ]
+        },
+        "tbt_ms": {
+          "median": 132,
+          "min": 79,
+          "max": 181,
+          "n": 5,
+          "values": [
+            79,
+            120,
+            132,
+            175,
+            181
+          ]
+        },
+        "si_s": {
+          "median": 0.68,
+          "min": 0.62,
+          "max": 0.74,
+          "n": 5,
+          "values": [
+            0.62,
+            0.68,
+            0.68,
+            0.68,
+            0.74
+          ]
+        },
+        "ttfb_ms": {
+          "median": 41,
+          "min": 28,
+          "max": 42,
+          "n": 5,
+          "values": [
+            28,
+            34,
+            41,
+            41,
+            42
+          ]
+        },
+        "mb": {
+          "median": 1.5,
+          "min": 1.5,
+          "max": 1.51,
+          "n": 5,
+          "values": [
+            1.5,
+            1.5,
+            1.5,
+            1.5,
+            1.51
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 96,
+            "min": 85,
+            "max": 98,
+            "n": 5,
+            "values": [
+              85,
+              94,
+              96,
+              96,
+              98
+            ]
+          },
+          "accessibility": {
+            "median": 92,
+            "min": 92,
+            "max": 92,
+            "n": 5,
+            "values": [
+              92,
+              92,
+              92,
+              92,
+              92
+            ]
+          },
+          "best_practices": {
+            "median": 56,
+            "min": 56,
+            "max": 56,
+            "n": 5,
+            "values": [
+              56,
+              56,
+              56,
+              56,
+              56
+            ]
+          },
+          "seo": {
+            "median": 100,
+            "min": 100,
+            "max": 100,
+            "n": 5,
+            "values": [
+              100,
+              100,
+              100,
+              100,
+              100
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 464 KiB",
+              "score": 0,
+              "impact_ms": 100,
+              "impact_kb": 464,
+              "items_count": 6,
+              "examples": [
+                "static.hotjar.com/.../1300354-f42f6f2b.js (~129 KiB)",
+                "cherylw.com.sg/cwAnalytics (~92 KiB)",
+                "cherylw.com.sg/cwAnalytics...DonIn0a9_rA69Ii_pBVdkIvZk (~85 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 22 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 22,
+              "items_count": 8,
+              "examples": [
+                "connect.facebook.net/en_US/fbevents.js (~10 KiB)",
+                "static.cloudflareinsights....7e07294d87301792088814092 (~10 KiB)",
+                "static.hotjar.com/c/hotjar-6474910.js"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 10 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 10,
+              "items_count": 1,
+              "examples": [
+                "cherylw.com.sg/.../CW-logo-sq-gold.png.webp (~10 KiB)"
+              ]
+            },
+            {
+              "id": "bf-cache",
+              "title": "Page prevented back/forward cache restoration",
+              "summary": "1 failure reason",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": []
+            },
+            {
+              "id": "uses-long-cache-ttl",
+              "title": "Serve static assets with an efficient cache policy",
+              "summary": "7 resources found",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 7,
+              "examples": [
+                "cherylw.com.sg/.../Poppins-Regular.ttf (~155 KiB)",
+                "cherylw.com.sg/.../lora-440ea47c.woff2 (~40 KiB)",
+                "cherylw.com.sg/.../lora-1ace0d36.woff2 (~38 KiB)"
+              ]
+            },
+            {
+              "id": "dom-size",
+              "title": "Avoid an excessive DOM size",
+              "summary": "1,270 elements",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "examples": [
+                "<path d=\"M838 162C746 71 633 25 500 25 371 25 258 71 163 162 71 ...",
+                "<body class=\"home wp-singular page-template-default page page-id..."
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "aria-command-name",
+              "title": "`button`, `link`, and `menuitem` elements do not have accessible names.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": [
+                "<div class=\"elementor-swiper-button elementor-swiper-button-prev...",
+                "<div class=\"elementor-swiper-button elementor-swiper-button-next..."
+              ]
+            },
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 22,
+              "examples": [
+                "<span class=\"elementor-button-text\">",
+                "<font class=\"color-gold\">",
+                "<h5 class=\"elementor-heading-title elementor-size-default\">"
+              ]
+            },
+            {
+              "id": "heading-order",
+              "title": "Heading elements are not in a sequentially-descending order",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "examples": [
+                "<h5 class=\"elementor-heading-title elementor-size-default\">"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "deprecations",
+              "title": "Uses deprecated APIs",
+              "summary": "2 warnings found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": []
+            },
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "2 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": [
+                "googleads.g.doubleclick.net/.../11093806642",
+                "www.facebook.com/tr"
+              ]
+            },
+            {
+              "id": "errors-in-console",
+              "title": "Browser errors were logged to the console",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": []
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": []
+            },
+            {
+              "id": "valid-source-maps",
+              "title": "Missing source maps for large first-party JavaScript",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": []
+            }
+          ],
+          "seo": []
+        },
+        "finding_counts": {
+          "performance": 6,
+          "accessibility": 3,
+          "best_practices": 5,
+          "seo": 0
+        }
+      }
+    },
+    {
+      "slug": "jymedicalaesthetics",
+      "name": "JY Medical Aesthetics",
+      "domain": "jymedicalaesthetics.com",
+      "lighthouse_version": "12.8.2",
+      "fetch_range": [
+        "2026-12-01T23:48:54.764Z",
+        "2026-12-01T23:52:20.677Z"
+      ],
+      "mobile": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "runs": [
+          {
+            "run": "mobile-run-1",
+            "score": 39,
+            "fcp_s": 6.97,
+            "lcp_s": 10.24,
+            "cls": 0,
+            "tbt_ms": 704,
+            "si_s": 8.79,
+            "ttfb_ms": 1370,
+            "mb": 4.47,
+            "acc": 91,
+            "bp": 79,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-2",
+            "score": 69,
+            "fcp_s": 3.24,
+            "lcp_s": 4.76,
+            "cls": 0,
+            "tbt_ms": 275,
+            "si_s": 4.46,
+            "ttfb_ms": 1481,
+            "mb": 3.12,
+            "acc": 91,
+            "bp": 75,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-3",
+            "score": 68,
+            "fcp_s": 2.95,
+            "lcp_s": 4.83,
+            "cls": 0,
+            "tbt_ms": 321,
+            "si_s": 4.38,
+            "ttfb_ms": 1437,
+            "mb": 3.36,
+            "acc": 91,
+            "bp": 79,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-4",
+            "score": 66,
+            "fcp_s": 2.73,
+            "lcp_s": 5.74,
+            "cls": 0,
+            "tbt_ms": 296,
+            "si_s": 4.2,
+            "ttfb_ms": 1314,
+            "mb": 3.18,
+            "acc": 91,
+            "bp": 75,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-5",
+            "score": 69,
+            "fcp_s": 2.72,
+            "lcp_s": 5.67,
+            "cls": 0,
+            "tbt_ms": 218,
+            "si_s": 4.22,
+            "ttfb_ms": 1323,
+            "mb": 3.2,
+            "acc": 91,
+            "bp": 75,
+            "seo": 92
+          }
+        ],
+        "score": {
+          "median": 68,
+          "min": 39,
+          "max": 69,
+          "n": 5,
+          "values": [
+            39,
+            66,
+            68,
+            69,
+            69
+          ]
+        },
+        "fcp_s": {
+          "median": 2.95,
+          "min": 2.72,
+          "max": 6.97,
+          "n": 5,
+          "values": [
+            2.72,
+            2.73,
+            2.95,
+            3.24,
+            6.97
+          ]
+        },
+        "lcp_s": {
+          "median": 5.67,
+          "min": 4.76,
+          "max": 10.24,
+          "n": 5,
+          "values": [
+            4.76,
+            4.83,
+            5.67,
+            5.74,
+            10.24
+          ]
+        },
+        "cls": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "n": 5,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "tbt_ms": {
+          "median": 296,
+          "min": 218,
+          "max": 704,
+          "n": 5,
+          "values": [
+            218,
+            275,
+            296,
+            321,
+            704
+          ]
+        },
+        "si_s": {
+          "median": 4.38,
+          "min": 4.2,
+          "max": 8.79,
+          "n": 5,
+          "values": [
+            4.2,
+            4.22,
+            4.38,
+            4.46,
+            8.79
+          ]
+        },
+        "ttfb_ms": {
+          "median": 1370,
+          "min": 1314,
+          "max": 1481,
+          "n": 5,
+          "values": [
+            1314,
+            1323,
+            1370,
+            1437,
+            1481
+          ]
+        },
+        "mb": {
+          "median": 3.2,
+          "min": 3.12,
+          "max": 4.47,
+          "n": 5,
+          "values": [
+            3.12,
+            3.18,
+            3.2,
+            3.36,
+            4.47
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 68,
+            "min": 39,
+            "max": 69,
+            "n": 5,
+            "values": [
+              39,
+              66,
+              68,
+              69,
+              69
+            ]
+          },
+          "accessibility": {
+            "median": 91,
+            "min": 91,
+            "max": 91,
+            "n": 5,
+            "values": [
+              91,
+              91,
+              91,
+              91,
+              91
+            ]
+          },
+          "best_practices": {
+            "median": 75,
+            "min": 75,
+            "max": 79,
+            "n": 5,
+            "values": [
+              75,
+              75,
+              75,
+              79,
+              79
+            ]
+          },
+          "seo": {
+            "median": 92,
+            "min": 92,
+            "max": 92,
+            "n": 5,
+            "values": [
+              92,
+              92,
+              92,
+              92,
+              92
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "server-response-time",
+              "title": "Reduce initial server response time",
+              "summary": "Root document took 1,440 ms",
+              "score": 0,
+              "impact_ms": 1337,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": [
+                "jymedicalaesthetics.com/"
+              ]
+            },
+            {
+              "id": "render-blocking-resources",
+              "title": "Eliminate render-blocking resources",
+              "summary": "Est savings of 850 ms",
+              "score": 0,
+              "impact_ms": 846,
+              "impact_kb": 0,
+              "items_count": 35,
+              "examples": [
+                "fonts.googleapis.com/css (~161 ms)",
+                "fonts.googleapis.com/css (~784 ms)",
+                "jymedicalaesthetics.com/.../jquery.min.js (~814 ms)"
+              ]
+            },
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 304 KiB",
+              "score": 0,
+              "impact_ms": 160,
+              "impact_kb": 304,
+              "items_count": 5,
+              "examples": [
+                "jymedicalaesthetics.com/AC...h4UQ-gd_9GkBgw7ZU3PGox2fA (~99 KiB)",
+                "jymedicalaesthetics.com/ACEAnalytics (~94 KiB)",
+                "jymedicalaesthetics.com/.../elements-handlers.min.js (~66 KiB)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 160 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 160,
+              "items_count": 1,
+              "examples": [
+                "jymedicalaesthetics.com/.../From-banner-scaled.webp (~160 KiB)"
+              ]
+            },
+            {
+              "id": "modern-image-formats",
+              "title": "Serve images in next-gen formats",
+              "summary": "Est savings of 86 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 86,
+              "items_count": 9,
+              "examples": [
+                "jymedicalaesthetics.com/.../service-6-348px.jpg (~11 KiB)",
+                "jymedicalaesthetics.com/.../service-9-348px.jpg (~11 KiB)",
+                "jymedicalaesthetics.com/.../service-3-348px.jpg (~10 KiB)"
+              ]
+            },
+            {
+              "id": "uses-responsive-images",
+              "title": "Properly size images",
+              "summary": "Est savings of 31 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 31,
+              "items_count": 2,
+              "examples": [
+                "jymedicalaesthetics.com/.....-for-melasma-768x768.webp (~19 KiB)",
+                "jymedicalaesthetics.com/.....HIFU-session-768x768.webp (~12 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 11 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 11,
+              "items_count": 4,
+              "examples": [
+                "static.cloudflareinsights....7e07294d87301792088814092 (~10 KiB)",
+                "challenges.cloudflare.com/.../api.js",
+                "jymedicalaesthetics.com/ACEAnalytics"
+              ]
+            },
+            {
+              "id": "unminified-javascript",
+              "title": "Minify JavaScript",
+              "summary": "Est savings of 2 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 2,
+              "items_count": 1,
+              "examples": [
+                "jymedicalaesthetics.com/.../elementor-forms.js (~2 KiB)"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "aria-required-children",
+              "title": "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": [
+                "<div class=\"swiper elementor-loop-container elementor-grid swipe..."
+              ]
+            },
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 28,
+              "examples": [
+                "<span class=\"elementor-button-text\">",
+                "<h3 class=\"elementor-heading-title elementor-size-default\">",
+                "<span style=\"color:#A38C6B\">"
+              ]
+            },
+            {
+              "id": "heading-order",
+              "title": "Heading elements are not in a sequentially-descending order",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 5,
+              "examples": [
+                "<h5 class=\"elementor-heading-title elementor-size-default\">",
+                "<h4 data-interaction-id=\"7393963\" class=\"e-7393963-3fae8dd e-hea..."
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "deprecations",
+              "title": "Uses deprecated APIs",
+              "summary": "2 warnings found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": []
+            },
+            {
+              "id": "image-size-responsive",
+              "title": "Serves images with low resolution",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": [
+                "jymedicalaesthetics.com/.../icon-4.jpg"
+              ]
+            },
+            {
+              "id": "valid-source-maps",
+              "title": "Missing source maps for large first-party JavaScript",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": []
+            }
+          ],
+          "seo": [
+            {
+              "id": "link-text",
+              "title": "Links do not have descriptive text",
+              "summary": "4 links found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 4,
+              "examples": []
+            }
+          ]
+        },
+        "finding_counts": {
+          "performance": 15,
+          "accessibility": 3,
+          "best_practices": 3,
+          "seo": 1
+        }
+      },
+      "desktop": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "runs": [
+          {
+            "run": "desktop-run-1",
+            "score": 91,
+            "fcp_s": 0.87,
+            "lcp_s": 1.58,
+            "cls": 0.01,
+            "tbt_ms": 0,
+            "si_s": 1.6,
+            "ttfb_ms": 947,
+            "mb": 4.82,
+            "acc": 91,
+            "bp": 81,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-2",
+            "score": 90,
+            "fcp_s": 0.85,
+            "lcp_s": 1.63,
+            "cls": 0.01,
+            "tbt_ms": 0,
+            "si_s": 1.78,
+            "ttfb_ms": 1325,
+            "mb": 4.83,
+            "acc": 91,
+            "bp": 78,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-3",
+            "score": 91,
+            "fcp_s": 0.85,
+            "lcp_s": 1.62,
+            "cls": 0.01,
+            "tbt_ms": 0,
+            "si_s": 1.67,
+            "ttfb_ms": 1414,
+            "mb": 4.65,
+            "acc": 91,
+            "bp": 78,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-4",
+            "score": 89,
+            "fcp_s": 0.86,
+            "lcp_s": 1.84,
+            "cls": 0.01,
+            "tbt_ms": 0,
+            "si_s": 1.55,
+            "ttfb_ms": 933,
+            "mb": 4.82,
+            "acc": 91,
+            "bp": 81,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-5",
+            "score": 88,
+            "fcp_s": 0.86,
+            "lcp_s": 1.84,
+            "cls": 0.01,
+            "tbt_ms": 0,
+            "si_s": 1.82,
+            "ttfb_ms": 1318,
+            "mb": 4.82,
+            "acc": 91,
+            "bp": 81,
+            "seo": 92
+          }
+        ],
+        "score": {
+          "median": 90,
+          "min": 88,
+          "max": 91,
+          "n": 5,
+          "values": [
+            88,
+            89,
+            90,
+            91,
+            91
+          ]
+        },
+        "fcp_s": {
+          "median": 0.86,
+          "min": 0.85,
+          "max": 0.87,
+          "n": 5,
+          "values": [
+            0.85,
+            0.85,
+            0.86,
+            0.86,
+            0.87
+          ]
+        },
+        "lcp_s": {
+          "median": 1.63,
+          "min": 1.58,
+          "max": 1.84,
+          "n": 5,
+          "values": [
+            1.58,
+            1.62,
+            1.63,
+            1.84,
+            1.84
+          ]
+        },
+        "cls": {
+          "median": 0.01,
+          "min": 0.01,
+          "max": 0.01,
+          "n": 5,
+          "values": [
+            0.01,
+            0.01,
+            0.01,
+            0.01,
+            0.01
+          ]
+        },
+        "tbt_ms": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5,
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "si_s": {
+          "median": 1.67,
+          "min": 1.55,
+          "max": 1.82,
+          "n": 5,
+          "values": [
+            1.55,
+            1.6,
+            1.67,
+            1.78,
+            1.82
+          ]
+        },
+        "ttfb_ms": {
+          "median": 1318,
+          "min": 933,
+          "max": 1414,
+          "n": 5,
+          "values": [
+            933,
+            947,
+            1318,
+            1325,
+            1414
+          ]
+        },
+        "mb": {
+          "median": 4.82,
+          "min": 4.65,
+          "max": 4.83,
+          "n": 5,
+          "values": [
+            4.65,
+            4.82,
+            4.82,
+            4.82,
+            4.83
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 90,
+            "min": 88,
+            "max": 91,
+            "n": 5,
+            "values": [
+              88,
+              89,
+              90,
+              91,
+              91
+            ]
+          },
+          "accessibility": {
+            "median": 91,
+            "min": 91,
+            "max": 91,
+            "n": 5,
+            "values": [
+              91,
+              91,
+              91,
+              91,
+              91
+            ]
+          },
+          "best_practices": {
+            "median": 81,
+            "min": 78,
+            "max": 81,
+            "n": 5,
+            "values": [
+              78,
+              78,
+              81,
+              81,
+              81
+            ]
+          },
+          "seo": {
+            "median": 92,
+            "min": 92,
+            "max": 92,
+            "n": 5,
+            "values": [
+              92,
+              92,
+              92,
+              92,
+              92
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "server-response-time",
+              "title": "Reduce initial server response time",
+              "summary": "Root document took 1,330 ms",
+              "score": 0,
+              "impact_ms": 1225,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": [
+                "jymedicalaesthetics.com/"
+              ]
+            },
+            {
+              "id": "render-blocking-resources",
+              "title": "Eliminate render-blocking resources",
+              "summary": "Est savings of 270 ms",
+              "score": 0,
+              "impact_ms": 265,
+              "impact_kb": 0,
+              "items_count": 28,
+              "examples": [
+                "fonts.googleapis.com/css (~233 ms)",
+                "fonts.googleapis.com/css (~50 ms)",
+                "jymedicalaesthetics.com/.../jquery.min.js (~253 ms)"
+              ]
+            },
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 301 KiB",
+              "score": 0,
+              "impact_ms": 130,
+              "impact_kb": 301,
+              "items_count": 5,
+              "examples": [
+                "jymedicalaesthetics.com/AC...h4UQ-gd_9GkBgw7ZU3PGox2fA (~97 KiB)",
+                "jymedicalaesthetics.com/ACEAnalytics (~94 KiB)",
+                "jymedicalaesthetics.com/.../elements-handlers.min.js (~65 KiB)"
+              ]
+            },
+            {
+              "id": "uses-responsive-images",
+              "title": "Properly size images",
+              "summary": "Est savings of 1,153 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 1153,
+              "items_count": 5,
+              "examples": [
+                "jymedicalaesthetics.com/.....reatment-for-melasma.webp (~361 KiB)",
+                "jymedicalaesthetics.com/.....tment-in-Singapore-1.webp (~324 KiB)",
+                "jymedicalaesthetics.com/.....session-in-Singapore.webp (~280 KiB)"
+              ]
+            },
+            {
+              "id": "modern-image-formats",
+              "title": "Serve images in next-gen formats",
+              "summary": "Est savings of 399 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 399,
+              "items_count": 12,
+              "examples": [
+                "jymedicalaesthetics.com/.../doctor-390px.png (~242 KiB)",
+                "jymedicalaesthetics.com/.....nden-treatment-1920px.jpg (~56 KiB)",
+                "jymedicalaesthetics.com/.../rachel-390px.jpg (~15 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 11 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 11,
+              "items_count": 4,
+              "examples": [
+                "static.cloudflareinsights....7e07294d87301792088814092 (~10 KiB)",
+                "challenges.cloudflare.com/.../api.js",
+                "jymedicalaesthetics.com/ACEAnalytics"
+              ]
+            },
+            {
+              "id": "unminified-javascript",
+              "title": "Minify JavaScript",
+              "summary": "Est savings of 2 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 2,
+              "items_count": 1,
+              "examples": [
+                "jymedicalaesthetics.com/.../elementor-forms.js (~2 KiB)"
+              ]
+            },
+            {
+              "id": "largest-contentful-paint-element",
+              "title": "Largest Contentful Paint element",
+              "summary": "1,630 ms",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": []
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "aria-required-children",
+              "title": "Elements with an ARIA `[role]` that require children to contain a specific `[role]` are missing some or all of those required children.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": [
+                "<div class=\"swiper elementor-loop-container elementor-grid swipe..."
+              ]
+            },
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 23,
+              "examples": [
+                "<a href=\"/#about\" aria-current=\"\" class=\"elementor-item elemento...",
+                "<a href=\"#\" class=\"elementor-item elementor-item-anchor has-subm...",
+                "<a href=\"https://jymedicalaesthetics.com/blog\" class=\"elementor-..."
+              ]
+            },
+            {
+              "id": "heading-order",
+              "title": "Heading elements are not in a sequentially-descending order",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 5,
+              "examples": [
+                "<h5 class=\"elementor-heading-title elementor-size-default\">",
+                "<h4 data-interaction-id=\"7393963\" class=\"e-7393963-3fae8dd e-hea..."
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "deprecations",
+              "title": "Uses deprecated APIs",
+              "summary": "2 warnings found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": []
+            },
+            {
+              "id": "errors-in-console",
+              "title": "Browser errors were logged to the console",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": []
+            },
+            {
+              "id": "valid-source-maps",
+              "title": "Missing source maps for large first-party JavaScript",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": []
+            }
+          ],
+          "seo": [
+            {
+              "id": "link-text",
+              "title": "Links do not have descriptive text",
+              "summary": "4 links found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 4,
+              "examples": []
+            }
+          ]
+        },
+        "finding_counts": {
+          "performance": 12,
+          "accessibility": 3,
+          "best_practices": 3,
+          "seo": 1
+        }
+      }
+    },
+    {
+      "slug": "orientalhairsolutions",
+      "name": "Oriental Hair Solutions",
+      "domain": "orientalhairsolutions.com",
+      "lighthouse_version": "12.8.2",
+      "fetch_range": [
+        "2026-12-01T23:48:58.942Z",
+        "2026-12-02T00:01:08.101Z"
+      ],
+      "mobile": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "runs": [
+          {
+            "run": "mobile-run-1",
+            "score": 37,
+            "fcp_s": 3.2,
+            "lcp_s": 5.39,
+            "cls": 0.05,
+            "tbt_ms": 4492,
+            "si_s": 7.33,
+            "ttfb_ms": 161,
+            "mb": 4.82,
+            "acc": 87,
+            "bp": 61,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-2",
+            "score": 48,
+            "fcp_s": 2.5,
+            "lcp_s": 4.05,
+            "cls": 0.0,
+            "tbt_ms": 2495,
+            "si_s": 6.76,
+            "ttfb_ms": 156,
+            "mb": 4.82,
+            "acc": 87,
+            "bp": 57,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-3",
+            "score": 40,
+            "fcp_s": 2.82,
+            "lcp_s": 5.68,
+            "cls": 0.0,
+            "tbt_ms": 2258,
+            "si_s": 6.81,
+            "ttfb_ms": 156,
+            "mb": 4.82,
+            "acc": 87,
+            "bp": 57,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-4",
+            "score": 42,
+            "fcp_s": 3.38,
+            "lcp_s": 5.0,
+            "cls": 0.0,
+            "tbt_ms": 2078,
+            "si_s": 6.46,
+            "ttfb_ms": 153,
+            "mb": 4.78,
+            "acc": 87,
+            "bp": 57,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-5",
+            "score": 46,
+            "fcp_s": 2.81,
+            "lcp_s": 4.05,
+            "cls": 0.0,
+            "tbt_ms": 3222,
+            "si_s": 7.51,
+            "ttfb_ms": 149,
+            "mb": 4.82,
+            "acc": 87,
+            "bp": 57,
+            "seo": 100
+          }
+        ],
+        "score": {
+          "median": 42,
+          "min": 37,
+          "max": 48,
+          "n": 5,
+          "values": [
+            37,
+            40,
+            42,
+            46,
+            48
+          ]
+        },
+        "fcp_s": {
+          "median": 2.82,
+          "min": 2.5,
+          "max": 3.38,
+          "n": 5,
+          "values": [
+            2.5,
+            2.81,
+            2.82,
+            3.2,
+            3.38
+          ]
+        },
+        "lcp_s": {
+          "median": 5.0,
+          "min": 4.05,
+          "max": 5.68,
+          "n": 5,
+          "values": [
+            4.05,
+            4.05,
+            5.0,
+            5.39,
+            5.68
+          ]
+        },
+        "cls": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.05,
+          "n": 5,
+          "values": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.05
+          ]
+        },
+        "tbt_ms": {
+          "median": 2495,
+          "min": 2078,
+          "max": 4492,
+          "n": 5,
+          "values": [
+            2078,
+            2258,
+            2495,
+            3222,
+            4492
+          ]
+        },
+        "si_s": {
+          "median": 6.81,
+          "min": 6.46,
+          "max": 7.51,
+          "n": 5,
+          "values": [
+            6.46,
+            6.76,
+            6.81,
+            7.33,
+            7.51
+          ]
+        },
+        "ttfb_ms": {
+          "median": 156,
+          "min": 149,
+          "max": 161,
+          "n": 5,
+          "values": [
+            149,
+            153,
+            156,
+            156,
+            161
+          ]
+        },
+        "mb": {
+          "median": 4.82,
+          "min": 4.78,
+          "max": 4.82,
+          "n": 5,
+          "values": [
+            4.78,
+            4.82,
+            4.82,
+            4.82,
+            4.82
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 42,
+            "min": 37,
+            "max": 48,
+            "n": 5,
+            "values": [
+              37,
+              40,
+              42,
+              46,
+              48
+            ]
+          },
+          "accessibility": {
+            "median": 87,
+            "min": 87,
+            "max": 87,
+            "n": 5,
+            "values": [
+              87,
+              87,
+              87,
+              87,
+              87
+            ]
+          },
+          "best_practices": {
+            "median": 57,
+            "min": 57,
+            "max": 61,
+            "n": 5,
+            "values": [
+              57,
+              57,
+              57,
+              57,
+              61
+            ]
+          },
+          "seo": {
+            "median": 100,
+            "min": 100,
+            "max": 100,
+            "n": 5,
+            "values": [
+              100,
+              100,
+              100,
+              100,
+              100
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "render-blocking-resources",
+              "title": "Eliminate render-blocking resources",
+              "summary": "Est savings of 160 ms",
+              "score": 0,
+              "impact_ms": 160,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": [
+                "b4725079.assetcdn.net/.../...773ad5f3e8b5abdf50b2db.js (~464 ms)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 218 KiB",
+              "score": 0,
+              "impact_ms": 150,
+              "impact_kb": 218,
+              "items_count": 15,
+              "examples": [
+                "b4725079.assetcdn.net/.../...al-Hair-Solutions_75.webp (~42 KiB)",
+                "orientalhairsolutions.com/.../flags.webp (~28 KiB)",
+                "b4725079.assetcdn.net/.../...lp_Cleansing-1001_75.webp (~24 KiB)"
+              ]
+            },
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 626 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 626,
+              "items_count": 10,
+              "examples": [
+                "static.hotjar.com/.../1300354-f42f6f2b.js (~116 KiB)",
+                "orientalhairsolutions.com/...E4JVqCiN4YKFMoBGW61keXd07 (~78 KiB)",
+                "orientalhairsolutions.com/ohsAnalytics (~77 KiB)"
+              ]
+            },
+            {
+              "id": "unused-css-rules",
+              "title": "Reduce unused CSS",
+              "summary": "Est savings of 55 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 55,
+              "items_count": 2,
+              "examples": [
+                "@charset \"UTF-8\" (~37 KiB)",
+                "@font-face{font-family:ETm...lutions.com/wp-content/t\u2026 (~19 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 46 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 46,
+              "items_count": 15,
+              "examples": [
+                "b4725079.assetcdn.net/.../...773ad5f3e8b5abdf50b2db.js (~13 KiB)",
+                "connect.facebook.net/en_US/fbevents.js (~10 KiB)",
+                "static.cloudflareinsights....7e07294d87301792088814092 (~10 KiB)"
+              ]
+            },
+            {
+              "id": "dom-size",
+              "title": "Avoid an excessive DOM size",
+              "summary": "1,906 elements",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "examples": [
+                "<div class=\"checkmark\">",
+                "<body class=\"home wp-singular page-template-default page page-id..."
+              ]
+            },
+            {
+              "id": "bootup-time",
+              "title": "Reduce JavaScript execution time",
+              "summary": "6.3 s",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 17,
+              "examples": [
+                "b4725079.assetcdn.net/.../...ee3eb84172fc7f27db96b4.js",
+                "Unattributable",
+                "orientalhairsolutions.com/"
+              ]
+            },
+            {
+              "id": "mainthread-work-breakdown",
+              "title": "Minimize main-thread work",
+              "summary": "10.2 s",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 7,
+              "examples": []
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "meta-viewport",
+              "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": [
+                "<meta name=\"viewport\" content=\"width=device-width, initial-scale..."
+              ]
+            },
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 15,
+              "examples": [
+                "<h1>",
+                "<span style=\"color: #ffffff;\">",
+                "<h2>"
+              ]
+            },
+            {
+              "id": "link-name",
+              "title": "Links do not have a discernible name",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 4,
+              "examples": [
+                "<a href=\"https://orientalhairsolutions.com/\">",
+                "<a class=\"et-pb-arrow-prev\" href=\"#\">",
+                "<a class=\"et-pb-arrow-next\" href=\"#\">"
+              ]
+            },
+            {
+              "id": "heading-order",
+              "title": "Heading elements are not in a sequentially-descending order",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 6,
+              "examples": [
+                "<h5 class=\"title\">",
+                "<h4 class=\"et_pb_module_header\">",
+                "<h4 class=\"dsm_card_title et_pb_module_header\">"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "deprecations",
+              "title": "Uses deprecated APIs",
+              "summary": "2 warnings found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": []
+            },
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "10 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 10,
+              "examples": [
+                "analytics.tiktok.com/.../events.js",
+                "googleads.g.doubleclick.net/.../16757687151",
+                "www.facebook.com/tr"
+              ]
+            },
+            {
+              "id": "errors-in-console",
+              "title": "Browser errors were logged to the console",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": []
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": []
+            },
+            {
+              "id": "valid-source-maps",
+              "title": "Missing source maps for large first-party JavaScript",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 5,
+              "examples": []
+            }
+          ],
+          "seo": []
+        },
+        "finding_counts": {
+          "performance": 12,
+          "accessibility": 4,
+          "best_practices": 5,
+          "seo": 0
+        }
+      },
+      "desktop": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "runs": [
+          {
+            "run": "desktop-run-1",
+            "score": 77,
+            "fcp_s": 0.82,
+            "lcp_s": 1.5,
+            "cls": 0.033,
+            "tbt_ms": 280,
+            "si_s": 2.64,
+            "ttfb_ms": 160,
+            "mb": 4.86,
+            "acc": 87,
+            "bp": 59,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-2",
+            "score": 75,
+            "fcp_s": 0.82,
+            "lcp_s": 1.3,
+            "cls": 0.016,
+            "tbt_ms": 370,
+            "si_s": 2.32,
+            "ttfb_ms": 158,
+            "mb": 4.86,
+            "acc": 87,
+            "bp": 56,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-3",
+            "score": 83,
+            "fcp_s": 0.87,
+            "lcp_s": 1.32,
+            "cls": 0.032,
+            "tbt_ms": 201,
+            "si_s": 2.65,
+            "ttfb_ms": 150,
+            "mb": 4.89,
+            "acc": 87,
+            "bp": 56,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-4",
+            "score": 78,
+            "fcp_s": 0.73,
+            "lcp_s": 1.26,
+            "cls": 0.016,
+            "tbt_ms": 337,
+            "si_s": 2.18,
+            "ttfb_ms": 187,
+            "mb": 4.85,
+            "acc": 87,
+            "bp": 56,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-5",
+            "score": 79,
+            "fcp_s": 0.71,
+            "lcp_s": 1.55,
+            "cls": 0.033,
+            "tbt_ms": 241,
+            "si_s": 2.63,
+            "ttfb_ms": 187,
+            "mb": 4.85,
+            "acc": 87,
+            "bp": 56,
+            "seo": 100
+          }
+        ],
+        "score": {
+          "median": 78,
+          "min": 75,
+          "max": 83,
+          "n": 5,
+          "values": [
+            75,
+            77,
+            78,
+            79,
+            83
+          ]
+        },
+        "fcp_s": {
+          "median": 0.82,
+          "min": 0.71,
+          "max": 0.87,
+          "n": 5,
+          "values": [
+            0.71,
+            0.73,
+            0.82,
+            0.82,
+            0.87
+          ]
+        },
+        "lcp_s": {
+          "median": 1.32,
+          "min": 1.26,
+          "max": 1.55,
+          "n": 5,
+          "values": [
+            1.26,
+            1.3,
+            1.32,
+            1.5,
+            1.55
+          ]
+        },
+        "cls": {
+          "median": 0.032,
+          "min": 0.016,
+          "max": 0.033,
+          "n": 5,
+          "values": [
+            0.016,
+            0.016,
+            0.032,
+            0.033,
+            0.033
+          ]
+        },
+        "tbt_ms": {
+          "median": 280,
+          "min": 201,
+          "max": 370,
+          "n": 5,
+          "values": [
+            201,
+            241,
+            280,
+            337,
+            370
+          ]
+        },
+        "si_s": {
+          "median": 2.63,
+          "min": 2.18,
+          "max": 2.65,
+          "n": 5,
+          "values": [
+            2.18,
+            2.32,
+            2.63,
+            2.64,
+            2.65
+          ]
+        },
+        "ttfb_ms": {
+          "median": 160,
+          "min": 150,
+          "max": 187,
+          "n": 5,
+          "values": [
+            150,
+            158,
+            160,
+            187,
+            187
+          ]
+        },
+        "mb": {
+          "median": 4.86,
+          "min": 4.85,
+          "max": 4.89,
+          "n": 5,
+          "values": [
+            4.85,
+            4.85,
+            4.86,
+            4.86,
+            4.89
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 78,
+            "min": 75,
+            "max": 83,
+            "n": 5,
+            "values": [
+              75,
+              77,
+              78,
+              79,
+              83
+            ]
+          },
+          "accessibility": {
+            "median": 87,
+            "min": 87,
+            "max": 87,
+            "n": 5,
+            "values": [
+              87,
+              87,
+              87,
+              87,
+              87
+            ]
+          },
+          "best_practices": {
+            "median": 56,
+            "min": 56,
+            "max": 59,
+            "n": 5,
+            "values": [
+              56,
+              56,
+              56,
+              56,
+              59
+            ]
+          },
+          "seo": {
+            "median": 100,
+            "min": 100,
+            "max": 100,
+            "n": 5,
+            "values": [
+              100,
+              100,
+              100,
+              100,
+              100
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "render-blocking-resources",
+              "title": "Eliminate render-blocking resources",
+              "summary": "Est savings of 50 ms",
+              "score": 0,
+              "impact_ms": 47,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": [
+                "orientalhairsolutions.com/.../intlTelInput.min.css (~171 ms)",
+                "orientalhairsolutions.com/.../forminator-icons.min.css (~70 ms)"
+              ]
+            },
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 626 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 626,
+              "items_count": 10,
+              "examples": [
+                "static.hotjar.com/.../1300354-f42f6f2b.js (~116 KiB)",
+                "orientalhairsolutions.com/...VqCiN4YKFMoBGW61keXVaY3Ts (~78 KiB)",
+                "orientalhairsolutions.com/ohsAnalytics (~77 KiB)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 241 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 241,
+              "items_count": 13,
+              "examples": [
+                "b4725079.assetcdn.net/.../...al-Hair-Solutions_75.webp (~42 KiB)",
+                "b4725079.assetcdn.net/.../...eam_Infusion-1001_75.webp (~29 KiB)",
+                "orientalhairsolutions.com/.../flags.webp (~28 KiB)"
+              ]
+            },
+            {
+              "id": "uses-responsive-images",
+              "title": "Properly size images",
+              "summary": "Est savings of 91 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 91,
+              "items_count": 6,
+              "examples": [
+                "b4725079.assetcdn.net/.../...eam_Infusion-1001_75.webp (~19 KiB)",
+                "b4725079.assetcdn.net/.../...lp_Cleansing-1001_75.webp (~16 KiB)",
+                "b4725079.assetcdn.net/.../...erbal_Scalp_Mask-1001.jpg (~15 KiB)"
+              ]
+            },
+            {
+              "id": "unused-css-rules",
+              "title": "Reduce unused CSS",
+              "summary": "Est savings of 58 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 58,
+              "items_count": 2,
+              "examples": [
+                "@charset \"UTF-8\" (~39 KiB)",
+                "@font-face{font-family:ETm...lutions.com/wp-content/t\u2026 (~18 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 46 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 46,
+              "items_count": 15,
+              "examples": [
+                "b4725079.assetcdn.net/.../...773ad5f3e8b5abdf50b2db.js (~13 KiB)",
+                "connect.facebook.net/en_US/fbevents.js (~10 KiB)",
+                "static.cloudflareinsights....7e07294d87301792088814092 (~10 KiB)"
+              ]
+            },
+            {
+              "id": "bootup-time",
+              "title": "Reduce JavaScript execution time",
+              "summary": "2.6 s",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 15,
+              "examples": [
+                "b4725079.assetcdn.net/.../...ee3eb84172fc7f27db96b4.js",
+                "b4725079.assetcdn.net/.../...9ed845c3bfe8cc1955927e.js",
+                "static.hotjar.com/.../1300354-f42f6f2b.js"
+              ]
+            },
+            {
+              "id": "mainthread-work-breakdown",
+              "title": "Minimize main-thread work",
+              "summary": "4.0 s",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 7,
+              "examples": []
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "meta-viewport",
+              "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": [
+                "<meta name=\"viewport\" content=\"width=device-width, initial-scale..."
+              ]
+            },
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 14,
+              "examples": [
+                "<h1>",
+                "<span style=\"color: #ffffff;\">",
+                "<h2>"
+              ]
+            },
+            {
+              "id": "link-name",
+              "title": "Links do not have a discernible name",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 4,
+              "examples": [
+                "<a href=\"https://orientalhairsolutions.com/\">",
+                "<a class=\"et-pb-arrow-prev\" href=\"#\">",
+                "<a class=\"et-pb-arrow-next\" href=\"#\">"
+              ]
+            },
+            {
+              "id": "heading-order",
+              "title": "Heading elements are not in a sequentially-descending order",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 6,
+              "examples": [
+                "<h5 class=\"title\">",
+                "<h4 class=\"et_pb_module_header\">",
+                "<h4 class=\"dsm_card_title et_pb_module_header\">"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "deprecations",
+              "title": "Uses deprecated APIs",
+              "summary": "2 warnings found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": []
+            },
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "13 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 13,
+              "examples": [
+                "analytics.tiktok.com/.../events.js",
+                "googleads.g.doubleclick.net/.../16757687151",
+                "www.facebook.com/tr"
+              ]
+            },
+            {
+              "id": "errors-in-console",
+              "title": "Browser errors were logged to the console",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": []
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": []
+            },
+            {
+              "id": "valid-source-maps",
+              "title": "Missing source maps for large first-party JavaScript",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 5,
+              "examples": []
+            }
+          ],
+          "seo": []
+        },
+        "finding_counts": {
+          "performance": 12,
+          "accessibility": 4,
+          "best_practices": 5,
+          "seo": 0
+        }
+      }
+    },
+    {
+      "slug": "6elements",
+      "name": "6 Elements",
+      "domain": "6elementshairspa.com",
+      "lighthouse_version": "12.8.2",
+      "fetch_range": [
+        "2026-12-01T23:48:58.386Z",
+        "2026-12-01T23:53:16.498Z"
+      ],
+      "mobile": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "runs": [
+          {
+            "run": "mobile-run-1",
+            "score": 27,
+            "fcp_s": 7.48,
+            "lcp_s": 14.18,
+            "cls": 0.048,
+            "tbt_ms": 2172,
+            "si_s": 16.81,
+            "ttfb_ms": 772,
+            "mb": 4.71,
+            "acc": 81,
+            "bp": 57,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-2",
+            "score": 39,
+            "fcp_s": 4.12,
+            "lcp_s": 5.79,
+            "cls": 0.059,
+            "tbt_ms": 982,
+            "si_s": 16.0,
+            "ttfb_ms": 789,
+            "mb": 6.84,
+            "acc": 81,
+            "bp": 57,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-3",
+            "score": 39,
+            "fcp_s": 4.08,
+            "lcp_s": 6.82,
+            "cls": 0.063,
+            "tbt_ms": 837,
+            "si_s": 14.72,
+            "ttfb_ms": 893,
+            "mb": 6.78,
+            "acc": 81,
+            "bp": 57,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-4",
+            "score": 38,
+            "fcp_s": 4.14,
+            "lcp_s": 6.85,
+            "cls": 0.06,
+            "tbt_ms": 844,
+            "si_s": 16.48,
+            "ttfb_ms": 769,
+            "mb": 6.78,
+            "acc": 81,
+            "bp": 57,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-5",
+            "score": 38,
+            "fcp_s": 6.95,
+            "lcp_s": 10.58,
+            "cls": 0.053,
+            "tbt_ms": 650,
+            "si_s": 17.13,
+            "ttfb_ms": 989,
+            "mb": 6.86,
+            "acc": 81,
+            "bp": 57,
+            "seo": 92
+          }
+        ],
+        "score": {
+          "median": 38,
+          "min": 27,
+          "max": 39,
+          "n": 5,
+          "values": [
+            27,
+            38,
+            38,
+            39,
+            39
+          ]
+        },
+        "fcp_s": {
+          "median": 4.14,
+          "min": 4.08,
+          "max": 7.48,
+          "n": 5,
+          "values": [
+            4.08,
+            4.12,
+            4.14,
+            6.95,
+            7.48
+          ]
+        },
+        "lcp_s": {
+          "median": 6.85,
+          "min": 5.79,
+          "max": 14.18,
+          "n": 5,
+          "values": [
+            5.79,
+            6.82,
+            6.85,
+            10.58,
+            14.18
+          ]
+        },
+        "cls": {
+          "median": 0.059,
+          "min": 0.048,
+          "max": 0.063,
+          "n": 5,
+          "values": [
+            0.048,
+            0.053,
+            0.059,
+            0.06,
+            0.063
+          ]
+        },
+        "tbt_ms": {
+          "median": 844,
+          "min": 650,
+          "max": 2172,
+          "n": 5,
+          "values": [
+            650,
+            837,
+            844,
+            982,
+            2172
+          ]
+        },
+        "si_s": {
+          "median": 16.48,
+          "min": 14.72,
+          "max": 17.13,
+          "n": 5,
+          "values": [
+            14.72,
+            16.0,
+            16.48,
+            16.81,
+            17.13
+          ]
+        },
+        "ttfb_ms": {
+          "median": 789,
+          "min": 769,
+          "max": 989,
+          "n": 5,
+          "values": [
+            769,
+            772,
+            789,
+            893,
+            989
+          ]
+        },
+        "mb": {
+          "median": 6.78,
+          "min": 4.71,
+          "max": 6.86,
+          "n": 5,
+          "values": [
+            4.71,
+            6.78,
+            6.78,
+            6.84,
+            6.86
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 38,
+            "min": 27,
+            "max": 39,
+            "n": 5,
+            "values": [
+              27,
+              38,
+              38,
+              39,
+              39
+            ]
+          },
+          "accessibility": {
+            "median": 81,
+            "min": 81,
+            "max": 81,
+            "n": 5,
+            "values": [
+              81,
+              81,
+              81,
+              81,
+              81
+            ]
+          },
+          "best_practices": {
+            "median": 57,
+            "min": 57,
+            "max": 57,
+            "n": 5,
+            "values": [
+              57,
+              57,
+              57,
+              57,
+              57
+            ]
+          },
+          "seo": {
+            "median": 92,
+            "min": 92,
+            "max": 92,
+            "n": 5,
+            "values": [
+              92,
+              92,
+              92,
+              92,
+              92
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "redirects",
+              "title": "Avoid multiple page redirects",
+              "summary": "Est savings of 1,770 ms",
+              "score": 0,
+              "impact_ms": 1768,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": [
+                "www.6elementshairspa.com/ (~1,768 ms)",
+                "6elementshairspa.com/"
+              ]
+            },
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 665 KiB",
+              "score": 0,
+              "impact_ms": 1620,
+              "impact_kb": 665,
+              "items_count": 11,
+              "examples": [
+                "static.hotjar.com/.../1300354-f42f6f2b.js (~115 KiB)",
+                "6elementshairspa.com/6eAna...erWNGAlotOd4QQGNWE6H2ACXD (~77 KiB)",
+                "6elementshairspa.com/6eAnalytics (~75 KiB)"
+              ]
+            },
+            {
+              "id": "server-response-time",
+              "title": "Reduce initial server response time",
+              "summary": "Root document took 990 ms",
+              "score": 0,
+              "impact_ms": 889,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": [
+                "6elementshairspa.com/"
+              ]
+            },
+            {
+              "id": "modern-image-formats",
+              "title": "Serve images in next-gen formats",
+              "summary": "Est savings of 1,921 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 1921,
+              "items_count": 6,
+              "examples": [
+                "6elementshairspa.com/.../Wood-Mobile.png (~461 KiB)",
+                "6elementshairspa.com/.../Earth-Mobile.png (~410 KiB)",
+                "6elementshairspa.com/.../Metal-Mobile.png (~366 KiB)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 390 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 390,
+              "items_count": 10,
+              "examples": [
+                "b4476002.assetcdn.net/.../...ment-2-6-E-Hair-Spa-.webp (~68 KiB)",
+                "b4476002.assetcdn.net/.../...atment-6-E-Hair-Spa-.webp (~57 KiB)",
+                "b4476002.assetcdn.net/.../...ment-3-6-E-Hair-Spa-.webp (~54 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 46 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 46,
+              "items_count": 15,
+              "examples": [
+                "6elementshairspa.com/.../ie-compat.min.js (~13 KiB)",
+                "connect.facebook.net/en_US/fbevents.js (~10 KiB)",
+                "static.cloudflareinsights....7e07294d87301792088814092 (~10 KiB)"
+              ]
+            },
+            {
+              "id": "unused-css-rules",
+              "title": "Reduce unused CSS",
+              "summary": "Est savings of 38 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 38,
+              "items_count": 2,
+              "examples": [
+                "@charset \"UTF-8\" (~26 KiB)",
+                "@font-face{font-family:ETm...pa.com/wp-content/themes\u2026 (~13 KiB)"
+              ]
+            },
+            {
+              "id": "dom-size",
+              "title": "Avoid an excessive DOM size",
+              "summary": "1,424 elements",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "examples": [
+                "<span>",
+                "<body class=\"home wp-singular page-template-default page page-id..."
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "meta-viewport",
+              "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": [
+                "<meta name=\"viewport\" content=\"width=device-width, initial-scale..."
+              ]
+            },
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 12,
+              "examples": [
+                "<h1 class=\"header-text\">",
+                "<p>",
+                "<span class=\"select2-selection__placeholder\">"
+              ]
+            },
+            {
+              "id": "link-in-text-block",
+              "title": "Links rely on color to be distinguishable.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": [
+                "<a rel=\"noopener\" target=\"_blank\" href=\"/terms-and-conditions/\">",
+                "<a rel=\"noopener\" target=\"_blank\" href=\"/privacy-policy/\">"
+              ]
+            },
+            {
+              "id": "link-name",
+              "title": "Links do not have a discernible name",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": [
+                "<a href=\"https://6elementshairspa.com/\">"
+              ]
+            },
+            {
+              "id": "target-size",
+              "title": "Touch targets do not have sufficient size or spacing.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": [
+                "<a href=\"/website-design-by-lemonade/\">"
+              ]
+            },
+            {
+              "id": "heading-order",
+              "title": "Heading elements are not in a sequentially-descending order",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 5,
+              "examples": [
+                "<h5 class=\"title\">",
+                "<h4 class=\"dsm_card_title et_pb_module_header\">",
+                "<h4 class=\"et_pb_module_header\">"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "deprecations",
+              "title": "Uses deprecated APIs",
+              "summary": "2 warnings found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": []
+            },
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "3 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "examples": [
+                "googleads.g.doubleclick.net/.../17303740452",
+                "analytics.tiktok.com/.../events.js",
+                "www.facebook.com/tr"
+              ]
+            },
+            {
+              "id": "image-size-responsive",
+              "title": "Serves images with low resolution",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": [
+                "b4476002.assetcdn.net/.../outlets.png"
+              ]
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": []
+            },
+            {
+              "id": "valid-source-maps",
+              "title": "Missing source maps for large first-party JavaScript",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "examples": []
+            }
+          ],
+          "seo": [
+            {
+              "id": "robots-txt",
+              "title": "robots.txt is not valid",
+              "summary": "1 error found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": []
+            }
+          ]
+        },
+        "finding_counts": {
+          "performance": 16,
+          "accessibility": 6,
+          "best_practices": 5,
+          "seo": 1
+        }
+      },
+      "desktop": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "runs": [
+          {
+            "run": "desktop-run-1",
+            "score": 73,
+            "fcp_s": 2.02,
+            "lcp_s": 2.22,
+            "cls": 0.008,
+            "tbt_ms": 38,
+            "si_s": 4.1,
+            "ttfb_ms": 777,
+            "mb": 5.47,
+            "acc": 84,
+            "bp": 59,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-2",
+            "score": 69,
+            "fcp_s": 2.07,
+            "lcp_s": 2.71,
+            "cls": 0.01,
+            "tbt_ms": 31,
+            "si_s": 4.43,
+            "ttfb_ms": 879,
+            "mb": 5.47,
+            "acc": 84,
+            "bp": 59,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-3",
+            "score": 72,
+            "fcp_s": 2.05,
+            "lcp_s": 2.26,
+            "cls": 0.008,
+            "tbt_ms": 62,
+            "si_s": 4.22,
+            "ttfb_ms": 766,
+            "mb": 5.44,
+            "acc": 84,
+            "bp": 59,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-4",
+            "score": 69,
+            "fcp_s": 1.99,
+            "lcp_s": 2.64,
+            "cls": 0.01,
+            "tbt_ms": 44,
+            "si_s": 4.05,
+            "ttfb_ms": 769,
+            "mb": 5.45,
+            "acc": 84,
+            "bp": 59,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-5",
+            "score": 63,
+            "fcp_s": 2.67,
+            "lcp_s": 3.49,
+            "cls": 0.011,
+            "tbt_ms": 11,
+            "si_s": 4.48,
+            "ttfb_ms": 801,
+            "mb": 5.51,
+            "acc": 84,
+            "bp": 59,
+            "seo": 92
+          }
+        ],
+        "score": {
+          "median": 69,
+          "min": 63,
+          "max": 73,
+          "n": 5,
+          "values": [
+            63,
+            69,
+            69,
+            72,
+            73
+          ]
+        },
+        "fcp_s": {
+          "median": 2.05,
+          "min": 1.99,
+          "max": 2.67,
+          "n": 5,
+          "values": [
+            1.99,
+            2.02,
+            2.05,
+            2.07,
+            2.67
+          ]
+        },
+        "lcp_s": {
+          "median": 2.64,
+          "min": 2.22,
+          "max": 3.49,
+          "n": 5,
+          "values": [
+            2.22,
+            2.26,
+            2.64,
+            2.71,
+            3.49
+          ]
+        },
+        "cls": {
+          "median": 0.01,
+          "min": 0.008,
+          "max": 0.011,
+          "n": 5,
+          "values": [
+            0.008,
+            0.008,
+            0.01,
+            0.01,
+            0.011
+          ]
+        },
+        "tbt_ms": {
+          "median": 38,
+          "min": 11,
+          "max": 62,
+          "n": 5,
+          "values": [
+            11,
+            31,
+            38,
+            44,
+            62
+          ]
+        },
+        "si_s": {
+          "median": 4.22,
+          "min": 4.05,
+          "max": 4.48,
+          "n": 5,
+          "values": [
+            4.05,
+            4.1,
+            4.22,
+            4.43,
+            4.48
+          ]
+        },
+        "ttfb_ms": {
+          "median": 777,
+          "min": 766,
+          "max": 879,
+          "n": 5,
+          "values": [
+            766,
+            769,
+            777,
+            801,
+            879
+          ]
+        },
+        "mb": {
+          "median": 5.47,
+          "min": 5.44,
+          "max": 5.51,
+          "n": 5,
+          "values": [
+            5.44,
+            5.45,
+            5.47,
+            5.47,
+            5.51
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 69,
+            "min": 63,
+            "max": 73,
+            "n": 5,
+            "values": [
+              63,
+              69,
+              69,
+              72,
+              73
+            ]
+          },
+          "accessibility": {
+            "median": 84,
+            "min": 84,
+            "max": 84,
+            "n": 5,
+            "values": [
+              84,
+              84,
+              84,
+              84,
+              84
+            ]
+          },
+          "best_practices": {
+            "median": 59,
+            "min": 59,
+            "max": 59,
+            "n": 5,
+            "values": [
+              59,
+              59,
+              59,
+              59,
+              59
+            ]
+          },
+          "seo": {
+            "median": 92,
+            "min": 92,
+            "max": 92,
+            "n": 5,
+            "values": [
+              92,
+              92,
+              92,
+              92,
+              92
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "redirects",
+              "title": "Avoid multiple page redirects",
+              "summary": "Est savings of 1,220 ms",
+              "score": 0,
+              "impact_ms": 1220,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": [
+                "www.6elementshairspa.com/ (~1,220 ms)",
+                "6elementshairspa.com/"
+              ]
+            },
+            {
+              "id": "server-response-time",
+              "title": "Reduce initial server response time",
+              "summary": "Root document took 770 ms",
+              "score": 0,
+              "impact_ms": 669,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": [
+                "6elementshairspa.com/"
+              ]
+            },
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 669 KiB",
+              "score": 0,
+              "impact_ms": 160,
+              "impact_kb": 669,
+              "items_count": 11,
+              "examples": [
+                "static.hotjar.com/.../1300354-f42f6f2b.js (~116 KiB)",
+                "6elementshairspa.com/6eAna...erWNGAlotOd4QQGNWE6H2ACXD (~77 KiB)",
+                "6elementshairspa.com/6eAnalytics (~75 KiB)"
+              ]
+            },
+            {
+              "id": "render-blocking-resources",
+              "title": "Eliminate render-blocking resources",
+              "summary": "Est savings of 100 ms",
+              "score": 0,
+              "impact_ms": 97,
+              "impact_kb": 0,
+              "items_count": 9,
+              "examples": [
+                "6elementshairspa.com/.../f...orm-material.base.min.css (~217 ms)",
+                "6elementshairspa.com/.../forminator-utilities.min.css (~137 ms)",
+                "6elementshairspa.com/.../forminator-icons.min.css (~137 ms)"
+              ]
+            },
+            {
+              "id": "modern-image-formats",
+              "title": "Serve images in next-gen formats",
+              "summary": "Est savings of 761 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 761,
+              "items_count": 4,
+              "examples": [
+                "6elementshairspa.com/.../Wood.png (~252 KiB)",
+                "6elementshairspa.com/.../Metal.png (~218 KiB)",
+                "6elementshairspa.com/.../Fire.png (~164 KiB)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 392 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 392,
+              "items_count": 11,
+              "examples": [
+                "b4476002.assetcdn.net/.../...ment-2-6-E-Hair-Spa-.webp (~68 KiB)",
+                "b4476002.assetcdn.net/.../...atment-6-E-Hair-Spa-.webp (~57 KiB)",
+                "b4476002.assetcdn.net/.../...ment-3-6-E-Hair-Spa-.webp (~54 KiB)"
+              ]
+            },
+            {
+              "id": "uses-responsive-images",
+              "title": "Properly size images",
+              "summary": "Est savings of 68 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 68,
+              "items_count": 4,
+              "examples": [
+                "b4476002.assetcdn.net/.../...ment-2-6-E-Hair-Spa-.webp (~20 KiB)",
+                "b4476002.assetcdn.net/.../...atment-6-E-Hair-Spa-.webp (~17 KiB)",
+                "b4476002.assetcdn.net/.../...ment-3-6-E-Hair-Spa-.webp (~16 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 46 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 46,
+              "items_count": 15,
+              "examples": [
+                "6elementshairspa.com/.../ie-compat.min.js (~13 KiB)",
+                "connect.facebook.net/en_US/fbevents.js (~10 KiB)",
+                "static.cloudflareinsights....7e07294d87301792088814092 (~10 KiB)"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "meta-viewport",
+              "title": "`[user-scalable=\"no\"]` is used in the `<meta name=\"viewport\">` element or the `[maximum-scale]` attribute is less than 5.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": [
+                "<meta name=\"viewport\" content=\"width=device-width, initial-scale..."
+              ]
+            },
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 12,
+              "examples": [
+                "<h1 class=\"header-text\">",
+                "<p>",
+                "<span class=\"select2-selection__placeholder\">"
+              ]
+            },
+            {
+              "id": "link-in-text-block",
+              "title": "Links rely on color to be distinguishable.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": [
+                "<a rel=\"noopener\" target=\"_blank\" href=\"/terms-and-conditions/\">",
+                "<a rel=\"noopener\" target=\"_blank\" href=\"/privacy-policy/\">"
+              ]
+            },
+            {
+              "id": "link-name",
+              "title": "Links do not have a discernible name",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": [
+                "<a href=\"https://6elementshairspa.com/\">"
+              ]
+            },
+            {
+              "id": "heading-order",
+              "title": "Heading elements are not in a sequentially-descending order",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 5,
+              "examples": [
+                "<h5 class=\"title\">",
+                "<h4 class=\"et_pb_module_header\">",
+                "<h4>"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "deprecations",
+              "title": "Uses deprecated APIs",
+              "summary": "2 warnings found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "examples": []
+            },
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "3 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "examples": [
+                "analytics.tiktok.com/.../events.js",
+                "googleads.g.doubleclick.net/.../17303740452",
+                "www.facebook.com/tr"
+              ]
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": []
+            },
+            {
+              "id": "valid-source-maps",
+              "title": "Missing source maps for large first-party JavaScript",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "examples": []
+            }
+          ],
+          "seo": [
+            {
+              "id": "robots-txt",
+              "title": "robots.txt is not valid",
+              "summary": "1 error found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "examples": []
+            }
+          ]
+        },
+        "finding_counts": {
+          "performance": 15,
+          "accessibility": 5,
+          "best_practices": 4,
+          "seo": 1
+        }
+      }
+    }
+  ]
+}
