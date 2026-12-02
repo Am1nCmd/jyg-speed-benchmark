@@ -1,4 +1,5 @@
-reports/
+/reports/
+/jyg-lighthouse-*.zip
 __pycache__/
 *.pyc
 .DS_Store

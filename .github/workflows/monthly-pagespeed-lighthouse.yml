@@ -155,12 +155,13 @@ jobs:
               --title "Lighthouse Benchmark #${{ github.run_id }}" \
               --notes "Permanent archive of all 50 Lighthouse 12 JSON and official PageSpeed-style HTML reports (5 websites x 5 Mobile + 5 Desktop)."
           fi
+          rm -f "$ARCHIVE"
 
       - name: Commit & publish dashboard updates
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data docs/runs docs/reports
+          git add -A docs/data docs/runs docs/reports
           if ! git diff --cached --quiet; then
             git commit -m "chore(benchmark): update speed dashboard & HTML reports for run ${{ github.run_id }} [skip ci]"
             git pull --rebase origin main || true
