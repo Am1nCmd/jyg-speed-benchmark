@@ -1,0 +1,166 @@
+name: Company of Wellness PageSpeed & Audit - Lighthouse (5 Templates)
+
+on:
+  workflow_dispatch:
+    inputs:
+      runs_per_device:
+        description: "Lighthouse runs per device per template (1-5, default 5)"
+        required: false
+        default: "5"
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    name: ${{ matrix.page.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        page:
+          - slug: home
+            name: Homepage
+            url: https://www.companyofwellness.com/?country=SG
+          - slug: collection-weight
+            name: "Collection: Weight Management"
+            url: https://www.companyofwellness.com/collections/weight-management?country=SG
+          - slug: product-triple-b
+            name: "Product: Triple B"
+            url: https://www.companyofwellness.com/products/triple-b?country=SG
+          - slug: blog-hub
+            name: "Blog Hub: News"
+            url: https://www.companyofwellness.com/blogs/news?country=SG
+          - slug: article-gut-health
+            name: "Article: Gut Health"
+            url: https://www.companyofwellness.com/blogs/news/what-s-real-when-it-comes-to-gut-health?country=SG
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Lighthouse 12
+        run: npm install --no-save --no-package-lock lighthouse@12
+
+      - name: Run Lighthouse (${{ matrix.page.slug }})
+        shell: bash
+        run: |
+          set -uo pipefail
+          RUNS="${{ inputs.runs_per_device || '5' }}"
+          [[ "$RUNS" =~ ^[0-9]+$ ]] || RUNS=5
+          (( RUNS < 1 )) && RUNS=1
+          (( RUNS > 5 )) && RUNS=5
+          mkdir -p "reports_cow/${{ matrix.page.slug }}"
+          for device in mobile desktop; do
+            for run in $(seq 1 "$RUNS"); do
+              echo "::group::${{ matrix.page.slug }} / $device / run $run"
+              if [[ "$device" == "desktop" ]]; then
+                PRESET="--preset=desktop"
+              else
+                PRESET="--form-factor=mobile"
+              fi
+              BASE="reports_cow/${{ matrix.page.slug }}/${device}-run-${run}"
+              OUT_JSON="${BASE}.report.json"
+              OUT_HTML="${BASE}.report.html"
+              for attempt in 1 2 3; do
+                rm -f "$OUT_JSON" "$OUT_HTML"
+                npx lighthouse "${{ matrix.page.url }}" \
+                  $PRESET --only-categories=performance,accessibility,best-practices,seo \
+                  --output=json --output=html --output-path="$BASE" \
+                  --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" \
+                  --quiet || echo "::warning::${{ matrix.page.slug }} $device run $run attempt $attempt CLI failed"
+                if [ -s "$OUT_JSON" ] && [ -s "$OUT_HTML" ] && python3 -c "import json,sys; d=json.load(open('$OUT_JSON')); docs=[x for x in (d.get('audits',{}).get('network-requests',{}).get('details',{}).get('items') or []) if x.get('resourceType')=='Document']; sc=docs[0].get('statusCode') if docs else 200; sys.exit(0 if (not d.get('runtimeError') and (d.get('categories',{}).get('performance') or {}).get('score') is not None and sc==200) else 1)"; then
+                  break
+                fi
+                echo "::warning::${{ matrix.page.slug }} $device run $run attempt $attempt failed or throttled; retrying after cooldown..."
+                sleep 20
+              done
+              sleep 6
+              echo "::endgroup::"
+            done
+          done
+
+      - name: Upload template reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cow-reports-${{ matrix.page.slug }}
+          path: reports_cow/${{ matrix.page.slug }}/
+          retention-days: 14
+          if-no-files-found: warn
+
+  publish-summary:
+    name: Publish Step Summary & Company of Wellness Dashboard
+    needs: audit
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: cow-reports-*
+          path: reports_cow
+          merge-multiple: false
+
+      - name: Normalize downloaded template folders
+        shell: bash
+        run: |
+          set -euo pipefail
+          for dir in reports_cow/cow-reports-*; do
+            [ -d "$dir" ] || continue
+            slug="${dir#reports_cow/cow-reports-}"
+            mv "$dir" "reports_cow/$slug"
+          done
+          echo "Total JSON reports: $(find reports_cow -name '*.json' | wc -l)"
+          echo "Total HTML reports: $(find reports_cow -name '*.html' | wc -l)"
+
+      - name: Build Step Summary & Company of Wellness Pages data
+        env:
+          GH_RUN_ID: ${{ github.run_id }}
+          GH_REPO: ${{ github.repository }}
+          GH_EVENT: ${{ github.event_name }}
+        run: python3 scripts/summarize_cow.py
+
+      - name: Upload combined 50-run artifact archive
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cow-lighthouse-${{ github.run_id }}
+          path: reports_cow/
+          retention-days: 90
+          if-no-files-found: warn
+
+      - name: Publish permanent raw archive to GitHub Releases
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          ARCHIVE="company-of-wellness-lighthouse-${{ github.run_id }}.zip"
+          python3 -m zipfile -c "$ARCHIVE" reports_cow/
+          TAG="cow-run-${{ github.run_id }}"
+          if gh release view "$TAG" --repo "${{ github.repository }}" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$ARCHIVE" --clobber --repo "${{ github.repository }}"
+          else
+            gh release create "$TAG" "$ARCHIVE" \
+              --repo "${{ github.repository }}" \
+              --title "Company of Wellness Lighthouse Benchmark #${{ github.run_id }}" \
+              --notes "Permanent archive of all 50 Lighthouse 12 JSON and official PageSpeed-style HTML reports across 5 Company of Wellness Shopify templates (5 Mobile + 5 Desktop each)."
+          fi
+          rm -f "$ARCHIVE"
+
+      - name: Commit & publish Company of Wellness dashboard updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A docs/company-of-wellness/data docs/company-of-wellness/runs docs/company-of-wellness/reports
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(cow): update Company of Wellness speed dashboard & HTML reports for run ${{ github.run_id }} [skip ci]"
+            git pull --rebase origin main || true
+            git push origin main
+          fi
