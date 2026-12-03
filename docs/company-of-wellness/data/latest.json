@@ -1,0 +1,4695 @@
+{
+  "run_id": "47145429524",
+  "run_url": "https://github.com/Am1nCmd/jyg-speed-benchmark/actions/runs/47145429524",
+  "release_url": "https://github.com/Am1nCmd/jyg-speed-benchmark/releases/tag/cow-run-47145429524",
+  "pages_url": "https://am1ncmd.github.io/jyg-speed-benchmark/company-of-wellness/",
+  "measured_at_utc": "2026-12-03 16:18 UTC",
+  "period_label": "December 2026",
+  "trigger": "workflow_dispatch",
+  "lighthouse_version": "12.8.2",
+  "total_ok_runs": 50,
+  "total_fail_runs": 0,
+  "sites": [
+    {
+      "slug": "home",
+      "name": "Homepage",
+      "domain": "www.companyofwellness.com/?country=SG",
+      "lighthouse_version": "12.8.2",
+      "fetch_range": [
+        "2026-12-03T16:01:11.790Z",
+        "2026-12-03T16:16:44.186Z"
+      ],
+      "mobile": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "report_html": "reports/47145429524/home-mobile.html",
+        "runs": [
+          {
+            "run": "mobile-run-1",
+            "score": 26,
+            "fcp_s": 4.95,
+            "lcp_s": 9.37,
+            "cls": 0.072,
+            "tbt_ms": 3314,
+            "si_s": 21.63,
+            "ttfb_ms": 16,
+            "mb": 5.82,
+            "acc": 94,
+            "bp": 75,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-2",
+            "score": 29,
+            "fcp_s": 3.64,
+            "lcp_s": 9.34,
+            "cls": 0.072,
+            "tbt_ms": 2436,
+            "si_s": 15.0,
+            "ttfb_ms": 12,
+            "mb": 5.78,
+            "acc": 94,
+            "bp": 75,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-3",
+            "score": 26,
+            "fcp_s": 4.92,
+            "lcp_s": 9.57,
+            "cls": 0.072,
+            "tbt_ms": 2594,
+            "si_s": 17.28,
+            "ttfb_ms": 13,
+            "mb": 5.87,
+            "acc": 94,
+            "bp": 75,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-4",
+            "score": 26,
+            "fcp_s": 4.85,
+            "lcp_s": 11.08,
+            "cls": 0.072,
+            "tbt_ms": 2509,
+            "si_s": 15.03,
+            "ttfb_ms": 14,
+            "mb": 5.83,
+            "acc": 94,
+            "bp": 75,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-5",
+            "score": 32,
+            "fcp_s": 2.46,
+            "lcp_s": 9.13,
+            "cls": 0.075,
+            "tbt_ms": 2705,
+            "si_s": 16.64,
+            "ttfb_ms": 12,
+            "mb": 5.77,
+            "acc": 94,
+            "bp": 75,
+            "seo": 100
+          }
+        ],
+        "score": {
+          "median": 26,
+          "min": 26,
+          "max": 32,
+          "n": 5,
+          "values": [
+            26,
+            26,
+            26,
+            29,
+            32
+          ]
+        },
+        "fcp_s": {
+          "median": 4.85,
+          "min": 2.46,
+          "max": 4.95,
+          "n": 5,
+          "values": [
+            2.46,
+            3.64,
+            4.85,
+            4.92,
+            4.95
+          ]
+        },
+        "lcp_s": {
+          "median": 9.37,
+          "min": 9.13,
+          "max": 11.08,
+          "n": 5,
+          "values": [
+            9.13,
+            9.34,
+            9.37,
+            9.57,
+            11.08
+          ]
+        },
+        "cls": {
+          "median": 0.072,
+          "min": 0.072,
+          "max": 0.075,
+          "n": 5,
+          "values": [
+            0.072,
+            0.072,
+            0.072,
+            0.072,
+            0.075
+          ]
+        },
+        "tbt_ms": {
+          "median": 2594,
+          "min": 2436,
+          "max": 3314,
+          "n": 5,
+          "values": [
+            2436,
+            2509,
+            2594,
+            2705,
+            3314
+          ]
+        },
+        "si_s": {
+          "median": 16.64,
+          "min": 15.0,
+          "max": 21.63,
+          "n": 5,
+          "values": [
+            15.0,
+            15.03,
+            16.64,
+            17.28,
+            21.63
+          ]
+        },
+        "ttfb_ms": {
+          "median": 13,
+          "min": 12,
+          "max": 16,
+          "n": 5,
+          "values": [
+            12,
+            12,
+            13,
+            14,
+            16
+          ]
+        },
+        "mb": {
+          "median": 5.82,
+          "min": 5.77,
+          "max": 5.87,
+          "n": 5,
+          "values": [
+            5.77,
+            5.78,
+            5.82,
+            5.83,
+            5.87
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 26,
+            "min": 26,
+            "max": 32,
+            "n": 5,
+            "values": [
+              26,
+              26,
+              26,
+              29,
+              32
+            ]
+          },
+          "accessibility": {
+            "median": 94,
+            "min": 94,
+            "max": 94,
+            "n": 5,
+            "values": [
+              94,
+              94,
+              94,
+              94,
+              94
+            ]
+          },
+          "best_practices": {
+            "median": 75,
+            "min": 75,
+            "max": 75,
+            "n": 5,
+            "values": [
+              75,
+              75,
+              75,
+              75,
+              75
+            ]
+          },
+          "seo": {
+            "median": 100,
+            "min": 100,
+            "max": 100,
+            "n": 5,
+            "values": [
+              100,
+              100,
+              100,
+              100,
+              100
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 1,487 KiB",
+              "score": 0,
+              "impact_ms": 2400,
+              "impact_kb": 1487,
+              "items_count": 18,
+              "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
+              "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
+              "examples": [
+                "cdn.shopify.com/.../index.js (~213 KiB)",
+                "cdn.shopify.com/.../cart_renderer_v2.js (~190 KiB)",
+                "atome-paylater-fe.s3-accel...amazonaws.com/.../main.js (~162 KiB)",
+                "cdn.shopify.com/.../cm-product-affiliate-widget.js (~153 KiB)",
+                "www.googletagmanager.com/gtag/js (~130 KiB)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 83 KiB",
+              "score": 0,
+              "impact_ms": 450,
+              "impact_kb": 83,
+              "items_count": 5,
+              "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
+              "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
+              "examples": [
+                "www.companyofwellness.com/...b2-9f87-76db28bcd3c1.webp (~41 KiB)",
+                "public-images.judge.me/.../diamond.svg (~19 KiB)",
+                "public-images.judge.me/.../bronze_hollow.svg (~9 KiB)",
+                "public-images.judge.me/.../silver.svg (~8 KiB)",
+                "cdn.shopify.com/.../download.png (~6 KiB)"
+              ]
+            },
+            {
+              "id": "render-blocking-resources",
+              "title": "Eliminate render-blocking resources",
+              "summary": "Est savings of 180 ms",
+              "score": 0,
+              "impact_ms": 175,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Browsers must finish downloading these stylesheets and scripts before drawing the top of the page, leaving visitors looking at a blank screen.",
+              "howto": "Defer non-critical JavaScript (such as sliders, Maps, and lightbox popups), inline tiny above-the-fold CSS, and trim Google Fonts weights loaded in <head>.",
+              "examples": [
+                "cdn.shopify.com/.../cart_v2.css (~922 ms)"
+              ]
+            },
+            {
+              "id": "unminified-javascript",
+              "title": "Minify JavaScript",
+              "summary": "Est savings of 7 KiB",
+              "score": 0,
+              "impact_ms": 150,
+              "impact_kb": 7,
+              "items_count": 2,
+              "why": "Unminified JS wastes mobile download bytes and slows script parsing.",
+              "howto": "Ensure theme/plugin scripts load minified builds (`.min.js`) or enable JS minification cleanly.",
+              "examples": [
+                "cdn.shopify.com/.../appstle-loyalty.js (~5 KiB)",
+                "cdn.shopify.com/.../appstle-loyalty-launcher.js (~3 KiB)"
+              ]
+            },
+            {
+              "id": "uses-text-compression",
+              "title": "Enable text compression",
+              "summary": "Est savings of 198 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 198,
+              "items_count": 5,
+              "why": "Some third-party app scripts (such as the Atome price-divider script) are served uncompressed over mobile connections, transferring redundant text bytes.",
+              "howto": "Review third-party Shopify App Embeds (Atome PayLater, Forms, Monster Upsells, AiCartMax) and unload unused embeds from templates where they are not needed.",
+              "examples": [
+                "atome-paylater-fe.s3-accel...amazonaws.com/.../main.js (~185 KiB)",
+                "adsagentserverprod-ekd5fyg...01.azurefd.net/.../action (~6 KiB)",
+                "adsagentserverprod-ekd5fyg...01.azurefd.net/.../action (~3 KiB)",
+                "www.companyofwellness.com/.../init (~2 KiB)",
+                "n.clarity.ms/collect (~1 KiB)"
+              ]
+            },
+            {
+              "id": "unused-css-rules",
+              "title": "Reduce unused CSS",
+              "summary": "Est savings of 24 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 24,
+              "items_count": 2,
+              "why": "Large theme and plugin stylesheets force phones to download and process styling rules for widgets that do not appear on the homepage.",
+              "howto": "Enable unused-CSS trimming or per-page asset unloading in your performance plugin on staging and verify accordion/mobile-menu styling carefully.",
+              "examples": [
+                ".inspector-layer{cursor:pointer (~13 KiB)",
+                "cdn.shopify.com/.../widget_v3_base.css (~11 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 20 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 20,
+              "items_count": 10,
+              "why": "Polyfills written for very old browsers add extra JavaScript overhead for modern phones and laptops.",
+              "howto": "Update older plugins/themes and avoid shipping unnecessary legacy polyfill bundles where supported.",
+              "examples": [
+                "connect.facebook.net/en_US/fbevents.js (~10 KiB)",
+                "www.companyofwellness.com/...1aepb51891f7m2aaa4eafm.js (~8 KiB)",
+                "connect.facebook.net/.../1949484435478507",
+                "cdn.shopify.com/.../index.js",
+                "cdn.shopify.com/.../cart_renderer_v2.js"
+              ]
+            },
+            {
+              "id": "dom-size",
+              "title": "Avoid an excessive DOM size",
+              "summary": "3,783 elements",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "why": "Too many nested page builder containers increase memory usage and slow layout recalculation on phones.",
+              "howto": "Simplify nested Lumin theme wrapper sections, trim excessive Judge.me/widget markup inside sliders, and reduce inline SVG/hidden DOM loops.",
+              "examples": [
+                "Total DOM Elements: 3783",
+                "Maximum DOM Depth: 23",
+                "Maximum Child Elements: 73"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 6,
+              "why": "Low contrast between text and background colors makes headings and buttons hard to read outdoors or for low-vision visitors.",
+              "howto": "Darken text or add subtle dark overlays behind white text over hero photos until contrast reaches at least 4.5:1 (3:1 for large headings).",
+              "examples": [
+                "<span>",
+                "<a href=\"/pages/the-cw-approach\" class=\"button button--secondary\" st...",
+                "<span class=\"cursor-pointer whitespace-nowrap pr-3 font-sans text-bu..."
+              ]
+            },
+            {
+              "id": "target-size",
+              "title": "Touch targets do not have sufficient size or spacing.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Small or closely packed touch buttons on mobile screens are easy to mistap with a thumb.",
+              "howto": "Ensure mobile buttons, footer links, and pagination controls have comfortable tap height/spacing (at least 24-48px touch area).",
+              "examples": [
+                "<button class=\"navigation-bar__button\" aria-label=\"Next question\">"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "11 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 11,
+              "why": "External ad and analytics pixels rely on third-party cookies that modern browsers are phasing out or blocking.",
+              "howto": "Audit marketing tags (Google Ads, TikTok, Facebook, chat widgets) and migrate essential tracking to first-party or consented loading.",
+              "examples": [
+                "www.clarity.ms/tag/wm62gpmlze",
+                "shop.app/pay/session",
+                "www.facebook.com/tr",
+                "googleads.g.doubleclick.net/.../16703729629",
+                "c.clarity.ms/c.gif"
+              ]
+            },
+            {
+              "id": "errors-in-console",
+              "title": "Browser errors were logged to the console",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Failed network requests (`HTTP 403/404`) or JavaScript runtime exceptions break tracking reliability and lower site quality.",
+              "howto": "Inspect the failing endpoints listed below (e.g. server-side analytics/GTM proxy endpoints returning HTTP 403) and fix routing or Cloudflare WAF exceptions.",
+              "examples": []
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Chrome DevTools flagged browser compatibility, cookie, or resource policy warnings during page load.",
+              "howto": "Review the flagged ad/cookie/CORS sources listed below and align cookie attributes (`SameSite=None; Secure`) or remove unused trackers.",
+              "examples": [
+                "Cookie: www.clarity.ms/tag/wm62gpmlze, shop.app/pay/session",
+                "Content security policy: shop.app/"
+              ]
+            }
+          ],
+          "seo": []
+        },
+        "finding_counts": {
+          "performance": 15,
+          "accessibility": 2,
+          "best_practices": 3,
+          "seo": 0
+        }
+      },
+      "desktop": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "report_html": "reports/47145429524/home-desktop.html",
+        "runs": [
+          {
+            "run": "desktop-run-1",
+            "score": 72,
+            "fcp_s": 1.05,
+            "lcp_s": 1.92,
+            "cls": 0.039,
+            "tbt_ms": 220,
+            "si_s": 4.72,
+            "ttfb_ms": 12,
+            "mb": 5.99,
+            "acc": 97,
+            "bp": 74,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-2",
+            "score": 72,
+            "fcp_s": 1.07,
+            "lcp_s": 1.89,
+            "cls": 0.039,
+            "tbt_ms": 228,
+            "si_s": 4.82,
+            "ttfb_ms": 21,
+            "mb": 6.06,
+            "acc": 97,
+            "bp": 74,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-3",
+            "score": 76,
+            "fcp_s": 1.07,
+            "lcp_s": 1.91,
+            "cls": 0.039,
+            "tbt_ms": 172,
+            "si_s": 4.58,
+            "ttfb_ms": 16,
+            "mb": 6.09,
+            "acc": 97,
+            "bp": 74,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-4",
+            "score": 72,
+            "fcp_s": 1.05,
+            "lcp_s": 1.98,
+            "cls": 0.039,
+            "tbt_ms": 214,
+            "si_s": 4.95,
+            "ttfb_ms": 10,
+            "mb": 6.01,
+            "acc": 97,
+            "bp": 74,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-5",
+            "score": 74,
+            "fcp_s": 1.04,
+            "lcp_s": 1.95,
+            "cls": 0.039,
+            "tbt_ms": 182,
+            "si_s": 4.75,
+            "ttfb_ms": 11,
+            "mb": 6.1,
+            "acc": 97,
+            "bp": 74,
+            "seo": 100
+          }
+        ],
+        "score": {
+          "median": 72,
+          "min": 72,
+          "max": 76,
+          "n": 5,
+          "values": [
+            72,
+            72,
+            72,
+            74,
+            76
+          ]
+        },
+        "fcp_s": {
+          "median": 1.05,
+          "min": 1.04,
+          "max": 1.07,
+          "n": 5,
+          "values": [
+            1.04,
+            1.05,
+            1.05,
+            1.07,
+            1.07
+          ]
+        },
+        "lcp_s": {
+          "median": 1.92,
+          "min": 1.89,
+          "max": 1.98,
+          "n": 5,
+          "values": [
+            1.89,
+            1.91,
+            1.92,
+            1.95,
+            1.98
+          ]
+        },
+        "cls": {
+          "median": 0.039,
+          "min": 0.039,
+          "max": 0.039,
+          "n": 5,
+          "values": [
+            0.039,
+            0.039,
+            0.039,
+            0.039,
+            0.039
+          ]
+        },
+        "tbt_ms": {
+          "median": 214,
+          "min": 172,
+          "max": 228,
+          "n": 5,
+          "values": [
+            172,
+            182,
+            214,
+            220,
+            228
+          ]
+        },
+        "si_s": {
+          "median": 4.75,
+          "min": 4.58,
+          "max": 4.95,
+          "n": 5,
+          "values": [
+            4.58,
+            4.72,
+            4.75,
+            4.82,
+            4.95
+          ]
+        },
+        "ttfb_ms": {
+          "median": 12,
+          "min": 10,
+          "max": 21,
+          "n": 5,
+          "values": [
+            10,
+            11,
+            12,
+            16,
+            21
+          ]
+        },
+        "mb": {
+          "median": 6.06,
+          "min": 5.99,
+          "max": 6.1,
+          "n": 5,
+          "values": [
+            5.99,
+            6.01,
+            6.06,
+            6.09,
+            6.1
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 72,
+            "min": 72,
+            "max": 76,
+            "n": 5,
+            "values": [
+              72,
+              72,
+              72,
+              74,
+              76
+            ]
+          },
+          "accessibility": {
+            "median": 97,
+            "min": 97,
+            "max": 97,
+            "n": 5,
+            "values": [
+              97,
+              97,
+              97,
+              97,
+              97
+            ]
+          },
+          "best_practices": {
+            "median": 74,
+            "min": 74,
+            "max": 74,
+            "n": 5,
+            "values": [
+              74,
+              74,
+              74,
+              74,
+              74
+            ]
+          },
+          "seo": {
+            "median": 100,
+            "min": 100,
+            "max": 100,
+            "n": 5,
+            "values": [
+              100,
+              100,
+              100,
+              100,
+              100
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 1,479 KiB",
+              "score": 0,
+              "impact_ms": 80,
+              "impact_kb": 1479,
+              "items_count": 18,
+              "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
+              "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
+              "examples": [
+                "cdn.shopify.com/.../index.js (~213 KiB)",
+                "cdn.shopify.com/.../cart_renderer_v2.js (~190 KiB)",
+                "atome-paylater-fe.s3-accel...amazonaws.com/.../main.js (~162 KiB)",
+                "cdn.shopify.com/.../cm-product-affiliate-widget.js (~153 KiB)",
+                "www.googletagmanager.com/gtag/js (~120 KiB)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 155 KiB",
+              "score": 0,
+              "impact_ms": 80,
+              "impact_kb": 155,
+              "items_count": 10,
+              "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
+              "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
+              "examples": [
+                "www.companyofwellness.com/.../SG_2.webp (~68 KiB)",
+                "public-images.judge.me/.../diamond.svg (~19 KiB)",
+                "review-images.judgeme.com/...1-img_6165__original.jpeg (~11 KiB)",
+                "review-images.judgeme.com/...__img_9260__original.jpeg (~11 KiB)",
+                "review-images.judgeme.com/...1785__image__original.jpg (~9 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 20 KiB",
+              "score": 0,
+              "impact_ms": 40,
+              "impact_kb": 20,
+              "items_count": 10,
+              "why": "Polyfills written for very old browsers add extra JavaScript overhead for modern phones and laptops.",
+              "howto": "Update older plugins/themes and avoid shipping unnecessary legacy polyfill bundles where supported.",
+              "examples": [
+                "connect.facebook.net/en_US/fbevents.js (~10 KiB)",
+                "www.companyofwellness.com/...1aepb51891f7m2aaa4eafm.js (~8 KiB)",
+                "connect.facebook.net/.../1949484435478507",
+                "cdn.shopify.com/.../index.js",
+                "cdn.shopify.com/.../cart_renderer_v2.js"
+              ]
+            },
+            {
+              "id": "render-blocking-resources",
+              "title": "Eliminate render-blocking resources",
+              "summary": "Est savings of 20 ms",
+              "score": 50,
+              "impact_ms": 17,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Browsers must finish downloading these stylesheets and scripts before drawing the top of the page, leaving visitors looking at a blank screen.",
+              "howto": "Defer non-critical JavaScript (such as sliders, Maps, and lightbox popups), inline tiny above-the-fold CSS, and trim Google Fonts weights loaded in <head>.",
+              "examples": [
+                "cdn.shopify.com/.../cart_v2.css (~263 ms)"
+              ]
+            },
+            {
+              "id": "uses-text-compression",
+              "title": "Enable text compression",
+              "summary": "Est savings of 198 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 198,
+              "items_count": 5,
+              "why": "Some third-party app scripts (such as the Atome price-divider script) are served uncompressed over mobile connections, transferring redundant text bytes.",
+              "howto": "Review third-party Shopify App Embeds (Atome PayLater, Forms, Monster Upsells, AiCartMax) and unload unused embeds from templates where they are not needed.",
+              "examples": [
+                "atome-paylater-fe.s3-accel...amazonaws.com/.../main.js (~185 KiB)",
+                "adsagentserverprod-ekd5fyg...01.azurefd.net/.../action (~5 KiB)",
+                "adsagentserverprod-ekd5fyg...01.azurefd.net/.../action (~3 KiB)",
+                "www.companyofwellness.com/.../init (~2 KiB)",
+                "l.clarity.ms/collect (~2 KiB)"
+              ]
+            },
+            {
+              "id": "uses-responsive-images",
+              "title": "Properly size images",
+              "summary": "Est savings of 82 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 82,
+              "items_count": 3,
+              "why": "Desktop-sized images are being sent to small mobile screens and shrunk down in CSS, wasting bandwidth and decoding time.",
+              "howto": "Serve properly scaled responsive image sizes (`srcset` matching display width) rather than full-resolution originals inside thumbnails and banners.",
+              "examples": [
+                "www.companyofwellness.com/.../C0832-683x1024.webp (~41 KiB)",
+                "www.companyofwellness.com/.../v13-683x1024.webp (~24 KiB)",
+                "www.companyofwellness.com/.../Cheryl_1.webp (~17 KiB)"
+              ]
+            },
+            {
+              "id": "unused-css-rules",
+              "title": "Reduce unused CSS",
+              "summary": "Est savings of 24 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 24,
+              "items_count": 2,
+              "why": "Large theme and plugin stylesheets force phones to download and process styling rules for widgets that do not appear on the homepage.",
+              "howto": "Enable unused-CSS trimming or per-page asset unloading in your performance plugin on staging and verify accordion/mobile-menu styling carefully.",
+              "examples": [
+                ".inspector-layer{cursor:pointer (~13 KiB)",
+                "cdn.shopify.com/.../widget_v3_base.css (~11 KiB)"
+              ]
+            },
+            {
+              "id": "unminified-javascript",
+              "title": "Minify JavaScript",
+              "summary": "Est savings of 7 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 7,
+              "items_count": 2,
+              "why": "Unminified JS wastes mobile download bytes and slows script parsing.",
+              "howto": "Ensure theme/plugin scripts load minified builds (`.min.js`) or enable JS minification cleanly.",
+              "examples": [
+                "cdn.shopify.com/.../appstle-loyalty.js (~5 KiB)",
+                "cdn.shopify.com/.../appstle-loyalty-launcher.js (~3 KiB)"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "why": "Low contrast between text and background colors makes headings and buttons hard to read outdoors or for low-vision visitors.",
+              "howto": "Darken text or add subtle dark overlays behind white text over hero photos until contrast reaches at least 4.5:1 (3:1 for large headings).",
+              "examples": [
+                "<a href=\"/pages/the-cw-approach\" class=\"button button--secondary\" st...",
+                "<span class=\"cursor-pointer whitespace-nowrap pr-3 font-sans text-bu...",
+                "<span>"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "11 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 11,
+              "why": "External ad and analytics pixels rely on third-party cookies that modern browsers are phasing out or blocking.",
+              "howto": "Audit marketing tags (Google Ads, TikTok, Facebook, chat widgets) and migrate essential tracking to first-party or consented loading.",
+              "examples": [
+                "www.clarity.ms/tag/wm62gpmlze",
+                "shop.app/pay/session",
+                "www.facebook.com/tr",
+                "googleads.g.doubleclick.net/.../16703729629",
+                "c.clarity.ms/c.gif"
+              ]
+            },
+            {
+              "id": "errors-in-console",
+              "title": "Browser errors were logged to the console",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Failed network requests (`HTTP 403/404`) or JavaScript runtime exceptions break tracking reliability and lower site quality.",
+              "howto": "Inspect the failing endpoints listed below (e.g. server-side analytics/GTM proxy endpoints returning HTTP 403) and fix routing or Cloudflare WAF exceptions.",
+              "examples": []
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Chrome DevTools flagged browser compatibility, cookie, or resource policy warnings during page load.",
+              "howto": "Review the flagged ad/cookie/CORS sources listed below and align cookie attributes (`SameSite=None; Secure`) or remove unused trackers.",
+              "examples": [
+                "Cookie: www.clarity.ms/tag/wm62gpmlze, shop.app/pay/session",
+                "Content security policy: shop.app/"
+              ]
+            }
+          ],
+          "seo": []
+        },
+        "finding_counts": {
+          "performance": 15,
+          "accessibility": 1,
+          "best_practices": 3,
+          "seo": 0
+        }
+      }
+    },
+    {
+      "slug": "collection-weight",
+      "name": "Collection: Weight Management",
+      "domain": "www.companyofwellness.com/collections/weight-management?country=SG",
+      "lighthouse_version": "12.8.2",
+      "fetch_range": [
+        "2026-12-03T16:01:29.903Z",
+        "2026-12-03T16:14:31.549Z"
+      ],
+      "mobile": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "report_html": "reports/47145429524/collection-weight-mobile.html",
+        "runs": [
+          {
+            "run": "mobile-run-1",
+            "score": 28,
+            "fcp_s": 5.43,
+            "lcp_s": 9.55,
+            "cls": 0.072,
+            "tbt_ms": 1518,
+            "si_s": 19.91,
+            "ttfb_ms": 221,
+            "mb": 8.18,
+            "acc": 94,
+            "bp": 75,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-2",
+            "score": 31,
+            "fcp_s": 4.97,
+            "lcp_s": 7.6,
+            "cls": 0.072,
+            "tbt_ms": 1330,
+            "si_s": 16.74,
+            "ttfb_ms": 20,
+            "mb": 8.15,
+            "acc": 94,
+            "bp": 75,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-3",
+            "score": 30,
+            "fcp_s": 4.93,
+            "lcp_s": 8.23,
+            "cls": 0.072,
+            "tbt_ms": 1367,
+            "si_s": 16.68,
+            "ttfb_ms": 11,
+            "mb": 8.2,
+            "acc": 94,
+            "bp": 75,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-4",
+            "score": 32,
+            "fcp_s": 4.03,
+            "lcp_s": 7.85,
+            "cls": 0.072,
+            "tbt_ms": 1322,
+            "si_s": 14.5,
+            "ttfb_ms": 19,
+            "mb": 8.15,
+            "acc": 94,
+            "bp": 75,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-5",
+            "score": 32,
+            "fcp_s": 4.92,
+            "lcp_s": 7.55,
+            "cls": 0.072,
+            "tbt_ms": 1236,
+            "si_s": 16.53,
+            "ttfb_ms": 19,
+            "mb": 8.2,
+            "acc": 94,
+            "bp": 75,
+            "seo": 100
+          }
+        ],
+        "score": {
+          "median": 31,
+          "min": 28,
+          "max": 32,
+          "n": 5,
+          "values": [
+            28,
+            30,
+            31,
+            32,
+            32
+          ]
+        },
+        "fcp_s": {
+          "median": 4.93,
+          "min": 4.03,
+          "max": 5.43,
+          "n": 5,
+          "values": [
+            4.03,
+            4.92,
+            4.93,
+            4.97,
+            5.43
+          ]
+        },
+        "lcp_s": {
+          "median": 7.85,
+          "min": 7.55,
+          "max": 9.55,
+          "n": 5,
+          "values": [
+            7.55,
+            7.6,
+            7.85,
+            8.23,
+            9.55
+          ]
+        },
+        "cls": {
+          "median": 0.072,
+          "min": 0.072,
+          "max": 0.072,
+          "n": 5,
+          "values": [
+            0.072,
+            0.072,
+            0.072,
+            0.072,
+            0.072
+          ]
+        },
+        "tbt_ms": {
+          "median": 1330,
+          "min": 1236,
+          "max": 1518,
+          "n": 5,
+          "values": [
+            1236,
+            1322,
+            1330,
+            1367,
+            1518
+          ]
+        },
+        "si_s": {
+          "median": 16.68,
+          "min": 14.5,
+          "max": 19.91,
+          "n": 5,
+          "values": [
+            14.5,
+            16.53,
+            16.68,
+            16.74,
+            19.91
+          ]
+        },
+        "ttfb_ms": {
+          "median": 19,
+          "min": 11,
+          "max": 221,
+          "n": 5,
+          "values": [
+            11,
+            19,
+            19,
+            20,
+            221
+          ]
+        },
+        "mb": {
+          "median": 8.18,
+          "min": 8.15,
+          "max": 8.2,
+          "n": 5,
+          "values": [
+            8.15,
+            8.15,
+            8.18,
+            8.2,
+            8.2
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 31,
+            "min": 28,
+            "max": 32,
+            "n": 5,
+            "values": [
+              28,
+              30,
+              31,
+              32,
+              32
+            ]
+          },
+          "accessibility": {
+            "median": 94,
+            "min": 94,
+            "max": 94,
+            "n": 5,
+            "values": [
+              94,
+              94,
+              94,
+              94,
+              94
+            ]
+          },
+          "best_practices": {
+            "median": 75,
+            "min": 75,
+            "max": 75,
+            "n": 5,
+            "values": [
+              75,
+              75,
+              75,
+              75,
+              75
+            ]
+          },
+          "seo": {
+            "median": 100,
+            "min": 100,
+            "max": 100,
+            "n": 5,
+            "values": [
+              100,
+              100,
+              100,
+              100,
+              100
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 1,531 KiB",
+              "score": 0,
+              "impact_ms": 1500,
+              "impact_kb": 1531,
+              "items_count": 19,
+              "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
+              "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
+              "examples": [
+                "cdn.shopify.com/.../index.js (~213 KiB)",
+                "cdn.shopify.com/.../cart_renderer_v2.js (~190 KiB)",
+                "atome-paylater-fe.s3-accel...amazonaws.com/.../main.js (~162 KiB)",
+                "cdn.shopify.com/.../cm-product-affiliate-widget.js (~153 KiB)",
+                "www.googletagmanager.com/gtag/js (~130 KiB)"
+              ]
+            },
+            {
+              "id": "render-blocking-resources",
+              "title": "Eliminate render-blocking resources",
+              "summary": "Est savings of 310 ms",
+              "score": 0,
+              "impact_ms": 308,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Browsers must finish downloading these stylesheets and scripts before drawing the top of the page, leaving visitors looking at a blank screen.",
+              "howto": "Defer non-critical JavaScript (such as sliders, Maps, and lightbox popups), inline tiny above-the-fold CSS, and trim Google Fonts weights loaded in <head>.",
+              "examples": [
+                "cdn.shopify.com/.../cart_v2.css (~922 ms)"
+              ]
+            },
+            {
+              "id": "uses-text-compression",
+              "title": "Enable text compression",
+              "summary": "Est savings of 198 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 198,
+              "items_count": 5,
+              "why": "Some third-party app scripts (such as the Atome price-divider script) are served uncompressed over mobile connections, transferring redundant text bytes.",
+              "howto": "Review third-party Shopify App Embeds (Atome PayLater, Forms, Monster Upsells, AiCartMax) and unload unused embeds from templates where they are not needed.",
+              "examples": [
+                "atome-paylater-fe.s3-accel...amazonaws.com/.../main.js (~185 KiB)",
+                "adsagentserverprod-ekd5fyg...01.azurefd.net/.../action (~6 KiB)",
+                "adsagentserverprod-ekd5fyg...01.azurefd.net/.../action (~2 KiB)",
+                "p.clarity.ms/collect (~2 KiB)",
+                "www.companyofwellness.com/.../init (~2 KiB)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 64 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 64,
+              "items_count": 5,
+              "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
+              "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
+              "examples": [
+                "www.companyofwellness.com/...nail.0000000000_1066x.jpg (~24 KiB)",
+                "public-images.judge.me/.../diamond.svg (~19 KiB)",
+                "public-images.judge.me/.../bronze_hollow.svg (~9 KiB)",
+                "public-images.judge.me/.../silver.svg (~8 KiB)",
+                "cdn.shopify.com/.../download.png (~4 KiB)"
+              ]
+            },
+            {
+              "id": "unused-css-rules",
+              "title": "Reduce unused CSS",
+              "summary": "Est savings of 24 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 24,
+              "items_count": 2,
+              "why": "Large theme and plugin stylesheets force phones to download and process styling rules for widgets that do not appear on the homepage.",
+              "howto": "Enable unused-CSS trimming or per-page asset unloading in your performance plugin on staging and verify accordion/mobile-menu styling carefully.",
+              "examples": [
+                ".inspector-layer{cursor:pointer (~13 KiB)",
+                "cdn.shopify.com/.../widget_v3_base.css (~11 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 20 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 20,
+              "items_count": 10,
+              "why": "Polyfills written for very old browsers add extra JavaScript overhead for modern phones and laptops.",
+              "howto": "Update older plugins/themes and avoid shipping unnecessary legacy polyfill bundles where supported.",
+              "examples": [
+                "connect.facebook.net/en_US/fbevents.js (~10 KiB)",
+                "www.companyofwellness.com/...1aepb51891f7m2aaa4eafm.js (~8 KiB)",
+                "connect.facebook.net/.../1949484435478507",
+                "cdn.shopify.com/.../index.js",
+                "cdn.shopify.com/.../cart_renderer_v2.js"
+              ]
+            },
+            {
+              "id": "unminified-javascript",
+              "title": "Minify JavaScript",
+              "summary": "Est savings of 10 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 10,
+              "items_count": 3,
+              "why": "Unminified JS wastes mobile download bytes and slows script parsing.",
+              "howto": "Ensure theme/plugin scripts load minified builds (`.min.js`) or enable JS minification cleanly.",
+              "examples": [
+                "cdn.shopify.com/.../appstle-loyalty.js (~5 KiB)",
+                "d3d72pzpw4jrwn.cloudfront.net/.../mustache.js (~3 KiB)",
+                "cdn.shopify.com/.../appstle-loyalty-launcher.js (~3 KiB)"
+              ]
+            },
+            {
+              "id": "dom-size",
+              "title": "Avoid an excessive DOM size",
+              "summary": "3,418 elements",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "why": "Too many nested page builder containers increase memory usage and slow layout recalculation on phones.",
+              "howto": "Simplify nested Lumin theme wrapper sections, trim excessive Judge.me/widget markup inside sliders, and reduce inline SVG/hidden DOM loops.",
+              "examples": [
+                "Total DOM Elements: 3418",
+                "Maximum DOM Depth: 23",
+                "Maximum Child Elements: 73"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 10,
+              "why": "Low contrast between text and background colors makes headings and buttons hard to read outdoors or for low-vision visitors.",
+              "howto": "Darken text or add subtle dark overlays behind white text over hero photos until contrast reaches at least 4.5:1 (3:1 for large headings).",
+              "examples": [
+                "<span>",
+                "<span id=\"Badge-template--28288819986595__product-grid-8794079002787...",
+                "<a href=\"/collections/weight-management/products/kcal-cut\" id=\"quick...",
+                "<a href=\"/collections/weight-management/products/kcal-cut-daily\" id=...",
+                "<span id=\"Badge-template--28288819986595__product-grid-8795234369699..."
+              ]
+            },
+            {
+              "id": "target-size",
+              "title": "Touch targets do not have sufficient size or spacing.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Small or closely packed touch buttons on mobile screens are easy to mistap with a thumb.",
+              "howto": "Ensure mobile buttons, footer links, and pagination controls have comfortable tap height/spacing (at least 24-48px touch area).",
+              "examples": [
+                "<button class=\"navigation-bar__button\" aria-label=\"Next question\">"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "11 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 11,
+              "why": "External ad and analytics pixels rely on third-party cookies that modern browsers are phasing out or blocking.",
+              "howto": "Audit marketing tags (Google Ads, TikTok, Facebook, chat widgets) and migrate essential tracking to first-party or consented loading.",
+              "examples": [
+                "www.clarity.ms/tag/wm62gpmlze",
+                "shop.app/pay/session",
+                "www.facebook.com/tr",
+                "googleads.g.doubleclick.net/.../16703729629",
+                "c.clarity.ms/c.gif"
+              ]
+            },
+            {
+              "id": "errors-in-console",
+              "title": "Browser errors were logged to the console",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 6,
+              "why": "Failed network requests (`HTTP 403/404`) or JavaScript runtime exceptions break tracking reliability and lower site quality.",
+              "howto": "Inspect the failing endpoints listed below (e.g. server-side analytics/GTM proxy endpoints returning HTTP 403) and fix routing or Cloudflare WAF exceptions.",
+              "examples": [
+                "Access to fetch at 'https://otlp-http-production.shopifysvc.com/v1/metrics' from origin 'h (www.companyofwellness.com/...ections/weight-management)",
+                "Failed to load resource: net::ERR_FAILED (otlp-http-production.shopifysvc.com/v1/metrics)",
+                "TypeError: Failed to fetch\n    at window2.fetch (https://www.companyofwellness.com/cdn/sho (www.companyofwellness.com/...ents_listener-819172a8.js)"
+              ]
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Chrome DevTools flagged browser compatibility, cookie, or resource policy warnings during page load.",
+              "howto": "Review the flagged ad/cookie/CORS sources listed below and align cookie attributes (`SameSite=None; Secure`) or remove unused trackers.",
+              "examples": [
+                "Cookie: www.clarity.ms/tag/wm62gpmlze, shop.app/pay/session"
+              ]
+            }
+          ],
+          "seo": []
+        },
+        "finding_counts": {
+          "performance": 15,
+          "accessibility": 2,
+          "best_practices": 3,
+          "seo": 0
+        }
+      },
+      "desktop": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "report_html": "reports/47145429524/collection-weight-desktop.html",
+        "runs": [
+          {
+            "run": "desktop-run-1",
+            "score": 84,
+            "fcp_s": 1.04,
+            "lcp_s": 1.68,
+            "cls": 0.039,
+            "tbt_ms": 40,
+            "si_s": 3.08,
+            "ttfb_ms": 17,
+            "mb": 8.24,
+            "acc": 97,
+            "bp": 74,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-2",
+            "score": 83,
+            "fcp_s": 1.04,
+            "lcp_s": 1.8,
+            "cls": 0.039,
+            "tbt_ms": 58,
+            "si_s": 3.06,
+            "ttfb_ms": 65,
+            "mb": 8.24,
+            "acc": 97,
+            "bp": 74,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-3",
+            "score": 87,
+            "fcp_s": 0.66,
+            "lcp_s": 1.54,
+            "cls": 0.039,
+            "tbt_ms": 40,
+            "si_s": 2.83,
+            "ttfb_ms": 29,
+            "mb": 8.2,
+            "acc": 97,
+            "bp": 74,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-4",
+            "score": 83,
+            "fcp_s": 1.04,
+            "lcp_s": 1.86,
+            "cls": 0.039,
+            "tbt_ms": 35,
+            "si_s": 2.93,
+            "ttfb_ms": 20,
+            "mb": 8.23,
+            "acc": 94,
+            "bp": 74,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-5",
+            "score": 85,
+            "fcp_s": 1.04,
+            "lcp_s": 1.64,
+            "cls": 0.039,
+            "tbt_ms": 41,
+            "si_s": 2.9,
+            "ttfb_ms": 13,
+            "mb": 8.23,
+            "acc": 94,
+            "bp": 74,
+            "seo": 100
+          }
+        ],
+        "score": {
+          "median": 84,
+          "min": 83,
+          "max": 87,
+          "n": 5,
+          "values": [
+            83,
+            83,
+            84,
+            85,
+            87
+          ]
+        },
+        "fcp_s": {
+          "median": 1.04,
+          "min": 0.66,
+          "max": 1.04,
+          "n": 5,
+          "values": [
+            0.66,
+            1.04,
+            1.04,
+            1.04,
+            1.04
+          ]
+        },
+        "lcp_s": {
+          "median": 1.68,
+          "min": 1.54,
+          "max": 1.86,
+          "n": 5,
+          "values": [
+            1.54,
+            1.64,
+            1.68,
+            1.8,
+            1.86
+          ]
+        },
+        "cls": {
+          "median": 0.039,
+          "min": 0.039,
+          "max": 0.039,
+          "n": 5,
+          "values": [
+            0.039,
+            0.039,
+            0.039,
+            0.039,
+            0.039
+          ]
+        },
+        "tbt_ms": {
+          "median": 40,
+          "min": 35,
+          "max": 58,
+          "n": 5,
+          "values": [
+            35,
+            40,
+            40,
+            41,
+            58
+          ]
+        },
+        "si_s": {
+          "median": 2.93,
+          "min": 2.83,
+          "max": 3.08,
+          "n": 5,
+          "values": [
+            2.83,
+            2.9,
+            2.93,
+            3.06,
+            3.08
+          ]
+        },
+        "ttfb_ms": {
+          "median": 20,
+          "min": 13,
+          "max": 65,
+          "n": 5,
+          "values": [
+            13,
+            17,
+            20,
+            29,
+            65
+          ]
+        },
+        "mb": {
+          "median": 8.23,
+          "min": 8.2,
+          "max": 8.24,
+          "n": 5,
+          "values": [
+            8.2,
+            8.23,
+            8.23,
+            8.24,
+            8.24
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 84,
+            "min": 83,
+            "max": 87,
+            "n": 5,
+            "values": [
+              83,
+              83,
+              84,
+              85,
+              87
+            ]
+          },
+          "accessibility": {
+            "median": 97,
+            "min": 94,
+            "max": 97,
+            "n": 5,
+            "values": [
+              94,
+              94,
+              97,
+              97,
+              97
+            ]
+          },
+          "best_practices": {
+            "median": 74,
+            "min": 74,
+            "max": 74,
+            "n": 5,
+            "values": [
+              74,
+              74,
+              74,
+              74,
+              74
+            ]
+          },
+          "seo": {
+            "median": 100,
+            "min": 100,
+            "max": 100,
+            "n": 5,
+            "values": [
+              100,
+              100,
+              100,
+              100,
+              100
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 1,503 KiB",
+              "score": 0,
+              "impact_ms": 240,
+              "impact_kb": 1503,
+              "items_count": 18,
+              "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
+              "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
+              "examples": [
+                "cdn.shopify.com/.../index.js (~213 KiB)",
+                "cdn.shopify.com/.../cart_renderer_v2.js (~190 KiB)",
+                "atome-paylater-fe.s3-accel...amazonaws.com/.../main.js (~162 KiB)",
+                "cdn.shopify.com/.../cm-product-affiliate-widget.js (~153 KiB)",
+                "www.googletagmanager.com/gtag/js (~120 KiB)"
+              ]
+            },
+            {
+              "id": "uses-text-compression",
+              "title": "Enable text compression",
+              "summary": "Est savings of 198 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 198,
+              "items_count": 5,
+              "why": "Some third-party app scripts (such as the Atome price-divider script) are served uncompressed over mobile connections, transferring redundant text bytes.",
+              "howto": "Review third-party Shopify App Embeds (Atome PayLater, Forms, Monster Upsells, AiCartMax) and unload unused embeds from templates where they are not needed.",
+              "examples": [
+                "atome-paylater-fe.s3-accel...amazonaws.com/.../main.js (~185 KiB)",
+                "adsagentserverprod-ekd5fyg...01.azurefd.net/.../action (~6 KiB)",
+                "adsagentserverprod-ekd5fyg...01.azurefd.net/.../action (~3 KiB)",
+                "www.companyofwellness.com/.../init (~2 KiB)",
+                "e.clarity.ms/collect (~2 KiB)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 110 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 110,
+              "items_count": 10,
+              "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
+              "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
+              "examples": [
+                "www.companyofwellness.com/...nail.0000000000_1066x.jpg (~24 KiB)",
+                "public-images.judge.me/.../diamond.svg (~19 KiB)",
+                "review-images.judgeme.com/...1-img_6165__original.jpeg (~11 KiB)",
+                "review-images.judgeme.com/...__img_9260__original.jpeg (~11 KiB)",
+                "review-images.judgeme.com/...1785__image__original.jpg (~9 KiB)"
+              ]
+            },
+            {
+              "id": "uses-responsive-images",
+              "title": "Properly size images",
+              "summary": "Est savings of 52 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 52,
+              "items_count": 1,
+              "why": "Desktop-sized images are being sent to small mobile screens and shrunk down in CSS, wasting bandwidth and decoding time.",
+              "howto": "Serve properly scaled responsive image sizes (`srcset` matching display width) rather than full-resolution originals inside thumbnails and banners.",
+              "examples": [
+                "www.companyofwellness.com/..._Juice_Instagram_Post.gif (~52 KiB)"
+              ]
+            },
+            {
+              "id": "unused-css-rules",
+              "title": "Reduce unused CSS",
+              "summary": "Est savings of 24 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 24,
+              "items_count": 2,
+              "why": "Large theme and plugin stylesheets force phones to download and process styling rules for widgets that do not appear on the homepage.",
+              "howto": "Enable unused-CSS trimming or per-page asset unloading in your performance plugin on staging and verify accordion/mobile-menu styling carefully.",
+              "examples": [
+                ".inspector-layer{cursor:pointer (~13 KiB)",
+                "cdn.shopify.com/.../widget_v3_base.css (~11 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 20 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 20,
+              "items_count": 10,
+              "why": "Polyfills written for very old browsers add extra JavaScript overhead for modern phones and laptops.",
+              "howto": "Update older plugins/themes and avoid shipping unnecessary legacy polyfill bundles where supported.",
+              "examples": [
+                "connect.facebook.net/en_US/fbevents.js (~10 KiB)",
+                "www.companyofwellness.com/...1aepb51891f7m2aaa4eafm.js (~8 KiB)",
+                "connect.facebook.net/.../1949484435478507",
+                "cdn.shopify.com/.../index.js",
+                "cdn.shopify.com/.../cart_renderer_v2.js"
+              ]
+            },
+            {
+              "id": "unminified-javascript",
+              "title": "Minify JavaScript",
+              "summary": "Est savings of 7 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 7,
+              "items_count": 2,
+              "why": "Unminified JS wastes mobile download bytes and slows script parsing.",
+              "howto": "Ensure theme/plugin scripts load minified builds (`.min.js`) or enable JS minification cleanly.",
+              "examples": [
+                "cdn.shopify.com/.../appstle-loyalty.js (~5 KiB)",
+                "cdn.shopify.com/.../appstle-loyalty-launcher.js (~3 KiB)"
+              ]
+            },
+            {
+              "id": "bootup-time",
+              "title": "Reduce JavaScript execution time",
+              "summary": "3.5 s",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 13,
+              "why": "Slow JavaScript execution stalls page interactivity and causes high Total Blocking Time on mid-range smartphones.",
+              "howto": "Inspect the slowest scripts listed below: avoid combining everything into one giant JS file, delay heatmaps/widgets, and trim heavy animations.",
+              "examples": [
+                "www.companyofwellness.com/...1aepb51891f7m2aaa4eafm.js (4,176 ms CPU)",
+                "www.companyofwellness.com/...ections/weight-management (2,896 ms CPU)",
+                "Unattributable (864 ms CPU)",
+                "scripts.clarity.ms/0.8.77/clarity.js (378 ms CPU)",
+                "adsagentclientafd-b7hqhjdr.../chunk-client-C9ltheis.js (241 ms CPU)"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 8,
+              "why": "Low contrast between text and background colors makes headings and buttons hard to read outdoors or for low-vision visitors.",
+              "howto": "Darken text or add subtle dark overlays behind white text over hero photos until contrast reaches at least 4.5:1 (3:1 for large headings).",
+              "examples": [
+                "<span id=\"Badge-template--28288819986595__product-grid-8794079002787...",
+                "<a href=\"/collections/weight-management/products/kcal-cut\" id=\"quick...",
+                "<a href=\"/collections/weight-management/products/kcal-cut-daily\" id=...",
+                "<span id=\"Badge-template--28288819986595__product-grid-8795234369699...",
+                "<span>"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "11 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 11,
+              "why": "External ad and analytics pixels rely on third-party cookies that modern browsers are phasing out or blocking.",
+              "howto": "Audit marketing tags (Google Ads, TikTok, Facebook, chat widgets) and migrate essential tracking to first-party or consented loading.",
+              "examples": [
+                "www.clarity.ms/tag/wm62gpmlze",
+                "shop.app/pay/session",
+                "www.facebook.com/tr",
+                "googleads.g.doubleclick.net/.../16703729629",
+                "c.clarity.ms/c.gif"
+              ]
+            },
+            {
+              "id": "errors-in-console",
+              "title": "Browser errors were logged to the console",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Failed network requests (`HTTP 403/404`) or JavaScript runtime exceptions break tracking reliability and lower site quality.",
+              "howto": "Inspect the failing endpoints listed below (e.g. server-side analytics/GTM proxy endpoints returning HTTP 403) and fix routing or Cloudflare WAF exceptions.",
+              "examples": []
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Chrome DevTools flagged browser compatibility, cookie, or resource policy warnings during page load.",
+              "howto": "Review the flagged ad/cookie/CORS sources listed below and align cookie attributes (`SameSite=None; Secure`) or remove unused trackers.",
+              "examples": [
+                "Cookie: www.clarity.ms/tag/wm62gpmlze, shop.app/pay/session"
+              ]
+            }
+          ],
+          "seo": []
+        },
+        "finding_counts": {
+          "performance": 15,
+          "accessibility": 1,
+          "best_practices": 3,
+          "seo": 0
+        }
+      }
+    },
+    {
+      "slug": "product-triple-b",
+      "name": "Product: Triple B",
+      "domain": "www.companyofwellness.com/products/triple-b?country=SG",
+      "lighthouse_version": "12.8.2",
+      "fetch_range": [
+        "2026-12-03T16:01:05.458Z",
+        "2026-12-03T16:16:57.008Z"
+      ],
+      "mobile": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "report_html": "reports/47145429524/product-triple-b-mobile.html",
+        "runs": [
+          {
+            "run": "mobile-run-1",
+            "score": 25,
+            "fcp_s": 5.29,
+            "lcp_s": 7.99,
+            "cls": 0.072,
+            "tbt_ms": 4711,
+            "si_s": 21.78,
+            "ttfb_ms": 14,
+            "mb": 6.26,
+            "acc": 93,
+            "bp": 75,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-2",
+            "score": 28,
+            "fcp_s": 5.07,
+            "lcp_s": 6.8,
+            "cls": 0.004,
+            "tbt_ms": 4554,
+            "si_s": 19.81,
+            "ttfb_ms": 11,
+            "mb": 6.27,
+            "acc": 93,
+            "bp": 75,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-3",
+            "score": 31,
+            "fcp_s": 3.88,
+            "lcp_s": 5.45,
+            "cls": 0.072,
+            "tbt_ms": 4527,
+            "si_s": 21.51,
+            "ttfb_ms": 7,
+            "mb": 6.24,
+            "acc": 93,
+            "bp": 75,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-4",
+            "score": 28,
+            "fcp_s": 5.08,
+            "lcp_s": 6.8,
+            "cls": 0.004,
+            "tbt_ms": 4631,
+            "si_s": 20.14,
+            "ttfb_ms": 11,
+            "mb": 6.14,
+            "acc": 93,
+            "bp": 75,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-5",
+            "score": 29,
+            "fcp_s": 5.15,
+            "lcp_s": 5.75,
+            "cls": 0.072,
+            "tbt_ms": 4751,
+            "si_s": 21.68,
+            "ttfb_ms": 10,
+            "mb": 6.24,
+            "acc": 93,
+            "bp": 75,
+            "seo": 92
+          }
+        ],
+        "score": {
+          "median": 28,
+          "min": 25,
+          "max": 31,
+          "n": 5,
+          "values": [
+            25,
+            28,
+            28,
+            29,
+            31
+          ]
+        },
+        "fcp_s": {
+          "median": 5.08,
+          "min": 3.88,
+          "max": 5.29,
+          "n": 5,
+          "values": [
+            3.88,
+            5.07,
+            5.08,
+            5.15,
+            5.29
+          ]
+        },
+        "lcp_s": {
+          "median": 6.8,
+          "min": 5.45,
+          "max": 7.99,
+          "n": 5,
+          "values": [
+            5.45,
+            5.75,
+            6.8,
+            6.8,
+            7.99
+          ]
+        },
+        "cls": {
+          "median": 0.072,
+          "min": 0.004,
+          "max": 0.072,
+          "n": 5,
+          "values": [
+            0.004,
+            0.004,
+            0.072,
+            0.072,
+            0.072
+          ]
+        },
+        "tbt_ms": {
+          "median": 4631,
+          "min": 4527,
+          "max": 4751,
+          "n": 5,
+          "values": [
+            4527,
+            4554,
+            4631,
+            4711,
+            4751
+          ]
+        },
+        "si_s": {
+          "median": 21.51,
+          "min": 19.81,
+          "max": 21.78,
+          "n": 5,
+          "values": [
+            19.81,
+            20.14,
+            21.51,
+            21.68,
+            21.78
+          ]
+        },
+        "ttfb_ms": {
+          "median": 11,
+          "min": 7,
+          "max": 14,
+          "n": 5,
+          "values": [
+            7,
+            10,
+            11,
+            11,
+            14
+          ]
+        },
+        "mb": {
+          "median": 6.24,
+          "min": 6.14,
+          "max": 6.27,
+          "n": 5,
+          "values": [
+            6.14,
+            6.24,
+            6.24,
+            6.26,
+            6.27
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 28,
+            "min": 25,
+            "max": 31,
+            "n": 5,
+            "values": [
+              25,
+              28,
+              28,
+              29,
+              31
+            ]
+          },
+          "accessibility": {
+            "median": 93,
+            "min": 93,
+            "max": 93,
+            "n": 5,
+            "values": [
+              93,
+              93,
+              93,
+              93,
+              93
+            ]
+          },
+          "best_practices": {
+            "median": 75,
+            "min": 75,
+            "max": 75,
+            "n": 5,
+            "values": [
+              75,
+              75,
+              75,
+              75,
+              75
+            ]
+          },
+          "seo": {
+            "median": 92,
+            "min": 92,
+            "max": 92,
+            "n": 5,
+            "values": [
+              92,
+              92,
+              92,
+              92,
+              92
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 1,507 KiB",
+              "score": 0,
+              "impact_ms": 1500,
+              "impact_kb": 1507,
+              "items_count": 19,
+              "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
+              "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
+              "examples": [
+                "cdn.shopify.com/.../index.js (~213 KiB)",
+                "cdn.shopify.com/.../cart_renderer_v2.js (~188 KiB)",
+                "atome-paylater-fe.s3-accel...amazonaws.com/.../main.js (~161 KiB)",
+                "cdn.shopify.com/.../cm-product-affiliate-widget.js (~143 KiB)",
+                "www.googletagmanager.com/gtag/js (~130 KiB)"
+              ]
+            },
+            {
+              "id": "render-blocking-resources",
+              "title": "Eliminate render-blocking resources",
+              "summary": "Est savings of 190 ms",
+              "score": 0,
+              "impact_ms": 192,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Browsers must finish downloading these stylesheets and scripts before drawing the top of the page, leaving visitors looking at a blank screen.",
+              "howto": "Defer non-critical JavaScript (such as sliders, Maps, and lightbox popups), inline tiny above-the-fold CSS, and trim Google Fonts weights loaded in <head>.",
+              "examples": [
+                "cdn.shopify.com/.../cart_v2.css (~931 ms)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 27 KiB",
+              "score": 0,
+              "impact_ms": 150,
+              "impact_kb": 27,
+              "items_count": 11,
+              "why": "Polyfills written for very old browsers add extra JavaScript overhead for modern phones and laptops.",
+              "howto": "Update older plugins/themes and avoid shipping unnecessary legacy polyfill bundles where supported.",
+              "examples": [
+                "connect.facebook.net/en_US/fbevents.js (~10 KiB)",
+                "www.companyofwellness.com/...1aepb51891f7m2aaa4eafm.js (~8 KiB)",
+                "www.companyofwellness.com/.../portable-wallets.en.js (~7 KiB)",
+                "connect.facebook.net/.../1949484435478507",
+                "cdn.shopify.com/.../index.js"
+              ]
+            },
+            {
+              "id": "unminified-javascript",
+              "title": "Minify JavaScript",
+              "summary": "Est savings of 10 KiB",
+              "score": 0,
+              "impact_ms": 150,
+              "impact_kb": 10,
+              "items_count": 3,
+              "why": "Unminified JS wastes mobile download bytes and slows script parsing.",
+              "howto": "Ensure theme/plugin scripts load minified builds (`.min.js`) or enable JS minification cleanly.",
+              "examples": [
+                "cdn.shopify.com/.../appstle-loyalty.js (~5 KiB)",
+                "d3d72pzpw4jrwn.cloudfront.net/.../mustache.js (~3 KiB)",
+                "cdn.shopify.com/.../appstle-loyalty-launcher.js (~3 KiB)"
+              ]
+            },
+            {
+              "id": "uses-text-compression",
+              "title": "Enable text compression",
+              "summary": "Est savings of 197 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 197,
+              "items_count": 4,
+              "why": "Some third-party app scripts (such as the Atome price-divider script) are served uncompressed over mobile connections, transferring redundant text bytes.",
+              "howto": "Review third-party Shopify App Embeds (Atome PayLater, Forms, Monster Upsells, AiCartMax) and unload unused embeds from templates where they are not needed.",
+              "examples": [
+                "atome-paylater-fe.s3-accel...amazonaws.com/.../main.js (~185 KiB)",
+                "adsagentserverprod-ekd5fyg...01.azurefd.net/.../action (~6 KiB)",
+                "adsagentserverprod-ekd5fyg...01.azurefd.net/.../action (~3 KiB)",
+                "www.companyofwellness.com/.../init (~2 KiB)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 42 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 42,
+              "items_count": 4,
+              "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
+              "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
+              "examples": [
+                "public-images.judge.me/.../diamond.svg (~19 KiB)",
+                "public-images.judge.me/.../bronze_hollow.svg (~9 KiB)",
+                "public-images.judge.me/.../silver.svg (~8 KiB)",
+                "cdn.shopify.com/.../download.png (~6 KiB)"
+              ]
+            },
+            {
+              "id": "unused-css-rules",
+              "title": "Reduce unused CSS",
+              "summary": "Est savings of 24 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 24,
+              "items_count": 2,
+              "why": "Large theme and plugin stylesheets force phones to download and process styling rules for widgets that do not appear on the homepage.",
+              "howto": "Enable unused-CSS trimming or per-page asset unloading in your performance plugin on staging and verify accordion/mobile-menu styling carefully.",
+              "examples": [
+                ".inspector-layer{cursor:pointer (~13 KiB)",
+                "cdn.shopify.com/.../widget_v3_base.css (~11 KiB)"
+              ]
+            },
+            {
+              "id": "dom-size",
+              "title": "Avoid an excessive DOM size",
+              "summary": "4,556 elements",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "why": "Too many nested page builder containers increase memory usage and slow layout recalculation on phones.",
+              "howto": "Simplify nested Lumin theme wrapper sections, trim excessive Judge.me/widget markup inside sliders, and reduce inline SVG/hidden DOM loops.",
+              "examples": [
+                "Total DOM Elements: 4556",
+                "Maximum DOM Depth: 23",
+                "Maximum Child Elements: 92"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 13,
+              "why": "Low contrast between text and background colors makes headings and buttons hard to read outdoors or for low-vision visitors.",
+              "howto": "Darken text or add subtle dark overlays behind white text over hero photos until contrast reaches at least 4.5:1 (3:1 for large headings).",
+              "examples": [
+                "<span>",
+                "<span class=\"jdgm-prev-badge__text\">",
+                "<caption class=\"\">",
+                "<th scope=\"row\" style=\"text-align: center\">",
+                "<p data-v-6d928e9f=\"\" data-v-eabda9a6=\"\" class=\"jm-text\" style=\"--te..."
+              ]
+            },
+            {
+              "id": "target-size",
+              "title": "Touch targets do not have sufficient size or spacing.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 6,
+              "why": "Small or closely packed touch buttons on mobile screens are easy to mistap with a thumb.",
+              "howto": "Ensure mobile buttons, footer links, and pagination controls have comfortable tap height/spacing (at least 24-48px touch area).",
+              "examples": [
+                "<button class=\"dot-navigation-dot \" data-target=\"template--282888225...",
+                "<button class=\"navigation-bar__button\" aria-label=\"Next question\">"
+              ]
+            },
+            {
+              "id": "heading-order",
+              "title": "Heading elements are not in a sequentially-descending order",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 6,
+              "why": "Skipping heading levels (such as jumping from H2 straight to H5) confuses screen-reader navigation and blurs page structure.",
+              "howto": "Keep headings sequential (`H1 -> H2 -> H3`) inside Shopify sections and card blocks (`h2`/`h3` typography classes instead of `h4`/`h5`) so levels never skip.",
+              "examples": [
+                "<h4>",
+                "<h5>"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "11 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 11,
+              "why": "External ad and analytics pixels rely on third-party cookies that modern browsers are phasing out or blocking.",
+              "howto": "Audit marketing tags (Google Ads, TikTok, Facebook, chat widgets) and migrate essential tracking to first-party or consented loading.",
+              "examples": [
+                "www.clarity.ms/tag/wm62gpmlze",
+                "shop.app/pay/session",
+                "www.facebook.com/tr",
+                "i.clarity.ms/collect",
+                "c.bing.com/c.gif"
+              ]
+            },
+            {
+              "id": "errors-in-console",
+              "title": "Browser errors were logged to the console",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "why": "Failed network requests (`HTTP 403/404`) or JavaScript runtime exceptions break tracking reliability and lower site quality.",
+              "howto": "Inspect the failing endpoints listed below (e.g. server-side analytics/GTM proxy endpoints returning HTTP 403) and fix routing or Cloudflare WAF exceptions.",
+              "examples": [
+                "TypeError: Cannot read properties of undefined (reading 'options')\n    at https://cdn.shop (cdn.shopify.com/.../cart_renderer_v2.js)"
+              ]
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Chrome DevTools flagged browser compatibility, cookie, or resource policy warnings during page load.",
+              "howto": "Review the flagged ad/cookie/CORS sources listed below and align cookie attributes (`SameSite=None; Secure`) or remove unused trackers.",
+              "examples": [
+                "Cookie: www.clarity.ms/tag/wm62gpmlze, shop.app/pay/session",
+                "Content security policy: shop.app/"
+              ]
+            }
+          ],
+          "seo": [
+            {
+              "id": "link-text",
+              "title": "Links do not have descriptive text",
+              "summary": "3 links found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "why": "Generic anchor text like 'Read More' or 'Click Here' gives Google zero context about the destination page topic.",
+              "howto": "Replace generic button labels with descriptive text (e.g., 'Read Pico Laser guide') or add screen-reader context inside your post cards.",
+              "examples": [
+                "\"See More\" -> www.companyofwellness.com/products/triple-b",
+                "\"See More\" -> www.companyofwellness.com/products/kcal-cut",
+                "\"See More\" -> www.companyofwellness.com/products/clean-d-drink"
+              ]
+            }
+          ]
+        },
+        "finding_counts": {
+          "performance": 15,
+          "accessibility": 3,
+          "best_practices": 3,
+          "seo": 1
+        }
+      },
+      "desktop": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "report_html": "reports/47145429524/product-triple-b-desktop.html",
+        "runs": [
+          {
+            "run": "desktop-run-1",
+            "score": 56,
+            "fcp_s": 0.69,
+            "lcp_s": 3.73,
+            "cls": 0.039,
+            "tbt_ms": 320,
+            "si_s": 6.73,
+            "ttfb_ms": 10,
+            "mb": 6.47,
+            "acc": 96,
+            "bp": 74,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-2",
+            "score": 59,
+            "fcp_s": 1.07,
+            "lcp_s": 2.91,
+            "cls": 0.039,
+            "tbt_ms": 311,
+            "si_s": 6.18,
+            "ttfb_ms": 13,
+            "mb": 6.63,
+            "acc": 96,
+            "bp": 74,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-3",
+            "score": 57,
+            "fcp_s": 1.07,
+            "lcp_s": 2.95,
+            "cls": 0.039,
+            "tbt_ms": 342,
+            "si_s": 5.96,
+            "ttfb_ms": 8,
+            "mb": 6.52,
+            "acc": 93,
+            "bp": 74,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-4",
+            "score": 66,
+            "fcp_s": 1.08,
+            "lcp_s": 3.0,
+            "cls": 0.039,
+            "tbt_ms": 184,
+            "si_s": 5.86,
+            "ttfb_ms": 9,
+            "mb": 6.52,
+            "acc": 96,
+            "bp": 74,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-5",
+            "score": 60,
+            "fcp_s": 1.07,
+            "lcp_s": 3.03,
+            "cls": 0.039,
+            "tbt_ms": 277,
+            "si_s": 6.04,
+            "ttfb_ms": 10,
+            "mb": 6.49,
+            "acc": 96,
+            "bp": 74,
+            "seo": 92
+          }
+        ],
+        "score": {
+          "median": 59,
+          "min": 56,
+          "max": 66,
+          "n": 5,
+          "values": [
+            56,
+            57,
+            59,
+            60,
+            66
+          ]
+        },
+        "fcp_s": {
+          "median": 1.07,
+          "min": 0.69,
+          "max": 1.08,
+          "n": 5,
+          "values": [
+            0.69,
+            1.07,
+            1.07,
+            1.07,
+            1.08
+          ]
+        },
+        "lcp_s": {
+          "median": 3.0,
+          "min": 2.91,
+          "max": 3.73,
+          "n": 5,
+          "values": [
+            2.91,
+            2.95,
+            3.0,
+            3.03,
+            3.73
+          ]
+        },
+        "cls": {
+          "median": 0.039,
+          "min": 0.039,
+          "max": 0.039,
+          "n": 5,
+          "values": [
+            0.039,
+            0.039,
+            0.039,
+            0.039,
+            0.039
+          ]
+        },
+        "tbt_ms": {
+          "median": 311,
+          "min": 184,
+          "max": 342,
+          "n": 5,
+          "values": [
+            184,
+            277,
+            311,
+            320,
+            342
+          ]
+        },
+        "si_s": {
+          "median": 6.04,
+          "min": 5.86,
+          "max": 6.73,
+          "n": 5,
+          "values": [
+            5.86,
+            5.96,
+            6.04,
+            6.18,
+            6.73
+          ]
+        },
+        "ttfb_ms": {
+          "median": 10,
+          "min": 8,
+          "max": 13,
+          "n": 5,
+          "values": [
+            8,
+            9,
+            10,
+            10,
+            13
+          ]
+        },
+        "mb": {
+          "median": 6.52,
+          "min": 6.47,
+          "max": 6.63,
+          "n": 5,
+          "values": [
+            6.47,
+            6.49,
+            6.52,
+            6.52,
+            6.63
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 59,
+            "min": 56,
+            "max": 66,
+            "n": 5,
+            "values": [
+              56,
+              57,
+              59,
+              60,
+              66
+            ]
+          },
+          "accessibility": {
+            "median": 96,
+            "min": 93,
+            "max": 96,
+            "n": 5,
+            "values": [
+              93,
+              96,
+              96,
+              96,
+              96
+            ]
+          },
+          "best_practices": {
+            "median": 74,
+            "min": 74,
+            "max": 74,
+            "n": 5,
+            "values": [
+              74,
+              74,
+              74,
+              74,
+              74
+            ]
+          },
+          "seo": {
+            "median": 92,
+            "min": 92,
+            "max": 92,
+            "n": 5,
+            "values": [
+              92,
+              92,
+              92,
+              92,
+              92
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 1,445 KiB",
+              "score": 0,
+              "impact_ms": 420,
+              "impact_kb": 1445,
+              "items_count": 18,
+              "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
+              "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
+              "examples": [
+                "cdn.shopify.com/.../index.js (~213 KiB)",
+                "cdn.shopify.com/.../cart_renderer_v2.js (~188 KiB)",
+                "atome-paylater-fe.s3-accel...amazonaws.com/.../main.js (~161 KiB)",
+                "cdn.shopify.com/.../cm-product-affiliate-widget.js (~143 KiB)",
+                "www.googletagmanager.com/gtag/js (~130 KiB)"
+              ]
+            },
+            {
+              "id": "render-blocking-resources",
+              "title": "Eliminate render-blocking resources",
+              "summary": "Est savings of 20 ms",
+              "score": 50,
+              "impact_ms": 17,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Browsers must finish downloading these stylesheets and scripts before drawing the top of the page, leaving visitors looking at a blank screen.",
+              "howto": "Defer non-critical JavaScript (such as sliders, Maps, and lightbox popups), inline tiny above-the-fold CSS, and trim Google Fonts weights loaded in <head>.",
+              "examples": [
+                "cdn.shopify.com/.../cart_v2.css (~266 ms)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 87 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 87,
+              "items_count": 9,
+              "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
+              "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
+              "examples": [
+                "public-images.judge.me/.../diamond.svg (~19 KiB)",
+                "review-images.judgeme.com/...1-img_6165__original.jpeg (~11 KiB)",
+                "review-images.judgeme.com/...__img_9260__original.jpeg (~11 KiB)",
+                "review-images.judgeme.com/...1785__image__original.jpg (~9 KiB)",
+                "public-images.judge.me/.../bronze_hollow.svg (~9 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 26 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 26,
+              "items_count": 11,
+              "why": "Polyfills written for very old browsers add extra JavaScript overhead for modern phones and laptops.",
+              "howto": "Update older plugins/themes and avoid shipping unnecessary legacy polyfill bundles where supported.",
+              "examples": [
+                "connect.facebook.net/en_US/fbevents.js (~10 KiB)",
+                "www.companyofwellness.com/...1aepb51891f7m2aaa4eafm.js (~8 KiB)",
+                "www.companyofwellness.com/.../portable-wallets.en.js (~7 KiB)",
+                "connect.facebook.net/.../1949484435478507",
+                "cdn.shopify.com/.../index.js"
+              ]
+            },
+            {
+              "id": "uses-responsive-images",
+              "title": "Properly size images",
+              "summary": "Est savings of 24 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 24,
+              "items_count": 1,
+              "why": "Desktop-sized images are being sent to small mobile screens and shrunk down in CSS, wasting bandwidth and decoding time.",
+              "howto": "Serve properly scaled responsive image sizes (`srcset` matching display width) rather than full-resolution originals inside thumbnails and banners.",
+              "examples": [
+                "www.companyofwellness.com/.../TripleB_1.gif (~24 KiB)"
+              ]
+            },
+            {
+              "id": "unused-css-rules",
+              "title": "Reduce unused CSS",
+              "summary": "Est savings of 24 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 24,
+              "items_count": 2,
+              "why": "Large theme and plugin stylesheets force phones to download and process styling rules for widgets that do not appear on the homepage.",
+              "howto": "Enable unused-CSS trimming or per-page asset unloading in your performance plugin on staging and verify accordion/mobile-menu styling carefully.",
+              "examples": [
+                ".inspector-layer{cursor:pointer (~13 KiB)",
+                "cdn.shopify.com/.../widget_v3_base.css (~11 KiB)"
+              ]
+            },
+            {
+              "id": "unminified-javascript",
+              "title": "Minify JavaScript",
+              "summary": "Est savings of 7 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 7,
+              "items_count": 2,
+              "why": "Unminified JS wastes mobile download bytes and slows script parsing.",
+              "howto": "Ensure theme/plugin scripts load minified builds (`.min.js`) or enable JS minification cleanly.",
+              "examples": [
+                "cdn.shopify.com/.../appstle-loyalty.js (~5 KiB)",
+                "cdn.shopify.com/.../appstle-loyalty-launcher.js (~3 KiB)"
+              ]
+            },
+            {
+              "id": "dom-size",
+              "title": "Avoid an excessive DOM size",
+              "summary": "4,794 elements",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "why": "Too many nested page builder containers increase memory usage and slow layout recalculation on phones.",
+              "howto": "Simplify nested Lumin theme wrapper sections, trim excessive Judge.me/widget markup inside sliders, and reduce inline SVG/hidden DOM loops.",
+              "examples": [
+                "Total DOM Elements: 4794",
+                "Maximum DOM Depth: 23",
+                "Maximum Child Elements: 92"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 13,
+              "why": "Low contrast between text and background colors makes headings and buttons hard to read outdoors or for low-vision visitors.",
+              "howto": "Darken text or add subtle dark overlays behind white text over hero photos until contrast reaches at least 4.5:1 (3:1 for large headings).",
+              "examples": [
+                "<caption class=\"\">",
+                "<span>",
+                "<th scope=\"row\" style=\"text-align: center\">",
+                "<p data-v-6d928e9f=\"\" data-v-eabda9a6=\"\" class=\"jm-text\" style=\"--te...",
+                "<span class=\"cursor-pointer whitespace-nowrap pr-3 font-sans text-bu..."
+              ]
+            },
+            {
+              "id": "heading-order",
+              "title": "Heading elements are not in a sequentially-descending order",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 6,
+              "why": "Skipping heading levels (such as jumping from H2 straight to H5) confuses screen-reader navigation and blurs page structure.",
+              "howto": "Keep headings sequential (`H1 -> H2 -> H3`) inside Shopify sections and card blocks (`h2`/`h3` typography classes instead of `h4`/`h5`) so levels never skip.",
+              "examples": [
+                "<h4>",
+                "<h5>"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "11 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 11,
+              "why": "External ad and analytics pixels rely on third-party cookies that modern browsers are phasing out or blocking.",
+              "howto": "Audit marketing tags (Google Ads, TikTok, Facebook, chat widgets) and migrate essential tracking to first-party or consented loading.",
+              "examples": [
+                "www.clarity.ms/tag/wm62gpmlze",
+                "shop.app/pay/session",
+                "www.facebook.com/tr",
+                "c.clarity.ms/c.gif",
+                "c.bing.com/c.gif"
+              ]
+            },
+            {
+              "id": "errors-in-console",
+              "title": "Browser errors were logged to the console",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "why": "Failed network requests (`HTTP 403/404`) or JavaScript runtime exceptions break tracking reliability and lower site quality.",
+              "howto": "Inspect the failing endpoints listed below (e.g. server-side analytics/GTM proxy endpoints returning HTTP 403) and fix routing or Cloudflare WAF exceptions.",
+              "examples": [
+                "TypeError: Cannot read properties of undefined (reading 'options')\n    at https://cdn.shop (cdn.shopify.com/.../cart_renderer_v2.js)"
+              ]
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Chrome DevTools flagged browser compatibility, cookie, or resource policy warnings during page load.",
+              "howto": "Review the flagged ad/cookie/CORS sources listed below and align cookie attributes (`SameSite=None; Secure`) or remove unused trackers.",
+              "examples": [
+                "Cookie: www.clarity.ms/tag/wm62gpmlze, scripts.clarity.ms/0.8.80-beta/clarity.js",
+                "Content security policy: shop.app/"
+              ]
+            }
+          ],
+          "seo": [
+            {
+              "id": "link-text",
+              "title": "Links do not have descriptive text",
+              "summary": "3 links found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "why": "Generic anchor text like 'Read More' or 'Click Here' gives Google zero context about the destination page topic.",
+              "howto": "Replace generic button labels with descriptive text (e.g., 'Read Pico Laser guide') or add screen-reader context inside your post cards.",
+              "examples": [
+                "\"See More\" -> www.companyofwellness.com/products/triple-b",
+                "\"See More\" -> www.companyofwellness.com/products/kcal-cut",
+                "\"See More\" -> www.companyofwellness.com/products/clean-d-drink"
+              ]
+            }
+          ]
+        },
+        "finding_counts": {
+          "performance": 14,
+          "accessibility": 2,
+          "best_practices": 3,
+          "seo": 1
+        }
+      }
+    },
+    {
+      "slug": "blog-hub",
+      "name": "Blog Hub: News",
+      "domain": "www.companyofwellness.com/blogs/news?country=SG",
+      "lighthouse_version": "12.8.2",
+      "fetch_range": [
+        "2026-12-03T16:01:07.165Z",
+        "2026-12-03T16:14:32.204Z"
+      ],
+      "mobile": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "report_html": "reports/47145429524/blog-hub-mobile.html",
+        "runs": [
+          {
+            "run": "mobile-run-1",
+            "score": 26,
+            "fcp_s": 4.78,
+            "lcp_s": 8.0,
+            "cls": 0.072,
+            "tbt_ms": 3435,
+            "si_s": 14.48,
+            "ttfb_ms": 20,
+            "mb": 5.53,
+            "acc": 92,
+            "bp": 75,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-2",
+            "score": 34,
+            "fcp_s": 3.44,
+            "lcp_s": 9.44,
+            "cls": 0.072,
+            "tbt_ms": 1154,
+            "si_s": 13.61,
+            "ttfb_ms": 15,
+            "mb": 5.58,
+            "acc": 92,
+            "bp": 75,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-3",
+            "score": 33,
+            "fcp_s": 4.7,
+            "lcp_s": 6.87,
+            "cls": 0.072,
+            "tbt_ms": 1498,
+            "si_s": 8.89,
+            "ttfb_ms": 12,
+            "mb": 5.59,
+            "acc": 92,
+            "bp": 75,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-4",
+            "score": 30,
+            "fcp_s": 4.79,
+            "lcp_s": 6.66,
+            "cls": 0.072,
+            "tbt_ms": 1736,
+            "si_s": 12.95,
+            "ttfb_ms": 12,
+            "mb": 5.54,
+            "acc": 92,
+            "bp": 75,
+            "seo": 92
+          },
+          {
+            "run": "mobile-run-5",
+            "score": 32,
+            "fcp_s": 4.78,
+            "lcp_s": 6.88,
+            "cls": 0.072,
+            "tbt_ms": 1358,
+            "si_s": 11.08,
+            "ttfb_ms": 12,
+            "mb": 5.59,
+            "acc": 92,
+            "bp": 75,
+            "seo": 92
+          }
+        ],
+        "score": {
+          "median": 32,
+          "min": 26,
+          "max": 34,
+          "n": 5,
+          "values": [
+            26,
+            30,
+            32,
+            33,
+            34
+          ]
+        },
+        "fcp_s": {
+          "median": 4.78,
+          "min": 3.44,
+          "max": 4.79,
+          "n": 5,
+          "values": [
+            3.44,
+            4.7,
+            4.78,
+            4.78,
+            4.79
+          ]
+        },
+        "lcp_s": {
+          "median": 6.88,
+          "min": 6.66,
+          "max": 9.44,
+          "n": 5,
+          "values": [
+            6.66,
+            6.87,
+            6.88,
+            8.0,
+            9.44
+          ]
+        },
+        "cls": {
+          "median": 0.072,
+          "min": 0.072,
+          "max": 0.072,
+          "n": 5,
+          "values": [
+            0.072,
+            0.072,
+            0.072,
+            0.072,
+            0.072
+          ]
+        },
+        "tbt_ms": {
+          "median": 1498,
+          "min": 1154,
+          "max": 3435,
+          "n": 5,
+          "values": [
+            1154,
+            1358,
+            1498,
+            1736,
+            3435
+          ]
+        },
+        "si_s": {
+          "median": 12.95,
+          "min": 8.89,
+          "max": 14.48,
+          "n": 5,
+          "values": [
+            8.89,
+            11.08,
+            12.95,
+            13.61,
+            14.48
+          ]
+        },
+        "ttfb_ms": {
+          "median": 12,
+          "min": 12,
+          "max": 20,
+          "n": 5,
+          "values": [
+            12,
+            12,
+            12,
+            15,
+            20
+          ]
+        },
+        "mb": {
+          "median": 5.58,
+          "min": 5.53,
+          "max": 5.59,
+          "n": 5,
+          "values": [
+            5.53,
+            5.54,
+            5.58,
+            5.59,
+            5.59
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 32,
+            "min": 26,
+            "max": 34,
+            "n": 5,
+            "values": [
+              26,
+              30,
+              32,
+              33,
+              34
+            ]
+          },
+          "accessibility": {
+            "median": 92,
+            "min": 92,
+            "max": 92,
+            "n": 5,
+            "values": [
+              92,
+              92,
+              92,
+              92,
+              92
+            ]
+          },
+          "best_practices": {
+            "median": 75,
+            "min": 75,
+            "max": 75,
+            "n": 5,
+            "values": [
+              75,
+              75,
+              75,
+              75,
+              75
+            ]
+          },
+          "seo": {
+            "median": 92,
+            "min": 92,
+            "max": 92,
+            "n": 5,
+            "values": [
+              92,
+              92,
+              92,
+              92,
+              92
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 1,531 KiB",
+              "score": 0,
+              "impact_ms": 1500,
+              "impact_kb": 1531,
+              "items_count": 18,
+              "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
+              "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
+              "examples": [
+                "cdn.shopify.com/.../index.js (~213 KiB)",
+                "cdn.shopify.com/.../cart_renderer_v2.js (~190 KiB)",
+                "atome-paylater-fe.s3-accel...amazonaws.com/.../main.js (~174 KiB)",
+                "cdn.shopify.com/.../cm-product-affiliate-widget.js (~153 KiB)",
+                "www.googletagmanager.com/gtag/js (~130 KiB)"
+              ]
+            },
+            {
+              "id": "render-blocking-resources",
+              "title": "Eliminate render-blocking resources",
+              "summary": "Est savings of 80 ms",
+              "score": 0,
+              "impact_ms": 81,
+              "impact_kb": 0,
+              "items_count": 3,
+              "why": "Browsers must finish downloading these stylesheets and scripts before drawing the top of the page, leaving visitors looking at a blank screen.",
+              "howto": "Defer non-critical JavaScript (such as sliders, Maps, and lightbox popups), inline tiny above-the-fold CSS, and trim Google Fonts weights loaded in <head>.",
+              "examples": [
+                "cdn.shopify.com/.../cart_v2.css (~927 ms)",
+                "www.companyofwellness.com/...ent-predictive-search.css (~150 ms)",
+                "www.companyofwellness.com/...kout-backwards-compat.css (~300 ms)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 42 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 42,
+              "items_count": 4,
+              "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
+              "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
+              "examples": [
+                "public-images.judge.me/.../diamond.svg (~19 KiB)",
+                "public-images.judge.me/.../bronze_hollow.svg (~9 KiB)",
+                "public-images.judge.me/.../silver.svg (~8 KiB)",
+                "cdn.shopify.com/.../download.png (~6 KiB)"
+              ]
+            },
+            {
+              "id": "unused-css-rules",
+              "title": "Reduce unused CSS",
+              "summary": "Est savings of 24 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 24,
+              "items_count": 2,
+              "why": "Large theme and plugin stylesheets force phones to download and process styling rules for widgets that do not appear on the homepage.",
+              "howto": "Enable unused-CSS trimming or per-page asset unloading in your performance plugin on staging and verify accordion/mobile-menu styling carefully.",
+              "examples": [
+                ".inspector-layer{cursor:pointer (~13 KiB)",
+                "cdn.shopify.com/.../widget_v3_base.css (~11 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 20 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 20,
+              "items_count": 10,
+              "why": "Polyfills written for very old browsers add extra JavaScript overhead for modern phones and laptops.",
+              "howto": "Update older plugins/themes and avoid shipping unnecessary legacy polyfill bundles where supported.",
+              "examples": [
+                "connect.facebook.net/en_US/fbevents.js (~10 KiB)",
+                "www.companyofwellness.com/...1aepb51891f7m2aaa4eafm.js (~8 KiB)",
+                "connect.facebook.net/.../1949484435478507",
+                "cdn.shopify.com/.../index.js",
+                "cdn.shopify.com/.../cart_renderer_v2.js"
+              ]
+            },
+            {
+              "id": "unminified-javascript",
+              "title": "Minify JavaScript",
+              "summary": "Est savings of 7 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 7,
+              "items_count": 2,
+              "why": "Unminified JS wastes mobile download bytes and slows script parsing.",
+              "howto": "Ensure theme/plugin scripts load minified builds (`.min.js`) or enable JS minification cleanly.",
+              "examples": [
+                "cdn.shopify.com/.../appstle-loyalty.js (~5 KiB)",
+                "cdn.shopify.com/.../appstle-loyalty-launcher.js (~3 KiB)"
+              ]
+            },
+            {
+              "id": "dom-size",
+              "title": "Avoid an excessive DOM size",
+              "summary": "2,710 elements",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 3,
+              "why": "Too many nested page builder containers increase memory usage and slow layout recalculation on phones.",
+              "howto": "Simplify nested Lumin theme wrapper sections, trim excessive Judge.me/widget markup inside sliders, and reduce inline SVG/hidden DOM loops.",
+              "examples": [
+                "Total DOM Elements: 2710",
+                "Maximum DOM Depth: 23",
+                "Maximum Child Elements: 73"
+              ]
+            },
+            {
+              "id": "bootup-time",
+              "title": "Reduce JavaScript execution time",
+              "summary": "16.0 s",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 28,
+              "why": "Slow JavaScript execution stalls page interactivity and causes high Total Blocking Time on mid-range smartphones.",
+              "howto": "Inspect the slowest scripts listed below: avoid combining everything into one giant JS file, delay heatmaps/widgets, and trim heavy animations.",
+              "examples": [
+                "www.companyofwellness.com/...1aepb51891f7m2aaa4eafm.js (17,496 ms CPU)",
+                "www.companyofwellness.com/blogs/news (14,186 ms CPU)",
+                "Unattributable (3,078 ms CPU)",
+                "scripts.clarity.ms/0.8.80-beta/clarity.js (1,696 ms CPU)",
+                "adsagentclientafd-b7hqhjdr.../chunk-client-C9ltheis.js (1,221 ms CPU)"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Low contrast between text and background colors makes headings and buttons hard to read outdoors or for low-vision visitors.",
+              "howto": "Darken text or add subtle dark overlays behind white text over hero photos until contrast reaches at least 4.5:1 (3:1 for large headings).",
+              "examples": [
+                "<span class=\"cursor-pointer whitespace-nowrap pr-3 font-sans text-bu..."
+              ]
+            },
+            {
+              "id": "target-size",
+              "title": "Touch targets do not have sufficient size or spacing.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Small or closely packed touch buttons on mobile screens are easy to mistap with a thumb.",
+              "howto": "Ensure mobile buttons, footer links, and pagination controls have comfortable tap height/spacing (at least 24-48px touch area).",
+              "examples": [
+                "<button class=\"navigation-bar__button\" aria-label=\"Next question\">"
+              ]
+            },
+            {
+              "id": "heading-order",
+              "title": "Heading elements are not in a sequentially-descending order",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Skipping heading levels (such as jumping from H2 straight to H5) confuses screen-reader navigation and blurs page structure.",
+              "howto": "Keep headings sequential (`H1 -> H2 -> H3`) inside Shopify sections and card blocks (`h2`/`h3` typography classes instead of `h4`/`h5`) so levels never skip.",
+              "examples": [
+                "<h3 class=\"card__heading h2\">"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "11 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 11,
+              "why": "External ad and analytics pixels rely on third-party cookies that modern browsers are phasing out or blocking.",
+              "howto": "Audit marketing tags (Google Ads, TikTok, Facebook, chat widgets) and migrate essential tracking to first-party or consented loading.",
+              "examples": [
+                "www.clarity.ms/tag/wm62gpmlze",
+                "shop.app/pay/session",
+                "www.facebook.com/tr",
+                "googleads.g.doubleclick.net/.../16703729629",
+                "c.clarity.ms/c.gif"
+              ]
+            },
+            {
+              "id": "errors-in-console",
+              "title": "Browser errors were logged to the console",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Failed network requests (`HTTP 403/404`) or JavaScript runtime exceptions break tracking reliability and lower site quality.",
+              "howto": "Inspect the failing endpoints listed below (e.g. server-side analytics/GTM proxy endpoints returning HTTP 403) and fix routing or Cloudflare WAF exceptions.",
+              "examples": []
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Chrome DevTools flagged browser compatibility, cookie, or resource policy warnings during page load.",
+              "howto": "Review the flagged ad/cookie/CORS sources listed below and align cookie attributes (`SameSite=None; Secure`) or remove unused trackers.",
+              "examples": [
+                "Cookie: www.clarity.ms/tag/wm62gpmlze, shop.app/pay/session",
+                "Content security policy: shop.app/"
+              ]
+            }
+          ],
+          "seo": [
+            {
+              "id": "meta-description",
+              "title": "Document does not have a meta description",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 0,
+              "why": "Meta descriptions may be included in search results to concisely summarize page content. Learn more about the meta description.",
+              "howto": "Review the affected resources or elements listed below in your Shopify theme, plugins, or caching setup.",
+              "examples": []
+            }
+          ]
+        },
+        "finding_counts": {
+          "performance": 15,
+          "accessibility": 3,
+          "best_practices": 3,
+          "seo": 1
+        }
+      },
+      "desktop": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "report_html": "reports/47145429524/blog-hub-desktop.html",
+        "runs": [
+          {
+            "run": "desktop-run-1",
+            "score": 86,
+            "fcp_s": 0.62,
+            "lcp_s": 1.66,
+            "cls": 0.039,
+            "tbt_ms": 69,
+            "si_s": 3.07,
+            "ttfb_ms": 14,
+            "mb": 5.59,
+            "acc": 95,
+            "bp": 74,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-2",
+            "score": 85,
+            "fcp_s": 1.03,
+            "lcp_s": 1.61,
+            "cls": 0.039,
+            "tbt_ms": 72,
+            "si_s": 3.13,
+            "ttfb_ms": 14,
+            "mb": 5.65,
+            "acc": 95,
+            "bp": 74,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-3",
+            "score": 83,
+            "fcp_s": 1.04,
+            "lcp_s": 1.69,
+            "cls": 0.039,
+            "tbt_ms": 70,
+            "si_s": 3.37,
+            "ttfb_ms": 15,
+            "mb": 5.65,
+            "acc": 95,
+            "bp": 74,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-4",
+            "score": 83,
+            "fcp_s": 1.03,
+            "lcp_s": 1.65,
+            "cls": 0.039,
+            "tbt_ms": 61,
+            "si_s": 3.69,
+            "ttfb_ms": 16,
+            "mb": 5.69,
+            "acc": 95,
+            "bp": 74,
+            "seo": 92
+          },
+          {
+            "run": "desktop-run-5",
+            "score": 85,
+            "fcp_s": 0.83,
+            "lcp_s": 1.61,
+            "cls": 0.039,
+            "tbt_ms": 63,
+            "si_s": 3.59,
+            "ttfb_ms": 14,
+            "mb": 5.65,
+            "acc": 95,
+            "bp": 74,
+            "seo": 92
+          }
+        ],
+        "score": {
+          "median": 85,
+          "min": 83,
+          "max": 86,
+          "n": 5,
+          "values": [
+            83,
+            83,
+            85,
+            85,
+            86
+          ]
+        },
+        "fcp_s": {
+          "median": 1.03,
+          "min": 0.62,
+          "max": 1.04,
+          "n": 5,
+          "values": [
+            0.62,
+            0.83,
+            1.03,
+            1.03,
+            1.04
+          ]
+        },
+        "lcp_s": {
+          "median": 1.65,
+          "min": 1.61,
+          "max": 1.69,
+          "n": 5,
+          "values": [
+            1.61,
+            1.61,
+            1.65,
+            1.66,
+            1.69
+          ]
+        },
+        "cls": {
+          "median": 0.039,
+          "min": 0.039,
+          "max": 0.039,
+          "n": 5,
+          "values": [
+            0.039,
+            0.039,
+            0.039,
+            0.039,
+            0.039
+          ]
+        },
+        "tbt_ms": {
+          "median": 69,
+          "min": 61,
+          "max": 72,
+          "n": 5,
+          "values": [
+            61,
+            63,
+            69,
+            70,
+            72
+          ]
+        },
+        "si_s": {
+          "median": 3.37,
+          "min": 3.07,
+          "max": 3.69,
+          "n": 5,
+          "values": [
+            3.07,
+            3.13,
+            3.37,
+            3.59,
+            3.69
+          ]
+        },
+        "ttfb_ms": {
+          "median": 14,
+          "min": 14,
+          "max": 16,
+          "n": 5,
+          "values": [
+            14,
+            14,
+            14,
+            15,
+            16
+          ]
+        },
+        "mb": {
+          "median": 5.65,
+          "min": 5.59,
+          "max": 5.69,
+          "n": 5,
+          "values": [
+            5.59,
+            5.65,
+            5.65,
+            5.65,
+            5.69
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 85,
+            "min": 83,
+            "max": 86,
+            "n": 5,
+            "values": [
+              83,
+              83,
+              85,
+              85,
+              86
+            ]
+          },
+          "accessibility": {
+            "median": 95,
+            "min": 95,
+            "max": 95,
+            "n": 5,
+            "values": [
+              95,
+              95,
+              95,
+              95,
+              95
+            ]
+          },
+          "best_practices": {
+            "median": 74,
+            "min": 74,
+            "max": 74,
+            "n": 5,
+            "values": [
+              74,
+              74,
+              74,
+              74,
+              74
+            ]
+          },
+          "seo": {
+            "median": 92,
+            "min": 92,
+            "max": 92,
+            "n": 5,
+            "values": [
+              92,
+              92,
+              92,
+              92,
+              92
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 1,521 KiB",
+              "score": 0,
+              "impact_ms": 240,
+              "impact_kb": 1521,
+              "items_count": 18,
+              "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
+              "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
+              "examples": [
+                "cdn.shopify.com/.../index.js (~213 KiB)",
+                "cdn.shopify.com/.../cart_renderer_v2.js (~190 KiB)",
+                "atome-paylater-fe.s3-accel...amazonaws.com/.../main.js (~174 KiB)",
+                "cdn.shopify.com/.../cm-product-affiliate-widget.js (~153 KiB)",
+                "www.googletagmanager.com/gtag/js (~120 KiB)"
+              ]
+            },
+            {
+              "id": "unminified-javascript",
+              "title": "Minify JavaScript",
+              "summary": "Est savings of 7 KiB",
+              "score": 0,
+              "impact_ms": 40,
+              "impact_kb": 7,
+              "items_count": 2,
+              "why": "Unminified JS wastes mobile download bytes and slows script parsing.",
+              "howto": "Ensure theme/plugin scripts load minified builds (`.min.js`) or enable JS minification cleanly.",
+              "examples": [
+                "cdn.shopify.com/.../appstle-loyalty.js (~5 KiB)",
+                "cdn.shopify.com/.../appstle-loyalty-launcher.js (~3 KiB)"
+              ]
+            },
+            {
+              "id": "render-blocking-resources",
+              "title": "Eliminate render-blocking resources",
+              "summary": "Est savings of 30 ms",
+              "score": 0,
+              "impact_ms": 28,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Browsers must finish downloading these stylesheets and scripts before drawing the top of the page, leaving visitors looking at a blank screen.",
+              "howto": "Defer non-critical JavaScript (such as sliders, Maps, and lightbox popups), inline tiny above-the-fold CSS, and trim Google Fonts weights loaded in <head>.",
+              "examples": [
+                "www.companyofwellness.com/.../lumin-section.css (~80 ms)",
+                "cdn.shopify.com/.../cart_v2.css (~259 ms)"
+              ]
+            },
+            {
+              "id": "uses-text-compression",
+              "title": "Enable text compression",
+              "summary": "Est savings of 193 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 193,
+              "items_count": 4,
+              "why": "Some third-party app scripts (such as the Atome price-divider script) are served uncompressed over mobile connections, transferring redundant text bytes.",
+              "howto": "Review third-party Shopify App Embeds (Atome PayLater, Forms, Monster Upsells, AiCartMax) and unload unused embeds from templates where they are not needed.",
+              "examples": [
+                "atome-paylater-fe.s3-accel...amazonaws.com/.../main.js (~185 KiB)",
+                "adsagentserverprod-ekd5fyg...01.azurefd.net/.../action (~3 KiB)",
+                "www.companyofwellness.com/.../init (~2 KiB)",
+                "r.clarity.ms/collect (~2 KiB)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 42 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 42,
+              "items_count": 4,
+              "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
+              "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
+              "examples": [
+                "public-images.judge.me/.../diamond.svg (~19 KiB)",
+                "public-images.judge.me/.../bronze_hollow.svg (~9 KiB)",
+                "public-images.judge.me/.../silver.svg (~8 KiB)",
+                "cdn.shopify.com/.../download.png (~5 KiB)"
+              ]
+            },
+            {
+              "id": "unused-css-rules",
+              "title": "Reduce unused CSS",
+              "summary": "Est savings of 24 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 24,
+              "items_count": 2,
+              "why": "Large theme and plugin stylesheets force phones to download and process styling rules for widgets that do not appear on the homepage.",
+              "howto": "Enable unused-CSS trimming or per-page asset unloading in your performance plugin on staging and verify accordion/mobile-menu styling carefully.",
+              "examples": [
+                ".inspector-layer{cursor:pointer (~13 KiB)",
+                "cdn.shopify.com/.../widget_v3_base.css (~11 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 20 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 20,
+              "items_count": 10,
+              "why": "Polyfills written for very old browsers add extra JavaScript overhead for modern phones and laptops.",
+              "howto": "Update older plugins/themes and avoid shipping unnecessary legacy polyfill bundles where supported.",
+              "examples": [
+                "connect.facebook.net/en_US/fbevents.js (~10 KiB)",
+                "www.companyofwellness.com/...1aepb51891f7m2aaa4eafm.js (~8 KiB)",
+                "connect.facebook.net/.../1949484435478507",
+                "cdn.shopify.com/.../index.js",
+                "cdn.shopify.com/.../cart_renderer_v2.js"
+              ]
+            },
+            {
+              "id": "bootup-time",
+              "title": "Reduce JavaScript execution time",
+              "summary": "4.1 s",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 15,
+              "why": "Slow JavaScript execution stalls page interactivity and causes high Total Blocking Time on mid-range smartphones.",
+              "howto": "Inspect the slowest scripts listed below: avoid combining everything into one giant JS file, delay heatmaps/widgets, and trim heavy animations.",
+              "examples": [
+                "www.companyofwellness.com/...1aepb51891f7m2aaa4eafm.js (4,866 ms CPU)",
+                "www.companyofwellness.com/blogs/news (4,610 ms CPU)",
+                "Unattributable (894 ms CPU)",
+                "scripts.clarity.ms/0.8.80-beta/clarity.js (509 ms CPU)",
+                "adsagentclientafd-b7hqhjdr.../chunk-client-C9ltheis.js (251 ms CPU)"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Low contrast between text and background colors makes headings and buttons hard to read outdoors or for low-vision visitors.",
+              "howto": "Darken text or add subtle dark overlays behind white text over hero photos until contrast reaches at least 4.5:1 (3:1 for large headings).",
+              "examples": [
+                "<span class=\"cursor-pointer whitespace-nowrap pr-3 font-sans text-bu...",
+                "<span>"
+              ]
+            },
+            {
+              "id": "heading-order",
+              "title": "Heading elements are not in a sequentially-descending order",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Skipping heading levels (such as jumping from H2 straight to H5) confuses screen-reader navigation and blurs page structure.",
+              "howto": "Keep headings sequential (`H1 -> H2 -> H3`) inside Shopify sections and card blocks (`h2`/`h3` typography classes instead of `h4`/`h5`) so levels never skip.",
+              "examples": [
+                "<h3 class=\"card__heading h2\">"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "11 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 11,
+              "why": "External ad and analytics pixels rely on third-party cookies that modern browsers are phasing out or blocking.",
+              "howto": "Audit marketing tags (Google Ads, TikTok, Facebook, chat widgets) and migrate essential tracking to first-party or consented loading.",
+              "examples": [
+                "www.clarity.ms/tag/wm62gpmlze",
+                "shop.app/pay/session",
+                "www.facebook.com/tr",
+                "googleads.g.doubleclick.net/.../16703729629",
+                "c.clarity.ms/c.gif"
+              ]
+            },
+            {
+              "id": "errors-in-console",
+              "title": "Browser errors were logged to the console",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Failed network requests (`HTTP 403/404`) or JavaScript runtime exceptions break tracking reliability and lower site quality.",
+              "howto": "Inspect the failing endpoints listed below (e.g. server-side analytics/GTM proxy endpoints returning HTTP 403) and fix routing or Cloudflare WAF exceptions.",
+              "examples": []
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Chrome DevTools flagged browser compatibility, cookie, or resource policy warnings during page load.",
+              "howto": "Review the flagged ad/cookie/CORS sources listed below and align cookie attributes (`SameSite=None; Secure`) or remove unused trackers.",
+              "examples": [
+                "Cookie: www.clarity.ms/tag/wm62gpmlze, shop.app/pay/session",
+                "Content security policy: shop.app/"
+              ]
+            }
+          ],
+          "seo": [
+            {
+              "id": "meta-description",
+              "title": "Document does not have a meta description",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 0,
+              "why": "Meta descriptions may be included in search results to concisely summarize page content. Learn more about the meta description.",
+              "howto": "Review the affected resources or elements listed below in your Shopify theme, plugins, or caching setup.",
+              "examples": []
+            }
+          ]
+        },
+        "finding_counts": {
+          "performance": 15,
+          "accessibility": 2,
+          "best_practices": 3,
+          "seo": 1
+        }
+      }
+    },
+    {
+      "slug": "article-gut-health",
+      "name": "Article: Gut Health",
+      "domain": "www.companyofwellness.com/blogs/news/what-s-real-when-it-comes-to-gut-health?country=SG",
+      "lighthouse_version": "12.8.2",
+      "fetch_range": [
+        "2026-12-03T16:00:55.321Z",
+        "2026-12-03T16:13:30.006Z"
+      ],
+      "mobile": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "report_html": "reports/47145429524/article-gut-health-mobile.html",
+        "runs": [
+          {
+            "run": "mobile-run-1",
+            "score": 34,
+            "fcp_s": 4.76,
+            "lcp_s": 7.16,
+            "cls": 0.072,
+            "tbt_ms": 1088,
+            "si_s": 11.27,
+            "ttfb_ms": 158,
+            "mb": 5.79,
+            "acc": 94,
+            "bp": 75,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-2",
+            "score": 40,
+            "fcp_s": 2.52,
+            "lcp_s": 6.03,
+            "cls": 0.072,
+            "tbt_ms": 1218,
+            "si_s": 14.93,
+            "ttfb_ms": 15,
+            "mb": 5.75,
+            "acc": 94,
+            "bp": 75,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-3",
+            "score": 34,
+            "fcp_s": 4.92,
+            "lcp_s": 6.35,
+            "cls": 0.072,
+            "tbt_ms": 1218,
+            "si_s": 14.75,
+            "ttfb_ms": 10,
+            "mb": 5.77,
+            "acc": 94,
+            "bp": 75,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-4",
+            "score": 52,
+            "fcp_s": 2.46,
+            "lcp_s": 3.78,
+            "cls": 0.072,
+            "tbt_ms": 1138,
+            "si_s": 11.3,
+            "ttfb_ms": 14,
+            "mb": 5.71,
+            "acc": 94,
+            "bp": 75,
+            "seo": 100
+          },
+          {
+            "run": "mobile-run-5",
+            "score": 35,
+            "fcp_s": 4.92,
+            "lcp_s": 8.44,
+            "cls": 0.072,
+            "tbt_ms": 887,
+            "si_s": 13.07,
+            "ttfb_ms": 16,
+            "mb": 5.77,
+            "acc": 94,
+            "bp": 75,
+            "seo": 100
+          }
+        ],
+        "score": {
+          "median": 35,
+          "min": 34,
+          "max": 52,
+          "n": 5,
+          "values": [
+            34,
+            34,
+            35,
+            40,
+            52
+          ]
+        },
+        "fcp_s": {
+          "median": 4.76,
+          "min": 2.46,
+          "max": 4.92,
+          "n": 5,
+          "values": [
+            2.46,
+            2.52,
+            4.76,
+            4.92,
+            4.92
+          ]
+        },
+        "lcp_s": {
+          "median": 6.35,
+          "min": 3.78,
+          "max": 8.44,
+          "n": 5,
+          "values": [
+            3.78,
+            6.03,
+            6.35,
+            7.16,
+            8.44
+          ]
+        },
+        "cls": {
+          "median": 0.072,
+          "min": 0.072,
+          "max": 0.072,
+          "n": 5,
+          "values": [
+            0.072,
+            0.072,
+            0.072,
+            0.072,
+            0.072
+          ]
+        },
+        "tbt_ms": {
+          "median": 1138,
+          "min": 887,
+          "max": 1218,
+          "n": 5,
+          "values": [
+            887,
+            1088,
+            1138,
+            1218,
+            1218
+          ]
+        },
+        "si_s": {
+          "median": 13.07,
+          "min": 11.27,
+          "max": 14.93,
+          "n": 5,
+          "values": [
+            11.27,
+            11.3,
+            13.07,
+            14.75,
+            14.93
+          ]
+        },
+        "ttfb_ms": {
+          "median": 15,
+          "min": 10,
+          "max": 158,
+          "n": 5,
+          "values": [
+            10,
+            14,
+            15,
+            16,
+            158
+          ]
+        },
+        "mb": {
+          "median": 5.77,
+          "min": 5.71,
+          "max": 5.79,
+          "n": 5,
+          "values": [
+            5.71,
+            5.75,
+            5.77,
+            5.77,
+            5.79
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 35,
+            "min": 34,
+            "max": 52,
+            "n": 5,
+            "values": [
+              34,
+              34,
+              35,
+              40,
+              52
+            ]
+          },
+          "accessibility": {
+            "median": 94,
+            "min": 94,
+            "max": 94,
+            "n": 5,
+            "values": [
+              94,
+              94,
+              94,
+              94,
+              94
+            ]
+          },
+          "best_practices": {
+            "median": 75,
+            "min": 75,
+            "max": 75,
+            "n": 5,
+            "values": [
+              75,
+              75,
+              75,
+              75,
+              75
+            ]
+          },
+          "seo": {
+            "median": 100,
+            "min": 100,
+            "max": 100,
+            "n": 5,
+            "values": [
+              100,
+              100,
+              100,
+              100,
+              100
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 1,531 KiB",
+              "score": 0,
+              "impact_ms": 1520,
+              "impact_kb": 1531,
+              "items_count": 18,
+              "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
+              "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
+              "examples": [
+                "cdn.shopify.com/.../index.js (~213 KiB)",
+                "cdn.shopify.com/.../cart_renderer_v2.js (~190 KiB)",
+                "atome-paylater-fe.s3-accel...amazonaws.com/.../main.js (~174 KiB)",
+                "cdn.shopify.com/.../cm-product-affiliate-widget.js (~153 KiB)",
+                "www.googletagmanager.com/gtag/js (~129 KiB)"
+              ]
+            },
+            {
+              "id": "uses-responsive-images",
+              "title": "Properly size images",
+              "summary": "Est savings of 78 KiB",
+              "score": 0,
+              "impact_ms": 450,
+              "impact_kb": 78,
+              "items_count": 2,
+              "why": "Desktop-sized images are being sent to small mobile screens and shrunk down in CSS, wasting bandwidth and decoding time.",
+              "howto": "Serve properly scaled responsive image sizes (`srcset` matching display width) rather than full-resolution originals inside thumbnails and banners.",
+              "examples": [
+                "www.companyofwellness.com/...0c-8913-6578753248ce.webp (~53 KiB)",
+                "www.companyofwellness.com/.../Blog_2.webp (~25 KiB)"
+              ]
+            },
+            {
+              "id": "render-blocking-resources",
+              "title": "Eliminate render-blocking resources",
+              "summary": "Est savings of 250 ms",
+              "score": 0,
+              "impact_ms": 246,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Browsers must finish downloading these stylesheets and scripts before drawing the top of the page, leaving visitors looking at a blank screen.",
+              "howto": "Defer non-critical JavaScript (such as sliders, Maps, and lightbox popups), inline tiny above-the-fold CSS, and trim Google Fonts weights loaded in <head>.",
+              "examples": [
+                "cdn.shopify.com/.../cart_v2.css (~917 ms)"
+              ]
+            },
+            {
+              "id": "uses-text-compression",
+              "title": "Enable text compression",
+              "summary": "Est savings of 194 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 194,
+              "items_count": 4,
+              "why": "Some third-party app scripts (such as the Atome price-divider script) are served uncompressed over mobile connections, transferring redundant text bytes.",
+              "howto": "Review third-party Shopify App Embeds (Atome PayLater, Forms, Monster Upsells, AiCartMax) and unload unused embeds from templates where they are not needed.",
+              "examples": [
+                "atome-paylater-fe.s3-accel...amazonaws.com/.../main.js (~185 KiB)",
+                "adsagentserverprod-ekd5fyg...01.azurefd.net/.../action (~3 KiB)",
+                "n.clarity.ms/collect (~3 KiB)",
+                "www.companyofwellness.com/.../init (~2 KiB)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 42 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 42,
+              "items_count": 4,
+              "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
+              "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
+              "examples": [
+                "public-images.judge.me/.../diamond.svg (~19 KiB)",
+                "public-images.judge.me/.../bronze_hollow.svg (~9 KiB)",
+                "public-images.judge.me/.../silver.svg (~8 KiB)",
+                "cdn.shopify.com/.../download.png (~6 KiB)"
+              ]
+            },
+            {
+              "id": "unused-css-rules",
+              "title": "Reduce unused CSS",
+              "summary": "Est savings of 24 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 24,
+              "items_count": 2,
+              "why": "Large theme and plugin stylesheets force phones to download and process styling rules for widgets that do not appear on the homepage.",
+              "howto": "Enable unused-CSS trimming or per-page asset unloading in your performance plugin on staging and verify accordion/mobile-menu styling carefully.",
+              "examples": [
+                ".inspector-layer{cursor:pointer (~13 KiB)",
+                "cdn.shopify.com/.../widget_v3_base.css (~11 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 20 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 20,
+              "items_count": 10,
+              "why": "Polyfills written for very old browsers add extra JavaScript overhead for modern phones and laptops.",
+              "howto": "Update older plugins/themes and avoid shipping unnecessary legacy polyfill bundles where supported.",
+              "examples": [
+                "connect.facebook.net/en_US/fbevents.js (~10 KiB)",
+                "www.companyofwellness.com/...1aepb51891f7m2aaa4eafm.js (~8 KiB)",
+                "connect.facebook.net/.../1949484435478507",
+                "cdn.shopify.com/.../index.js",
+                "cdn.shopify.com/.../cart_renderer_v2.js"
+              ]
+            },
+            {
+              "id": "unminified-javascript",
+              "title": "Minify JavaScript",
+              "summary": "Est savings of 7 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 7,
+              "items_count": 2,
+              "why": "Unminified JS wastes mobile download bytes and slows script parsing.",
+              "howto": "Ensure theme/plugin scripts load minified builds (`.min.js`) or enable JS minification cleanly.",
+              "examples": [
+                "cdn.shopify.com/.../appstle-loyalty.js (~5 KiB)",
+                "cdn.shopify.com/.../appstle-loyalty-launcher.js (~3 KiB)"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 4,
+              "why": "Low contrast between text and background colors makes headings and buttons hard to read outdoors or for low-vision visitors.",
+              "howto": "Darken text or add subtle dark overlays behind white text over hero photos until contrast reaches at least 4.5:1 (3:1 for large headings).",
+              "examples": [
+                "<span>",
+                "<a href=\"/products/kcal-cut-daily\" class=\"two-column-button\" style=\"...",
+                "<strong>",
+                "<span class=\"cursor-pointer whitespace-nowrap pr-3 font-sans text-bu..."
+              ]
+            },
+            {
+              "id": "target-size",
+              "title": "Touch targets do not have sufficient size or spacing.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 1,
+              "why": "Small or closely packed touch buttons on mobile screens are easy to mistap with a thumb.",
+              "howto": "Ensure mobile buttons, footer links, and pagination controls have comfortable tap height/spacing (at least 24-48px touch area).",
+              "examples": [
+                "<button class=\"navigation-bar__button\" aria-label=\"Next question\">"
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "11 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 11,
+              "why": "External ad and analytics pixels rely on third-party cookies that modern browsers are phasing out or blocking.",
+              "howto": "Audit marketing tags (Google Ads, TikTok, Facebook, chat widgets) and migrate essential tracking to first-party or consented loading.",
+              "examples": [
+                "www.clarity.ms/tag/wm62gpmlze",
+                "shop.app/pay/session",
+                "www.facebook.com/tr",
+                "googleads.g.doubleclick.net/.../16703729629",
+                "c.clarity.ms/c.gif"
+              ]
+            },
+            {
+              "id": "errors-in-console",
+              "title": "Browser errors were logged to the console",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Failed network requests (`HTTP 403/404`) or JavaScript runtime exceptions break tracking reliability and lower site quality.",
+              "howto": "Inspect the failing endpoints listed below (e.g. server-side analytics/GTM proxy endpoints returning HTTP 403) and fix routing or Cloudflare WAF exceptions.",
+              "examples": []
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Chrome DevTools flagged browser compatibility, cookie, or resource policy warnings during page load.",
+              "howto": "Review the flagged ad/cookie/CORS sources listed below and align cookie attributes (`SameSite=None; Secure`) or remove unused trackers.",
+              "examples": [
+                "Cookie: www.clarity.ms/tag/wm62gpmlze, shop.app/pay/session",
+                "Content security policy: shop.app/"
+              ]
+            }
+          ],
+          "seo": []
+        },
+        "finding_counts": {
+          "performance": 16,
+          "accessibility": 2,
+          "best_practices": 3,
+          "seo": 0
+        }
+      },
+      "desktop": {
+        "ok_runs": 5,
+        "fail_runs": 0,
+        "report_html": "reports/47145429524/article-gut-health-desktop.html",
+        "runs": [
+          {
+            "run": "desktop-run-1",
+            "score": 85,
+            "fcp_s": 0.62,
+            "lcp_s": 1.86,
+            "cls": 0.039,
+            "tbt_ms": 20,
+            "si_s": 2.91,
+            "ttfb_ms": 12,
+            "mb": 5.79,
+            "acc": 97,
+            "bp": 74,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-2",
+            "score": 77,
+            "fcp_s": 0.66,
+            "lcp_s": 2.69,
+            "cls": 0.039,
+            "tbt_ms": 34,
+            "si_s": 3.06,
+            "ttfb_ms": 14,
+            "mb": 5.75,
+            "acc": 97,
+            "bp": 74,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-3",
+            "score": 73,
+            "fcp_s": 1.03,
+            "lcp_s": 2.85,
+            "cls": 0.039,
+            "tbt_ms": 72,
+            "si_s": 3.83,
+            "ttfb_ms": 16,
+            "mb": 5.75,
+            "acc": 97,
+            "bp": 74,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-4",
+            "score": 77,
+            "fcp_s": 1.02,
+            "lcp_s": 2.82,
+            "cls": 0.039,
+            "tbt_ms": 46,
+            "si_s": 2.54,
+            "ttfb_ms": 16,
+            "mb": 5.78,
+            "acc": 97,
+            "bp": 74,
+            "seo": 100
+          },
+          {
+            "run": "desktop-run-5",
+            "score": 79,
+            "fcp_s": 1.04,
+            "lcp_s": 2.76,
+            "cls": 0.039,
+            "tbt_ms": 32,
+            "si_s": 2.17,
+            "ttfb_ms": 14,
+            "mb": 5.75,
+            "acc": 97,
+            "bp": 74,
+            "seo": 100
+          }
+        ],
+        "score": {
+          "median": 77,
+          "min": 73,
+          "max": 85,
+          "n": 5,
+          "values": [
+            73,
+            77,
+            77,
+            79,
+            85
+          ]
+        },
+        "fcp_s": {
+          "median": 1.02,
+          "min": 0.62,
+          "max": 1.04,
+          "n": 5,
+          "values": [
+            0.62,
+            0.66,
+            1.02,
+            1.03,
+            1.04
+          ]
+        },
+        "lcp_s": {
+          "median": 2.76,
+          "min": 1.86,
+          "max": 2.85,
+          "n": 5,
+          "values": [
+            1.86,
+            2.69,
+            2.76,
+            2.82,
+            2.85
+          ]
+        },
+        "cls": {
+          "median": 0.039,
+          "min": 0.039,
+          "max": 0.039,
+          "n": 5,
+          "values": [
+            0.039,
+            0.039,
+            0.039,
+            0.039,
+            0.039
+          ]
+        },
+        "tbt_ms": {
+          "median": 34,
+          "min": 20,
+          "max": 72,
+          "n": 5,
+          "values": [
+            20,
+            32,
+            34,
+            46,
+            72
+          ]
+        },
+        "si_s": {
+          "median": 2.91,
+          "min": 2.17,
+          "max": 3.83,
+          "n": 5,
+          "values": [
+            2.17,
+            2.54,
+            2.91,
+            3.06,
+            3.83
+          ]
+        },
+        "ttfb_ms": {
+          "median": 14,
+          "min": 12,
+          "max": 16,
+          "n": 5,
+          "values": [
+            12,
+            14,
+            14,
+            16,
+            16
+          ]
+        },
+        "mb": {
+          "median": 5.75,
+          "min": 5.75,
+          "max": 5.79,
+          "n": 5,
+          "values": [
+            5.75,
+            5.75,
+            5.75,
+            5.78,
+            5.79
+          ]
+        },
+        "categories": {
+          "performance": {
+            "median": 77,
+            "min": 73,
+            "max": 85,
+            "n": 5,
+            "values": [
+              73,
+              77,
+              77,
+              79,
+              85
+            ]
+          },
+          "accessibility": {
+            "median": 97,
+            "min": 97,
+            "max": 97,
+            "n": 5,
+            "values": [
+              97,
+              97,
+              97,
+              97,
+              97
+            ]
+          },
+          "best_practices": {
+            "median": 74,
+            "min": 74,
+            "max": 74,
+            "n": 5,
+            "values": [
+              74,
+              74,
+              74,
+              74,
+              74
+            ]
+          },
+          "seo": {
+            "median": 100,
+            "min": 100,
+            "max": 100,
+            "n": 5,
+            "values": [
+              100,
+              100,
+              100,
+              100,
+              100
+            ]
+          }
+        },
+        "findings": {
+          "performance": [
+            {
+              "id": "unused-javascript",
+              "title": "Reduce unused JavaScript",
+              "summary": "Est savings of 1,551 KiB",
+              "score": 0,
+              "impact_ms": 630,
+              "impact_kb": 1551,
+              "items_count": 19,
+              "why": "Heavy scripts from sliders, tracking tags, or page builders are downloaded and parsed even when features are unused on initial load.",
+              "howto": "Delay marketing/heatmap tags (Hotjar, TikTok, Facebook Pixel) until first scroll or consent, remove unused slider scripts, and unload page-specific plugins from the homepage.",
+              "examples": [
+                "cdn.shopify.com/.../index.js (~213 KiB)",
+                "cdn.shopify.com/.../cart_renderer_v2.js (~190 KiB)",
+                "atome-paylater-fe.s3-accel...amazonaws.com/.../main.js (~174 KiB)",
+                "cdn.shopify.com/.../cm-product-affiliate-widget.js (~153 KiB)",
+                "www.googletagmanager.com/gtag/js (~129 KiB)"
+              ]
+            },
+            {
+              "id": "uses-responsive-images",
+              "title": "Properly size images",
+              "summary": "Est savings of 111 KiB",
+              "score": 0,
+              "impact_ms": 120,
+              "impact_kb": 111,
+              "items_count": 2,
+              "why": "Desktop-sized images are being sent to small mobile screens and shrunk down in CSS, wasting bandwidth and decoding time.",
+              "howto": "Serve properly scaled responsive image sizes (`srcset` matching display width) rather than full-resolution originals inside thumbnails and banners.",
+              "examples": [
+                "www.companyofwellness.com/...0c-8913-6578753248ce.webp (~76 KiB)",
+                "www.companyofwellness.com/.../Blog_2.webp (~35 KiB)"
+              ]
+            },
+            {
+              "id": "unused-css-rules",
+              "title": "Reduce unused CSS",
+              "summary": "Est savings of 24 KiB",
+              "score": 0,
+              "impact_ms": 40,
+              "impact_kb": 24,
+              "items_count": 2,
+              "why": "Large theme and plugin stylesheets force phones to download and process styling rules for widgets that do not appear on the homepage.",
+              "howto": "Enable unused-CSS trimming or per-page asset unloading in your performance plugin on staging and verify accordion/mobile-menu styling carefully.",
+              "examples": [
+                ".inspector-layer{cursor:pointer (~13 KiB)",
+                "cdn.shopify.com/.../widget_v3_base.css (~11 KiB)"
+              ]
+            },
+            {
+              "id": "legacy-javascript",
+              "title": "Avoid serving legacy JavaScript to modern browsers",
+              "summary": "Est savings of 20 KiB",
+              "score": 0,
+              "impact_ms": 40,
+              "impact_kb": 20,
+              "items_count": 10,
+              "why": "Polyfills written for very old browsers add extra JavaScript overhead for modern phones and laptops.",
+              "howto": "Update older plugins/themes and avoid shipping unnecessary legacy polyfill bundles where supported.",
+              "examples": [
+                "connect.facebook.net/en_US/fbevents.js (~10 KiB)",
+                "www.companyofwellness.com/...1aepb51891f7m2aaa4eafm.js (~8 KiB)",
+                "connect.facebook.net/.../1949484435478507",
+                "cdn.shopify.com/.../index.js",
+                "cdn.shopify.com/.../cart_renderer_v2.js"
+              ]
+            },
+            {
+              "id": "uses-text-compression",
+              "title": "Enable text compression",
+              "summary": "Est savings of 194 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 194,
+              "items_count": 4,
+              "why": "Some third-party app scripts (such as the Atome price-divider script) are served uncompressed over mobile connections, transferring redundant text bytes.",
+              "howto": "Review third-party Shopify App Embeds (Atome PayLater, Forms, Monster Upsells, AiCartMax) and unload unused embeds from templates where they are not needed.",
+              "examples": [
+                "atome-paylater-fe.s3-accel...amazonaws.com/.../main.js (~185 KiB)",
+                "adsagentserverprod-ekd5fyg...01.azurefd.net/.../action (~3 KiB)",
+                "t.clarity.ms/collect (~2 KiB)",
+                "www.companyofwellness.com/.../init (~2 KiB)"
+              ]
+            },
+            {
+              "id": "offscreen-images",
+              "title": "Defer offscreen images",
+              "summary": "Est savings of 42 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 42,
+              "items_count": 4,
+              "why": "Images far below the initial screen compete for mobile bandwidth alongside the top hero image.",
+              "howto": "Enable lazy loading (`loading=\"lazy\"`) on images below the fold, while keeping top hero/banner images excluded so the main picture paints immediately.",
+              "examples": [
+                "public-images.judge.me/.../diamond.svg (~19 KiB)",
+                "public-images.judge.me/.../bronze_hollow.svg (~9 KiB)",
+                "public-images.judge.me/.../silver.svg (~8 KiB)",
+                "cdn.shopify.com/.../download.png (~5 KiB)"
+              ]
+            },
+            {
+              "id": "unminified-javascript",
+              "title": "Minify JavaScript",
+              "summary": "Est savings of 10 KiB",
+              "score": 50,
+              "impact_ms": 0,
+              "impact_kb": 10,
+              "items_count": 3,
+              "why": "Unminified JS wastes mobile download bytes and slows script parsing.",
+              "howto": "Ensure theme/plugin scripts load minified builds (`.min.js`) or enable JS minification cleanly.",
+              "examples": [
+                "cdn.shopify.com/.../appstle-loyalty.js (~5 KiB)",
+                "d3d72pzpw4jrwn.cloudfront.net/.../mustache.js (~3 KiB)",
+                "cdn.shopify.com/.../appstle-loyalty-launcher.js (~3 KiB)"
+              ]
+            },
+            {
+              "id": "bootup-time",
+              "title": "Reduce JavaScript execution time",
+              "summary": "2.7 s",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 12,
+              "why": "Slow JavaScript execution stalls page interactivity and causes high Total Blocking Time on mid-range smartphones.",
+              "howto": "Inspect the slowest scripts listed below: avoid combining everything into one giant JS file, delay heatmaps/widgets, and trim heavy animations.",
+              "examples": [
+                "www.companyofwellness.com/...1aepb51891f7m2aaa4eafm.js (3,104 ms CPU)",
+                "www.companyofwellness.com/...en-it-comes-to-gut-health (2,588 ms CPU)",
+                "Unattributable (682 ms CPU)",
+                "scripts.clarity.ms/0.8.77/clarity.js (303 ms CPU)",
+                "adsagentclientafd-b7hqhjdr.../chunk-client-C9ltheis.js (184 ms CPU)"
+              ]
+            }
+          ],
+          "accessibility": [
+            {
+              "id": "color-contrast",
+              "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 5,
+              "why": "Low contrast between text and background colors makes headings and buttons hard to read outdoors or for low-vision visitors.",
+              "howto": "Darken text or add subtle dark overlays behind white text over hero photos until contrast reaches at least 4.5:1 (3:1 for large headings).",
+              "examples": [
+                "<span>",
+                "<a href=\"/products/kcal-cut-daily\" class=\"two-column-button\" style=\"...",
+                "<strong>",
+                "<span class=\"cursor-pointer whitespace-nowrap pr-3 font-sans text-bu..."
+              ]
+            }
+          ],
+          "best_practices": [
+            {
+              "id": "third-party-cookies",
+              "title": "Uses third-party cookies",
+              "summary": "11 cookies found",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 11,
+              "why": "External ad and analytics pixels rely on third-party cookies that modern browsers are phasing out or blocking.",
+              "howto": "Audit marketing tags (Google Ads, TikTok, Facebook, chat widgets) and migrate essential tracking to first-party or consented loading.",
+              "examples": [
+                "www.clarity.ms/tag/wm62gpmlze",
+                "shop.app/pay/session",
+                "www.facebook.com/tr",
+                "googleads.g.doubleclick.net/.../16703729629",
+                "c.clarity.ms/c.gif"
+              ]
+            },
+            {
+              "id": "errors-in-console",
+              "title": "Browser errors were logged to the console",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Failed network requests (`HTTP 403/404`) or JavaScript runtime exceptions break tracking reliability and lower site quality.",
+              "howto": "Inspect the failing endpoints listed below (e.g. server-side analytics/GTM proxy endpoints returning HTTP 403) and fix routing or Cloudflare WAF exceptions.",
+              "examples": []
+            },
+            {
+              "id": "inspector-issues",
+              "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+              "summary": "",
+              "score": 0,
+              "impact_ms": 0,
+              "impact_kb": 0,
+              "items_count": 2,
+              "why": "Chrome DevTools flagged browser compatibility, cookie, or resource policy warnings during page load.",
+              "howto": "Review the flagged ad/cookie/CORS sources listed below and align cookie attributes (`SameSite=None; Secure`) or remove unused trackers.",
+              "examples": [
+                "Cookie: www.clarity.ms/tag/wm62gpmlze, shop.app/pay/session",
+                "Content security policy: shop.app/"
+              ]
+            }
+          ],
+          "seo": []
+        },
+        "finding_counts": {
+          "performance": 15,
+          "accessibility": 1,
+          "best_practices": 3,
+          "seo": 0
+        }
+      }
+    }
+  ]
+}
